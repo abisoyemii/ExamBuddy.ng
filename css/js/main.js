@@ -18,9 +18,7 @@
   const navHTML = `
   <nav class="navbar" id="navbar">
     <div class="navbar__inner">
-      <a href="/" class="navbar__logo">
-        <img src="/images/logo.png">
-      </a>
+      <a href="/" class="navbar__logo"><img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria"></a>
       <div class="navbar__links">
         <a href="/" data-page="index">Home</a>
         <a href="/waec/" data-page="waec">WAEC</a>
@@ -76,10 +74,7 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <div class="logo">
-            <div class="navbar__logo-mark">E</div>
-            ExamBuddy Nigeria
-          </div>
+          <div class="logo"><img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria"></div>
           <p>Your ultimate Nigerian exam companion. Free guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, and more.</p>
           <div class="social-links">
             <a href="#" class="social-link" aria-label="Twitter">𝕏</a>

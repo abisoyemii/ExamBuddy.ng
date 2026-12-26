@@ -12,9 +12,7 @@
   const navHTML = `
 <nav class="navbar" id="navbar">
   <div class="navbar__inner">
-    <a href="/" class="navbar__logo">
-      <img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria">
-    </a>
+    <a href="/" class="navbar__logo"><img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria"></a>
     <div class="navbar__links">
       <a href="/"          data-page="index">Home</a>
       <a href="/waec/"           data-page="waec">WAEC</a>
@@ -44,7 +42,7 @@
       <a href="/dashboard/" id="eb-dashboard-btn" class="btn btn--blue btn--sm" style="display:none;align-items:center;gap:6px;">
         📊 Dashboard
       </a>
-      <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#0d1430;color:#eef1ff;border:1px solid rgba(150,170,255,0.18);">
+      <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#F1F5F9;color:#0A2463;border:1px solid #E2E8F0;">
         🚪 Log Out
       </button>
     </div>
@@ -69,7 +67,7 @@
     <a href="/about/">ℹ️ About</a>
     <a href="/dashboard/">📊 My Dashboard</a>
     <a href="/contact/">📧 Contact</a>
-    <div style="border-top:1px solid rgba(150,170,255,0.18);margin:8px 0;"></div>
+    <div style="border-top:1px solid #E2E8F0;margin:8px 0;"></div>
     <a href="/login/" id="mob-login-btn" class="btn btn--primary">👤 Log In / Sign Up</a>
     <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">🚪 Log Out</button>
   </div>
@@ -84,10 +82,7 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <div class="logo">
-            <div class="navbar__logo-mark">E</div>
-            ExamBuddy Nigeria
-          </div>
+          <div class="logo"><img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria"></div>
           <p>An independent study site, not affiliated with any exam body. Guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, IELTS, and more.</p>
           
         </div>

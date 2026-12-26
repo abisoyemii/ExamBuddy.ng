@@ -94,41 +94,41 @@
   <!-- ═══ STYLESHEETS ═══ -->
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
-  <link rel="stylesheet" href="/css/theme.css" />
+  <link rel="stylesheet" href="/css/polish.css" />
 </head>
 <body>
 
 <div id="nav-root"></div>
 
 <!-- HERO -->
-<section class="lamp">
-  <div class="container lamp__grid">
-    <div>
-      <h1>Practise tonight. Walk in ready.</h1>
-      <p class="lede">Guides, practice questions and your score history for JAMB, WAEC, NECO and more, made to work on your phone.</p>
-      <div class="hero-btns">
-        <a href="/pq-jamb/" class="btn btn-gold btn-lg">Start practising</a>
-        <a href="/login/" class="btn btn-outline-white btn-lg">Track my progress</a>
+<section class="hero">
+
+  <!-- 1. Particle background canvas -->
+  <canvas id="hero-canvas"></canvas>
+
+  <div class="container">
+    <div class="hero__inner">
+
+      <!-- 2. LEFT: existing hero text -->
+      <div class="hero-content">
+        <div class="hero-badge"><span class="dot"></span>JAMB, WAEC and NECO practice</div>
+        <h1>Your Ultimate <span class="highlight">Nigerian<br>Exam</span> Companion</h1>
+        <p>Ace WAEC, JAMB, NECO, NYSC and more with free study guides, expert tips, past questions, and direct access to official exam portals — all in one place.</p>
+        <div class="hero-btns">
+          <a href="/exam-portals/" class="btn btn-gold btn-lg">🔗 Access Exam Portals</a>
+          <a href="/resources/" class="btn btn-outline-white btn-lg">📁 Free Resources</a>
+        </div>
+        
       </div>
-    </div>
-    <div class="sheet" id="sheet">
-      <h2>Try one: if 3x + 5 = 20, what is x?</h2>
-      <button type="button"><b>A</b> 3</button>
-      <button type="button" data-ok><b>B</b> 5</button>
-      <button type="button"><b>C</b> 8</button>
-      <button type="button"><b>D</b> 15</button>
-      <output aria-live="polite">Shade your answer.</output>
+
+      <!-- 3. RIGHT: animated orb -->
+      <div class="hero__orb-wrap">
+        <canvas id="orb-canvas" width="420" height="420"></canvas>
+      </div>
+
     </div>
   </div>
 </section>
-<script>
-document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListener('click',function(){
-  var s=document.getElementById('sheet');
-  s.querySelectorAll('button').forEach(function(x){x.classList.remove('right','wrong')});
-  b.classList.add(b.hasAttribute('data-ok')?'right':'wrong');
-  s.querySelector('output').textContent=b.hasAttribute('data-ok')?'Correct. 3x = 15, so x = 5.':'Not yet. Take 5 from both sides first.';
-})});
-</script>
 
 <!-- AD BANNER -->
 <div class="container">
@@ -215,7 +215,7 @@ document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListene
     </div>
     <div class="grid-4">
       <div class="portal-card">
-        <div class="portal-logo" style="background:linear-gradient(135deg,#13205a,#1B4FD8)">📝</div>
+        <div class="portal-logo" style="background:linear-gradient(135deg,#0A2463,#1B4FD8)">📝</div>
         <h3>WAEC Portal</h3>
         <p>Check results, verify certificates, register as private candidate.</p>
         <div class="portal-tip">✓ Free result checker</div>
@@ -287,7 +287,7 @@ document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListene
     </div>
     <div class="grid-3">
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#0d1430">📝</div>
+        <div class="blog-card-img" style="background:#EFF6FF">📝</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">WAEC</div>
           <h3>10 WAEC Strategies for English</h3>
@@ -296,7 +296,7 @@ document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListene
         </div>
       </div>
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#163b22">🎯</div>
+        <div class="blog-card-img" style="background:#F0FDF4">🎯</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">JAMB</div>
           <h3>How to Score 300+ in JAMB UTME (Realistic Guide)</h3>
@@ -305,7 +305,7 @@ document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListene
         </div>
       </div>
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#3b3416">🏕️</div>
+        <div class="blog-card-img" style="background:#FFFBEB">🏕️</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">NYSC</div>
           <h3>NYSC Camp Survival Guide: What Nobody Tells You</h3>
@@ -335,8 +335,8 @@ document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListene
 <div class="container" style="max-width:780px; margin-bottom:32px;">
   <div class="disclaimer">
     <div class="disclaimer__head">⚠️ Disclaimer</div>
-    <p style="font-size:.85rem; color:#f3af86;">
-      ExamBuddy Nigeria is an independent information website. We are not affiliated with WAEC, JAMB, NECO, NYSC, or any Nigerian government body. See our full <a href="/disclaimer/" style="color:#f3af86; font-weight:700;">Disclaimer</a> and <a href="/privacy/" style="color:#f3af86; font-weight:700;">Privacy Policy</a>.
+    <p style="font-size:.85rem; color:#92400E;">
+      ExamBuddy Nigeria is an independent information website. We are not affiliated with WAEC, JAMB, NECO, NYSC, or any Nigerian government body. See our full <a href="/disclaimer/" style="color:#92400E; font-weight:700;">Disclaimer</a> and <a href="/privacy/" style="color:#92400E; font-weight:700;">Privacy Policy</a>.
     </p>
   </div>
 </div>
