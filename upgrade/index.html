@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Full access | ExamBuddy</title>
+<meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
+<meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
+<link rel="icon" href="/images/favicon image.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/polish.css">
+<style>.pay{max-width:440px;margin:48px auto;padding:28px;border:1px solid #e2e8f0;border-radius:16px;text-align:center}.pay .btn{width:100%;justify-content:center}.pay p{margin:12px 0}</style>
+</head>
+<body>
+<div id="nav-root"></div>
+<main class="container">
+  <div class="pay">
+    <h1>Full access</h1>
+    <p><strong>&#8358;2,000</strong> for 3 months. One payment, no automatic renewal.</p>
+    <p id="pay-status" aria-live="polite">Checking your account...</p>
+    <button class="btn btn--primary" id="pay-btn" type="button" disabled>Pay &#8358;2,000</button>
+    <p><small>ExamBuddy by Careernova Technologies Ltd. Payments are handled by Paystack.</small></p>
+  </div>
+</main>
+<div id="footer-root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="/js/supabase-client.js"></script>
+<script src="/js/supabase.js"></script>
+<script src="/js/shared-layout.js"></script>
+<script src="/js/main.js"></script>
+<script>
+(function () {
+  var started = false;
+  var btn = document.getElementById('pay-btn');
+  function say(text) { document.getElementById('pay-status').textContent = text; }
+
+  async function call(body) {
+    var res = await window._sb.functions.invoke('paystack', { body: body });
+    if (res.error) throw res.error;
+    return res.data;
+  }
+
+  async function showAccess() {
+    var res = await window._sb.from('subscriptions').select('paid_until').maybeSingle();
+    var until = res.data && new Date(res.data.paid_until);
+    if (until && until > new Date()) {
+      say('You have full access until ' + until.toLocaleDateString('en-NG', { dateStyle: 'long' }) + '.');
+      btn.hidden = true;
+    } else {
+      say('You are on the free plan.');
+      btn.disabled = false;
+    }
+  }
+
+  async function start() {
+    if (started) return;
+    started = true;
+    if (!await ebRequireAuth('/login/')) return;
+    var reference = new URLSearchParams(location.search).get('reference');
+    try {
+      if (reference) {
+        say('Confirming your payment...');
+        var result = await call({ action: 'verify', reference: reference });
+        if (!result.paid) { say('That payment was not completed.'); btn.disabled = false; return; }
+      }
+      await showAccess();
+    } catch (e) {
+      say('We could not check your payment. Refresh this page. If you were charged, contact us before paying again.');
+    }
+  }
+
+  btn.addEventListener('click', async function () {
+    btn.disabled = true;
+    say('Opening Paystack...');
+    try {
+      location.href = (await call({ action: 'start' })).url;
+    } catch (e) {
+      say('Payment could not start. Please try again.');
+      btn.disabled = false;
+    }
+  });
+
+  window.addEventListener('eb:supabase-ready', start);
+  if (window._sbReady) start();
+})();
+</script>
+</body>
+</html>
