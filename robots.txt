@@ -11,4 +11,4 @@ Disallow: /*.py$
 Disallow: /*.sql$
 
 # Sitemap
-Sitemap: https://exambuddy.ng/sitemap.xml
+Sitemap: https://www.exambuddy.com.ng/sitemap.xml

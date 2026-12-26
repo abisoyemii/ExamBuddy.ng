@@ -13,7 +13,7 @@
 <nav class="navbar" id="navbar">
   <div class="navbar__inner">
     <a href="/" class="navbar__logo">
-      <span class="wordmark"><i></i>ExamBuddy</span>
+      <img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria">
     </a>
     <div class="navbar__links">
       <a href="/"          data-page="index">Home</a>

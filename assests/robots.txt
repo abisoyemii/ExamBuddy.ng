@@ -8,4 +8,4 @@ Allow: /
 Disallow: /assets/
 
 # Sitemap location — submit this URL to Google Search Console
-Sitemap: https://exambuddy.ng/sitemap.xml
+Sitemap: https://www.exambuddy.com.ng/sitemap.xml
