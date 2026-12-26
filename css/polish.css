@@ -1,0 +1,37 @@
+/* Richer finish on top of the original ExamBuddy design. */
+.brand-logo{height:46px!important;width:auto!important;max-width:100%;display:block;background:#fff;border-radius:10px;padding:3px 8px}
+.auth-logo .brand-logo{height:60px!important;margin:auto}
+/* heroes: deep colour, moving light and a faint exam-paper grid */
+.hero,.page-hero,.dash-hero{position:relative;isolation:isolate;background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 34px,
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/34px 100%,
+  radial-gradient(60% 80% at 85% 10%,rgba(16,185,129,.45),transparent 70%),
+  radial-gradient(55% 75% at 5% 100%,rgba(59,130,246,.55),transparent 70%),
+  linear-gradient(135deg,#06123d,#0a2463 55%,#10408c)!important}
+.hero::after,.page-hero::after,.dash-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(110deg,transparent 35%,rgba(245,158,11,.16) 50%,transparent 65%) no-repeat;background-size:250% 100%;animation:sweep 9s ease-in-out infinite}
+@keyframes sweep{0%,100%{background-position:120% 0}50%{background-position:-20% 0}}
+.hero h1,.page-hero h1,.dash-hero h1{text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.navbar{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(255,255,255,.94)!important}
+.navbar::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:linear-gradient(90deg,#1b4fd8,#10b981,#f59e0b)}
+/* cards with depth */
+.exam-card{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff,#f5f8ff)!important}
+.exam-card::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#1b4fd8,#10b981,#f59e0b)}
+.exam-card .card-icon{box-shadow:0 10px 24px -8px rgba(27,79,216,.45);transform:rotate(-4deg);transition:transform .25s}
+.exam-card:hover .card-icon{transform:rotate(0) scale(1.08)}
+.stat-box{box-shadow:0 14px 34px -18px rgba(10,36,99,.45)}
+.btn{border-radius:999px;position:relative;overflow:hidden}
+.btn:active{transform:scale(.97)}
+.btn-gold,.btn--gold,.btn-primary,.btn--primary{box-shadow:0 10px 24px -10px rgba(27,79,216,.6)}
+.footer{background:radial-gradient(60% 90% at 10% 0%,rgba(27,79,216,.35),transparent 70%),linear-gradient(180deg,#0b1638,#060b1f)!important;border-top:4px solid #f59e0b}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(max-width:760px){
+  .hero-btns .btn{width:100%;justify-content:center}
+  .page-hero,.dash-hero{padding-top:40px;padding-bottom:44px}
+}
+@media(prefers-reduced-motion:reduce){.hero::after,.page-hero::after,.dash-hero::after{animation:none}}
+.ad-unit:empty{display:none!important}
+.navbar__links a{white-space:nowrap}
+@media(max-width:1360px){.navbar__links,.navbar__cta{display:none!important}.navbar__hamburger{display:flex!important;margin-left:auto}}
+.footer__brand p{color:#c3cdf0!important}
+.footer .container{padding-inline:18px}

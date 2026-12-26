@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
   <style>
-    .school-hero{background:linear-gradient(135deg,#13205a,#0052CC);padding:56px 0 40px;color:#fff}
+    .school-hero{background:linear-gradient(135deg,#003087,#0052CC);padding:56px 0 40px;color:#fff}
     .school-hero h1{font-size:clamp(1.6rem,3.5vw,2.4rem);line-height:1.25;margin-bottom:10px}
     .school-hero p{opacity:.8;font-size:1rem;max-width:560px;margin-bottom:24px}
     .school-badge{background:rgba(255,255,255,.15);padding:5px 14px;border-radius:999px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;display:inline-block;margin-bottom:16px}
@@ -37,41 +37,41 @@
     .score-pill{background:rgba(255,255,255,.12);border-radius:12px;padding:14px 20px;text-align:center;min-width:100px}
     .score-pill .num{font-size:1.6rem;font-weight:800;color:#fff}
     .score-pill .lbl{font-size:.7rem;opacity:.7;text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
-    .alert-box{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);border-radius:14px;padding:16px 20px;margin-bottom:28px;font-size:.88rem;color:#f0ae89;line-height:1.6}
+    .alert-box{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);border-radius:14px;padding:16px 20px;margin-bottom:28px;font-size:.88rem;color:#78350F;line-height:1.6}
     .dept-table{width:100%;border-collapse:collapse;font-size:.9rem;margin-bottom:28px}
-    .dept-table thead th{background:#13205a;color:#fff;padding:11px 14px;text-align:left;font-size:.78rem;letter-spacing:.04em}
-    .dept-table tbody td{padding:11px 14px;border-bottom:1px solid rgba(150,170,255,0.18);color:#eef1ff;vertical-align:middle}
-    .dept-table tbody tr:hover td{background:#0d1430}
+    .dept-table thead th{background:#003087;color:#fff;padding:11px 14px;text-align:left;font-size:.78rem;letter-spacing:.04em}
+    .dept-table tbody td{padding:11px 14px;border-bottom:1px solid #F1F5F9;color:#334155;vertical-align:middle}
+    .dept-table tbody tr:hover td{background:#F8FAFC}
     .dept-table tbody tr:last-child td{border-bottom:none}
     .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:.77rem}
-    .b-red{background:rgba(239,68,68,.1);color:#ee8b8b}
-    .b-amber{background:rgba(245,158,11,.1);color:#f9b581}
-    .b-green{background:rgba(5,150,105,.1);color:#82f7d6}
-    .b-blue{background:rgba(37,99,235,.1);color:#8aa5ef}
-    .tip-card{background:#163b22;border:1px solid rgba(150,170,255,0.18);border-radius:14px;padding:20px 24px;margin-bottom:28px}
-    .tip-card h4{color:#82f7d6;font-size:.9rem;margin-bottom:8px;font-weight:700}
-    .tip-card p{font-size:.87rem;color:#8beeb1;line-height:1.65;margin:0}
+    .b-red{background:rgba(239,68,68,.1);color:#DC2626}
+    .b-amber{background:rgba(245,158,11,.1);color:#B45309}
+    .b-green{background:rgba(5,150,105,.1);color:#065F46}
+    .b-blue{background:rgba(37,99,235,.1);color:#1D4ED8}
+    .tip-card{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:14px;padding:20px 24px;margin-bottom:28px}
+    .tip-card h4{color:#065F46;font-size:.9rem;margin-bottom:8px;font-weight:700}
+    .tip-card p{font-size:.87rem;color:#166534;line-height:1.65;margin:0}
     .faq-list{list-style:none;padding:0;margin:0}
-    .faq-item{background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:14px;margin-bottom:10px;overflow:hidden}
-    .faq-q{width:100%;background:none;border:none;padding:17px 20px;text-align:left;font-family:inherit;font-size:.92rem;font-weight:700;color:#eef1ff;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .faq-item{background:#fff;border:1px solid #E2E8F0;border-radius:14px;margin-bottom:10px;overflow:hidden}
+    .faq-q{width:100%;background:none;border:none;padding:17px 20px;text-align:left;font-family:inherit;font-size:.92rem;font-weight:700;color:#0A2463;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px}
     .faq-q .arr{transition:transform .2s;color:#94A3B8;font-size:.85rem;flex-shrink:0}
     .faq-q.open .arr{transform:rotate(180deg)}
-    .faq-a{display:none;padding:0 20px 16px;font-size:.88rem;color:#aab4dc;line-height:1.7}
+    .faq-a{display:none;padding:0 20px 16px;font-size:.88rem;color:#475569;line-height:1.7}
     .faq-a.open{display:block}
     .related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:28px}
-    .related-card{background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:14px;padding:18px;text-decoration:none;transition:all .18s;display:block}
-    .related-card:hover{box-shadow:0 4px 20px rgba(0,0,0,.08);transform:translateY(-2px);border-color:rgba(150,170,255,0.18)}
-    .related-card h4{font-size:.9rem;color:#eef1ff;margin-bottom:4px;font-weight:700}
-    .related-card p{font-size:.78rem;color:#aab4dc;margin:0}
-    .cta-box{background:linear-gradient(135deg,#13205a,#13205a);border-radius:18px;padding:36px;text-align:center;color:#fff;margin-top:40px}
+    .related-card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:18px;text-decoration:none;transition:all .18s;display:block}
+    .related-card:hover{box-shadow:0 4px 20px rgba(0,0,0,.08);transform:translateY(-2px);border-color:#CBD5E1}
+    .related-card h4{font-size:.9rem;color:#0A2463;margin-bottom:4px;font-weight:700}
+    .related-card p{font-size:.78rem;color:#64748B;margin:0}
+    .cta-box{background:linear-gradient(135deg,#0A2463,#1A3A6B);border-radius:18px;padding:36px;text-align:center;color:#fff;margin-top:40px}
     .cta-box h3{color:#fff;margin-bottom:8px;font-size:1.2rem}
     .cta-box p{opacity:.8;margin-bottom:20px;font-size:.9rem}
     .cta-box a{background:#059669;color:#fff;padding:12px 26px;border-radius:10px;font-weight:700;font-size:.9rem;text-decoration:none;display:inline-block}
     .cta-box a:hover{background:#047857}
-    .sec-title{font-size:1.1rem;color:#eef1ff;font-weight:800;margin:32px 0 14px;padding-bottom:8px;border-bottom:2px solid rgba(150,170,255,0.18)}
+    .sec-title{font-size:1.1rem;color:#0A2463;font-weight:800;margin:32px 0 14px;padding-bottom:8px;border-bottom:2px solid #F1F5F9}
     @media(max-width:640px){.dept-table{font-size:.82rem}}
   </style>
-  <link rel="stylesheet" href="/css/theme.css" />
+  <link rel="stylesheet" href="/css/polish.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -136,8 +136,8 @@
     </div>
 
     <h2 class="sec-title">UNILAG Post-UTME: What You Need to Know</h2>
-    <p style="color:#aab4dc;font-size:.93rem;line-height:1.75;margin-bottom:20px">After meeting UNILAG's JAMB cut-off, you must sit for the Post-UTME screening. UNILAG's Post-UTME is online and typically tests the same subjects as your JAMB exam. The aggregate formula used by UNILAG weights JAMB and Post-UTME scores together with O'Level results to produce a final admission score. Candidates are ranked by this aggregate — not JAMB alone.</p>
-    <p style="color:#aab4dc;font-size:.93rem;line-height:1.75;margin-bottom:28px">Check UNILAG's official admissions portal at <strong>unilag.edu.ng</strong> and the JAMB CAPS portal once admissions open. Post-UTME forms are usually released 2–4 weeks after JAMB results.</p>
+    <p style="color:#475569;font-size:.93rem;line-height:1.75;margin-bottom:20px">After meeting UNILAG's JAMB cut-off, you must sit for the Post-UTME screening. UNILAG's Post-UTME is online and typically tests the same subjects as your JAMB exam. The aggregate formula used by UNILAG weights JAMB and Post-UTME scores together with O'Level results to produce a final admission score. Candidates are ranked by this aggregate — not JAMB alone.</p>
+    <p style="color:#475569;font-size:.93rem;line-height:1.75;margin-bottom:28px">Check UNILAG's official admissions portal at <strong>unilag.edu.ng</strong> and the JAMB CAPS portal once admissions open. Post-UTME forms are usually released 2–4 weeks after JAMB results.</p>
 
     <h2 class="sec-title">Frequently Asked Questions</h2>
     <ul class="faq-list">
