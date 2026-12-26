@@ -133,13 +133,14 @@ async function ebSignUp(name, email, password) {
   const { data, error } = await _sb.auth.signUp({
     email,
     password,
-    options: { data: { full_name: name } }
+    options: { data: { full_name: name }, emailRedirectTo: window.location.origin + '/login/' }
   });
   if (error) {
     _setAuthError(error);
     throw error;
   }
-  if (data?.user) _setAuthState(data.user);
+  if (data?.session) _setAuthState(data.session.user);
+  else window.ebAuth.loading = false;
   return data;
 }
 

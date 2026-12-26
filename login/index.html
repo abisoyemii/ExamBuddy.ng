@@ -449,7 +449,7 @@
     }
   }
 
-  document.addEventListener('eb:supabase-ready', initLoginPage);
+  window.addEventListener('eb:supabase-ready', initLoginPage);
   if (window._sbReady) initLoginPage();
 
   /* ── SIGN IN ── */
@@ -490,7 +490,8 @@
 
     setLoading('signup-btn', true);
     try {
-      await ebSignUp(name, email, pw);
+      const result = await ebSignUp(name, email, pw);
+      if (result.session) { window.location.href = '/dashboard/'; return; }
       document.getElementById('success-email').textContent = email;
       document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
       document.querySelectorAll('.auth-form').forEach(f => f.classList.remove('active'));

@@ -468,6 +468,10 @@ function showDashboardLoading() {
   document.getElementById('historyContainer').innerHTML = DASHBOARD_LOADING_HTML;
 }
 
+function hideDashboardLoading() {
+  dashboardLoading = false;
+}
+
 function showDashboardError(message) {
   dashboardLoading = false;
   document.getElementById('statTotal').textContent = '—';
@@ -696,7 +700,7 @@ async function initDashboard() {
   if (!user) return;
 
   await renderDashboard();
-  const name = user.user_metadata?.full_name || user.email.split('@')[0];
+  const name = user.full_name || user.email.split('@')[0];
   const h1 = document.querySelector('.dash-hero h1');
   if (h1) h1.textContent = '📊 ' + name + '\'s Dashboard';
 
@@ -706,7 +710,7 @@ async function initDashboard() {
   if (loginBtn) loginBtn.style.display = 'none';
 }
 
-document.addEventListener('eb:supabase-ready', initDashboard);
+window.addEventListener('eb:supabase-ready', initDashboard);
 if (window._sbReady) initDashboard();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
