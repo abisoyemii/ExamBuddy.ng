@@ -18,39 +18,39 @@
   <link rel="stylesheet" href="/css/style.css" /><link rel="stylesheet" href="/css/responsive.css" />
   <style>
     .quiz-shell{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:start}
-    .quiz-sidebar{position:sticky;top:88px;background:#fff;border:1px solid #E2E8F0;border-radius:20px;overflow:hidden}
-    .sb-sec{padding:18px 20px;border-bottom:1px solid #E2E8F0}
+    .quiz-sidebar{position:sticky;top:88px;background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:20px;overflow:hidden}
+    .sb-sec{padding:18px 20px;border-bottom:1px solid rgba(150,170,255,0.18)}
     .sb-sec:last-child{border-bottom:none}
     .sb-sec h4{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#94A3B8;margin-bottom:10px}
-    .fb{display:block;width:100%;text-align:left;padding:9px 14px;border-radius:8px;font-size:.86rem;font-weight:600;color:#475569;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
-    .fb:hover{background:#F1F5F9;color:#0A2463}
-    .fb.active{background:#0A2463;color:#fff}
+    .fb{display:block;width:100%;text-align:left;padding:9px 14px;border-radius:8px;font-size:.86rem;font-weight:600;color:#aab4dc;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
+    .fb:hover{background:#0d1430;color:#eef1ff}
+    .fb.active{background:#13205a;color:#fff}
     .yg{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
-    .yb{padding:7px;border-radius:8px;font-size:.82rem;font-weight:700;color:#475569;cursor:pointer;transition:all .18s;border:1px solid #E2E8F0;background:#fff;text-align:center}
-    .yb:hover{border-color:#0A2463;color:#0A2463}
+    .yb{padding:7px;border-radius:8px;font-size:.82rem;font-weight:700;color:#aab4dc;cursor:pointer;transition:all .18s;border:1px solid rgba(150,170,255,0.18);background:#111936;text-align:center}
+    .yb:hover{border-color:#5b7dff;color:#eef1ff}
     .yb.active{background:#EA580C;border-color:#EA580C;color:#fff}
     .sc{background:linear-gradient(135deg,#7C2D12,#EA580C);border-radius:14px;padding:18px;text-align:center;color:#fff}
     .sn{font-size:2.2rem;font-weight:800;color:#FED7AA}
     .sl{font-size:.75rem;color:rgba(255,255,255,.65);margin-top:2px}
     .qh{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:10px}
-    .qh h2{font-size:1.4rem;color:#0A2463}
-    .qc{font-size:.82rem;color:#64748B;background:#F1F5F9;padding:5px 14px;border-radius:999px}
-    .qcard{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:28px;margin-bottom:22px;transition:box-shadow .2s}
+    .qh h2{font-size:1.4rem;color:#eef1ff}
+    .qc{font-size:.82rem;color:#aab4dc;background:#0d1430;padding:5px 14px;border-radius:999px}
+    .qcard{background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:20px;padding:28px;margin-bottom:22px;transition:box-shadow .2s}
     .qcard:hover{box-shadow:0 4px 20px rgba(0,0,0,.08)}
     .qm{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-    .qn{font-size:.72rem;font-weight:800;color:#94A3B8;background:#F1F5F9;padding:3px 9px;border-radius:6px}
-    .qyr{font-size:.72rem;font-weight:700;color:#EA580C;background:rgba(234,88,12,.1);padding:3px 9px;border-radius:6px}
-    .qt{font-size:.97rem;color:#0A2463;font-weight:500;line-height:1.65;margin-bottom:18px}
+    .qn{font-size:.72rem;font-weight:800;color:#94A3B8;background:#0d1430;padding:3px 9px;border-radius:6px}
+    .qyr{font-size:.72rem;font-weight:700;color:#f9aa81;background:rgba(234,88,12,.1);padding:3px 9px;border-radius:6px}
+    .qt{font-size:.97rem;color:#eef1ff;font-weight:500;line-height:1.65;margin-bottom:18px}
     .opts{display:flex;flex-direction:column;gap:10px}
-    .ob{display:flex;align-items:center;gap:14px;padding:12px 17px;border-radius:12px;border:2px solid #E2E8F0;background:#fff;cursor:pointer;font-size:.9rem;color:#1E293B;font-family:inherit;text-align:left;transition:all .18s;font-weight:500;width:100%}
+    .ob{display:flex;align-items:center;gap:14px;padding:12px 17px;border-radius:12px;border:2px solid rgba(150,170,255,0.18);background:#111936;cursor:pointer;font-size:.9rem;color:#eef1ff;font-family:inherit;text-align:left;transition:all .18s;font-weight:500;width:100%}
     .ob:hover:not(:disabled){border-color:#EA580C;background:rgba(234,88,12,.04)}
-    .ol{width:28px;height:28px;border-radius:50%;background:#F1F5F9;color:#0A2463;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .18s}
+    .ol{width:28px;height:28px;border-radius:50%;background:#0d1430;color:#eef1ff;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .18s}
     .ob.correct{border-color:#059669;background:rgba(5,150,105,.07)}
     .ob.correct .ol{background:#059669;color:#fff}
     .ob.wrong{border-color:#EF4444;background:rgba(239,68,68,.07)}
     .ob.wrong .ol{background:#EF4444;color:#fff}
     .ob:disabled{cursor:default}
-    .exp{margin-top:14px;padding:13px 17px;background:rgba(5,150,105,.07);border-left:4px solid #059669;border-radius:0 10px 10px 0;font-size:.86rem;color:#475569;display:none}
+    .exp{margin-top:14px;padding:13px 17px;background:rgba(5,150,105,.07);border-left:4px solid #059669;border-radius:0 10px 10px 0;font-size:.86rem;color:#aab4dc;display:none}
     .exp.show{display:block}
     @media(max-width:900px){
       .quiz-shell{grid-template-columns:1fr}
@@ -99,6 +99,7 @@
   <meta name="twitter:title"       content="NABTEB Past Questions Practice – All Subjects | ExamBuddy Nigeria" />
   <meta name="twitter:description" content="Practice NABTEB past questions online. 300+ technical and business questions. Instant answers. Free." />
   <meta name="twitter:image"       content="https://exambuddy.ng/images/og-cover.png" />
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -106,9 +107,9 @@
 <section class="page-hero" style="background:linear-gradient(135deg,#7C2D12,#C2410C 50%,#EA580C);">
   <div class="container page-hero__inner">
     <span class="label label--white">🔧 NABTEB Practice Mode</span>
-    <h1>NABTEB Past Questions 2015–2024</h1>
+    <h1>NABTEB Practice Questions</h1>
     <p>Practice real NABTEB technical past questions with click-to-reveal answers and explanations. All technical subjects covered.</p>
-    <div class="badge-row"><span class="badge">8 Subjects</span><span class="badge">10 Years</span><span class="badge">300+ Questions</span><span class="badge">💡 Instant Answers</span></div>
+    <div class="badge-row"><span class="badge">8 Subjects</span><span class="badge">300+ Questions</span><span class="badge">💡 Instant Answers</span></div>
   </div>
 </section>
 <section class="section">
@@ -324,7 +325,7 @@ let currentSubject='english',currentYear='all',score=0,total=0;
 function buildYearGrid(){const g=document.getElementById('yearGrid');g.innerHTML=`<button class="yb active" onclick="setYear('all',this)">All</button>`;YEARS.forEach(y=>{g.innerHTML+=`<button class="yb" onclick="setYear(${y},this)">${y}</button>`});}
 function setSubject(s,el){currentSubject=s;document.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));el.classList.add('active');document.getElementById('qTitle').textContent=el.textContent;renderQuestions();}
 function setYear(y,el){currentYear=y;document.querySelectorAll('.yb').forEach(b=>b.classList.remove('active'));el.classList.add('active');renderQuestions();}
-function renderQuestions(){const data=NABTEB_DATA[currentSubject]||[];const filtered=currentYear==='all'?data:data.filter(q=>q.year===currentYear);const c=document.getElementById('questionsContainer');const ct=document.getElementById('qCount');if(!filtered.length){c.innerHTML=`<div style="text-align:center;padding:60px 20px;color:#64748B"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter. Try selecting "All" years.</p></div>`;ct.textContent='0 questions';return;}ct.textContent=`${filtered.length} question${filtered.length>1?'s':''}`;c.innerHTML=filtered.map((q,i)=>`<div class="qcard" id="qc${i}"><div class="qm"><span class="qn">Q${i+1}</span><span class="qyr">NABTEB ${q.year}</span></div><div class="qt">${q.q}</div><div class="opts">${q.opts.map((o,oi)=>{const l=['A','B','C','D'][oi];return`<button class="ob" onclick="ca(this,'${l}','${q.ans}',${i},'${q.exp.replace(/'/g,"\\'")}')"><span class="ol">${l}</span>${o.substring(3)}</button>`}).join('')}</div><div class="exp" id="ex${i}"></div></div>`).join('');}
+function renderQuestions(){const data=NABTEB_DATA[currentSubject]||[];const filtered=currentYear==='all'?data:data.filter(q=>q.year===currentYear);const c=document.getElementById('questionsContainer');const ct=document.getElementById('qCount');if(!filtered.length){c.innerHTML=`<div style="text-align:center;padding:60px 20px;color:#aab4dc"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter. Try selecting "All" years.</p></div>`;ct.textContent='0 questions';return;}ct.textContent=`${filtered.length} question${filtered.length>1?'s':''}`;c.innerHTML=filtered.map((q,i)=>`<div class="qcard" id="qc${i}"><div class="qm"><span class="qn">Q${i+1}</span><span class="qyr">NABTEB ${q.year}</span></div><div class="qt">${q.q}</div><div class="opts">${q.opts.map((o,oi)=>{const l=['A','B','C','D'][oi];return`<button class="ob" onclick="ca(this,'${l}','${q.ans}',${i},'${q.exp.replace(/'/g,"\\'")}')"><span class="ol">${l}</span>${o.substring(3)}</button>`}).join('')}</div><div class="exp" id="ex${i}"></div></div>`).join('');}
 function ca(btn,sel,cor,idx,exp){const card=document.getElementById(`qc${idx}`);const btns=card.querySelectorAll('.ob');btns.forEach(b=>b.disabled=true);if(sel===cor){btn.classList.add('correct');score++;total++;window.showToast&&showToast('✅ Correct!');}else{btn.classList.add('wrong');total++;btns.forEach(b=>{if(b.querySelector('.ol').textContent.trim()===cor)b.classList.add('correct');});window.showToast&&showToast('❌ Incorrect.');}document.getElementById(`ex${idx}`).innerHTML=`<strong>✏️ Explanation:</strong> ${exp}`;document.getElementById(`ex${idx}`).classList.add('show');document.getElementById('scoreNum').textContent=`${score}/${total}`;}
 function resetScore(){score=0;total=0;document.getElementById('scoreNum').textContent='0/0';window.showToast&&showToast('🔄 Score reset!');}
 buildYearGrid();renderQuestions();document.querySelectorAll('.fb').forEach(btn=>{btn.addEventListener('click',function(){setSubject(this.getAttribute('data-subject'),this);});});

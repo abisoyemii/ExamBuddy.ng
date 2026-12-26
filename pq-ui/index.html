@@ -33,38 +33,39 @@
     .uni-hero h1{color:#fff;font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:10px}
     .uni-hero p{color:rgba(255,255,255,.8);max-width:560px;font-size:1rem}
     .quiz-shell{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
-    .quiz-sidebar{position:sticky;top:88px;background:#fff;border:1px solid #E2E8F0;border-radius:18px;overflow:hidden}
-    .sidebar-section{padding:18px;border-bottom:1px solid #E2E8F0}
+    .quiz-sidebar{position:sticky;top:88px;background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:18px;overflow:hidden}
+    .sidebar-section{padding:18px;border-bottom:1px solid rgba(150,170,255,0.18)}
     .sidebar-section:last-child{border-bottom:none}
     .sidebar-section h4{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#94A3B8;margin-bottom:10px}
-    .filter-btn{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:8px;font-size:.87rem;font-weight:600;color:#475569;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
-    .filter-btn:hover{background:#F1F5F9;color:#064E3B}
+    .filter-btn{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:8px;font-size:.87rem;font-weight:600;color:#aab4dc;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
+    .filter-btn:hover{background:#0d1430;color:#84f6d8}
     .filter-btn.active{background:#059669;color:#fff}
     .score-box{background:linear-gradient(135deg,#064E3B,#065F46);border-radius:12px;padding:18px;text-align:center;color:#fff}
-    .score-box .s-num{font-size:2rem;font-weight:800;color:#34D399}
+    .score-box .s-num{font-size:2rem;font-weight:800;color:#8beeca}
     .score-box .s-lbl{font-size:.75rem;color:rgba(255,255,255,.65);margin-top:2px}
-    .question-card{background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:24px;margin-bottom:20px;transition:box-shadow .2s}
+    .question-card{background:#111936;border:1px solid rgba(150,170,255,0.18);border-radius:18px;padding:24px;margin-bottom:20px;transition:box-shadow .2s}
     .question-card:hover{box-shadow:0 4px 20px rgba(0,0,0,.08)}
     .q-meta{display:flex;gap:8px;margin-bottom:14px}
-    .q-num{font-size:.73rem;font-weight:800;color:#94A3B8;background:#F1F5F9;padding:3px 9px;border-radius:5px}
-    .q-year{font-size:.73rem;font-weight:700;color:#059669;background:rgba(5,150,105,.1);padding:3px 9px;border-radius:5px}
-    .q-text{font-size:.97rem;color:#0A2463;font-weight:500;line-height:1.65;margin-bottom:18px}
+    .q-num{font-size:.73rem;font-weight:800;color:#94A3B8;background:#0d1430;padding:3px 9px;border-radius:5px}
+    .q-year{font-size:.73rem;font-weight:700;color:#7ffbd4;background:rgba(5,150,105,.1);padding:3px 9px;border-radius:5px}
+    .q-text{font-size:.97rem;color:#eef1ff;font-weight:500;line-height:1.65;margin-bottom:18px}
     .options{display:flex;flex-direction:column;gap:9px}
-    .option-btn{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:11px;border:2px solid #E2E8F0;background:#fff;cursor:pointer;font-size:.91rem;color:#1E293B;font-family:inherit;text-align:left;transition:all .18s;font-weight:500;width:100%}
+    .option-btn{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:11px;border:2px solid rgba(150,170,255,0.18);background:#111936;cursor:pointer;font-size:.91rem;color:#eef1ff;font-family:inherit;text-align:left;transition:all .18s;font-weight:500;width:100%}
     .option-btn:hover:not(:disabled){border-color:#059669;background:rgba(5,150,105,.04)}
-    .option-btn .opt-letter{width:26px;height:26px;border-radius:50%;background:#F1F5F9;color:#064E3B;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .option-btn .opt-letter{width:26px;height:26px;border-radius:50%;background:#0d1430;color:#84f6d8;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
     .option-btn.correct{border-color:#059669;background:rgba(5,150,105,.07)}
     .option-btn.correct .opt-letter{background:#059669;color:#fff}
     .option-btn.wrong{border-color:#EF4444;background:rgba(239,68,68,.07)}
     .option-btn.wrong .opt-letter{background:#EF4444;color:#fff}
     .option-btn:disabled{cursor:default}
-    .explanation{margin-top:14px;padding:12px 16px;background:rgba(5,150,105,.07);border-left:4px solid #059669;border-radius:0 9px 9px 0;font-size:.86rem;color:#475569;display:none}
+    .explanation{margin-top:14px;padding:12px 16px;background:rgba(5,150,105,.07);border-left:4px solid #059669;border-radius:0 9px 9px 0;font-size:.86rem;color:#aab4dc;display:none}
     .explanation.show{display:block}
     .q-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:10px}
-    .q-header h2{font-size:1.3rem;color:#064E3B}
-    .q-count{font-size:.83rem;color:#64748B;background:#F1F5F9;padding:5px 12px;border-radius:999px}
+    .q-header h2{font-size:1.3rem;color:#84f6d8}
+    .q-count{font-size:.83rem;color:#aab4dc;background:#0d1430;padding:5px 12px;border-radius:999px}
     @media(max-width:860px){.quiz-shell{grid-template-columns:1fr}.quiz-sidebar{position:static}}
   </style>
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -80,7 +81,7 @@
 <section class="uni-hero">
   <div class="container">
     <span class="label label--white">🌿 University of Ibadan</span>
-    <h1>UI Post-UTME Past Questions</h1>
+    <h1>UI Post-UTME Practice Questions</h1>
     <p>Practice authentic University of Ibadan screening questions. Click any answer for instant feedback with detailed explanation.</p>
     <div class="badge-row" style="margin-top:16px;">
       <span class="badge">📚 6 Subjects</span>
@@ -112,7 +113,7 @@
           <button class="btn btn--outline btn--sm btn--full" style="margin-top:10px;" onclick="resetScore()">Reset Score</button>
         </div>
         <div class="sidebar-section">
-          <p style="font-size:.8rem;color:#64748B;line-height:1.6;">
+          <p style="font-size:.8rem;color:#aab4dc;line-height:1.6;">
             UI is one of Nigeria's most competitive universities. General cut-off: <strong>200</strong>. Medicine: <strong>280+</strong>. Law: <strong>240+</strong>.
           </p>
           <a href="/ui-cutoff/" class="btn btn--outline btn--sm btn--full" style="margin-top:10px;">View UI Cut-offs →</a>

@@ -52,68 +52,68 @@
 
   <style>
     /* ── Blog Layout ── */
-    .blog-hero { background: linear-gradient(135deg,#1A1A2E,#16213E 50%,#0F3460); padding: 64px 0 48px; }
+    .blog-hero { background: linear-gradient(135deg,#0b1233,#0b1233 50%,#13205a); padding: 64px 0 48px; }
     .blog-hero .label { background: rgba(255,255,255,.12); color: #fff; border-radius: 999px; padding: 6px 16px; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; display: inline-block; margin-bottom: 16px; }
     .blog-hero h1 { color: #fff; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.2; margin-bottom: 12px; }
     .blog-hero p { color: rgba(255,255,255,.75); font-size: 1.05rem; max-width: 560px; }
 
     /* ── Featured Post ── */
-    .featured-post { background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,.1); margin-bottom: 48px; display: grid; grid-template-columns: 1fr 1fr; }
+    .featured-post { background: #111936; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,.1); margin-bottom: 48px; display: grid; grid-template-columns: 1fr 1fr; }
     .featured-img { background: linear-gradient(135deg,#059669,#065F46); min-height: 320px; display: flex; align-items: center; justify-content: center; font-size: 6rem; }
     .featured-body { padding: 40px; display: flex; flex-direction: column; justify-content: center; }
-    .featured-tag { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: #059669; margin-bottom: 10px; }
-    .featured-body h2 { font-size: 1.6rem; color: #0A2463; line-height: 1.3; margin-bottom: 14px; }
-    .featured-body p { color: #475569; font-size: .95rem; line-height: 1.7; margin-bottom: 20px; }
+    .featured-tag { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: #7ffbd4; margin-bottom: 10px; }
+    .featured-body h2 { font-size: 1.6rem; color: #eef1ff; line-height: 1.3; margin-bottom: 14px; }
+    .featured-body p { color: #aab4dc; font-size: .95rem; line-height: 1.7; margin-bottom: 20px; }
     .featured-meta { font-size: .78rem; color: #94A3B8; margin-bottom: 20px; }
     @media(max-width:768px){ .featured-post { grid-template-columns: 1fr; } .featured-img { min-height: 200px; } .featured-body { padding: 24px; } }
 
     /* ── Blog Grid ── */
     .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 28px; margin-bottom: 48px; }
-    .blog-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 20px; overflow: hidden; transition: all .2s; cursor: pointer; }
+    .blog-card { background: #111936; border: 1px solid rgba(150,170,255,0.18); border-radius: 20px; overflow: hidden; transition: all .2s; cursor: pointer; }
     .blog-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,.1); transform: translateY(-3px); }
     .card-img { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
     .card-body { padding: 24px; }
     .card-tag { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; padding: 3px 10px; border-radius: 999px; display: inline-block; margin-bottom: 10px; }
-    .tag-jamb { background: rgba(37,99,235,.1); color: #2563EB; }
-    .tag-waec { background: rgba(5,150,105,.1); color: #059669; }
-    .tag-nysc { background: rgba(245,158,11,.1); color: #92400E; }
+    .tag-jamb { background: rgba(37,99,235,.1); color: #86a8f4; }
+    .tag-waec { background: rgba(5,150,105,.1); color: #7ffbd4; }
+    .tag-nysc { background: rgba(245,158,11,.1); color: #f3af86; }
     .tag-study { background: rgba(124,58,237,.1); color: #7C3AED; }
-    .tag-anxiety { background: rgba(239,68,68,.1); color: #DC2626; }
-    .tag-after { background: rgba(15,118,110,.1); color: #0F766E; }
-    .card-body h3 { font-size: 1.05rem; color: #0A2463; line-height: 1.4; margin-bottom: 10px; font-weight: 700; }
-    .card-body p { font-size: .87rem; color: #64748B; line-height: 1.6; margin-bottom: 14px; }
+    .tag-anxiety { background: rgba(239,68,68,.1); color: #ee8b8b; }
+    .tag-after { background: rgba(15,118,110,.1); color: #89f0e8; }
+    .card-body h3 { font-size: 1.05rem; color: #eef1ff; line-height: 1.4; margin-bottom: 10px; font-weight: 700; }
+    .card-body p { font-size: .87rem; color: #aab4dc; line-height: 1.6; margin-bottom: 14px; }
     .card-meta { font-size: .75rem; color: #94A3B8; display: flex; align-items: center; gap: 12px; }
-    .read-more { font-size: .82rem; font-weight: 700; color: #0A2463; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
-    .read-more:hover { color: #059669; }
+    .read-more { font-size: .82rem; font-weight: 700; color: #eef1ff; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+    .read-more:hover { color: #7ffbd4; }
 
     /* ── Article Modal / Full Content ── */
     .article-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 2000; overflow-y: auto; padding: 40px 20px; }
     .article-overlay.open { display: flex; justify-content: center; align-items: flex-start; }
-    .article-modal { background: #fff; border-radius: 24px; max-width: 800px; width: 100%; padding: 48px 52px; position: relative; margin: auto; }
+    .article-modal { background: #111936; border-radius: 24px; max-width: 800px; width: 100%; padding: 48px 52px; position: relative; margin: auto; }
     @media(max-width:640px){ .article-modal { padding: 28px 20px; } }
-    .close-article { position: absolute; top: 20px; right: 24px; background: #F1F5F9; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #475569; transition: all .18s; }
+    .close-article { position: absolute; top: 20px; right: 24px; background: #0d1430; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #aab4dc; transition: all .18s; }
     .close-article:hover { background: #EF4444; color: #fff; }
     .article-modal .art-tag { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 12px; display: inline-block; padding: 4px 12px; border-radius: 999px; }
-    .article-modal h1 { font-size: clamp(1.4rem,3vw,2rem); color: #0A2463; line-height: 1.3; margin-bottom: 12px; font-family: 'Lora', serif; }
-    .article-modal .art-meta { font-size: .8rem; color: #94A3B8; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid #E2E8F0; }
-    .article-modal .art-intro { font-size: 1.05rem; color: #334155; line-height: 1.75; font-family: 'Lora', serif; font-style: italic; margin-bottom: 28px; padding: 20px 24px; background: #F8FAFC; border-left: 4px solid #059669; border-radius: 0 12px 12px 0; }
-    .article-modal h2 { font-size: 1.2rem; color: #0A2463; margin: 32px 0 12px; font-weight: 800; border-bottom: 2px solid #F1F5F9; padding-bottom: 8px; }
-    .article-modal h3 { font-size: 1rem; color: #1E293B; margin: 20px 0 8px; font-weight: 700; }
-    .article-modal p { font-size: .95rem; color: #475569; line-height: 1.75; margin-bottom: 16px; }
+    .article-modal h1 { font-size: clamp(1.4rem,3vw,2rem); color: #eef1ff; line-height: 1.3; margin-bottom: 12px; font-family: 'Lora', serif; }
+    .article-modal .art-meta { font-size: .8rem; color: #94A3B8; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid rgba(150,170,255,0.18); }
+    .article-modal .art-intro { font-size: 1.05rem; color: #eef1ff; line-height: 1.75; font-family: 'Lora', serif; font-style: italic; margin-bottom: 28px; padding: 20px 24px; background: #0d1430; border-left: 4px solid #059669; border-radius: 0 12px 12px 0; }
+    .article-modal h2 { font-size: 1.2rem; color: #eef1ff; margin: 32px 0 12px; font-weight: 800; border-bottom: 2px solid rgba(150,170,255,0.18); padding-bottom: 8px; }
+    .article-modal h3 { font-size: 1rem; color: #eef1ff; margin: 20px 0 8px; font-weight: 700; }
+    .article-modal p { font-size: .95rem; color: #aab4dc; line-height: 1.75; margin-bottom: 16px; }
     .article-modal ul, .article-modal ol { margin: 0 0 16px 20px; }
-    .article-modal li { font-size: .95rem; color: #475569; line-height: 1.7; margin-bottom: 6px; }
+    .article-modal li { font-size: .95rem; color: #aab4dc; line-height: 1.7; margin-bottom: 6px; }
     .article-modal .tip-box { background: linear-gradient(135deg, rgba(5,150,105,.07), rgba(5,150,105,.03)); border: 1px solid rgba(5,150,105,.2); border-radius: 14px; padding: 20px 24px; margin: 20px 0; }
-    .article-modal .tip-box strong { color: #065F46; display: block; margin-bottom: 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+    .article-modal .tip-box strong { color: #82f7d6; display: block; margin-bottom: 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
     .article-modal .warning-box { background: rgba(245,158,11,.07); border: 1px solid rgba(245,158,11,.25); border-radius: 14px; padding: 20px 24px; margin: 20px 0; }
-    .article-modal .warning-box strong { color: #92400E; display: block; margin-bottom: 8px; font-size: .85rem; }
+    .article-modal .warning-box strong { color: #f3af86; display: block; margin-bottom: 8px; font-size: .85rem; }
     .article-modal .num-list { counter-reset: num; list-style: none; margin: 0 0 20px; padding: 0; }
     .article-modal .num-list li { counter-increment: num; display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
-    .article-modal .num-list li::before { content: counter(num); background: #0A2463; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: .78rem; flex-shrink: 0; margin-top: 2px; }
+    .article-modal .num-list li::before { content: counter(num); background: #13205a; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: .78rem; flex-shrink: 0; margin-top: 2px; }
     .article-modal table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: .88rem; }
-    .article-modal th { background: #0A2463; color: #fff; padding: 10px 14px; text-align: left; font-size: .8rem; }
-    .article-modal td { padding: 10px 14px; border-bottom: 1px solid #E2E8F0; color: #334155; }
-    .article-modal tr:nth-child(even) td { background: #F8FAFC; }
-    .art-cta { background: linear-gradient(135deg,#0A2463,#1A3A6B); border-radius: 16px; padding: 28px; text-align: center; margin-top: 36px; color: #fff; }
+    .article-modal th { background: #13205a; color: #fff; padding: 10px 14px; text-align: left; font-size: .8rem; }
+    .article-modal td { padding: 10px 14px; border-bottom: 1px solid rgba(150,170,255,0.18); color: #eef1ff; }
+    .article-modal tr:nth-child(even) td { background: #0d1430; }
+    .art-cta { background: linear-gradient(135deg,#13205a,#13205a); border-radius: 16px; padding: 28px; text-align: center; margin-top: 36px; color: #fff; }
     .art-cta h3 { color: #fff; margin-bottom: 8px; }
     .art-cta p { color: rgba(255,255,255,.75); font-size: .9rem; margin-bottom: 16px; }
     .art-cta .btn-cta { background: #059669; color: #fff; padding: 12px 28px; border-radius: 10px; font-weight: 700; font-size: .92rem; text-decoration: none; display: inline-block; }
@@ -121,8 +121,8 @@
 
     /* ── Categories ── */
     .categories-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 36px; }
-    .cat-chip { padding: 8px 18px; border-radius: 999px; font-size: .83rem; font-weight: 700; border: 2px solid #E2E8F0; background: #fff; cursor: pointer; transition: all .18s; color: #475569; }
-    .cat-chip:hover, .cat-chip.active { background: #0A2463; border-color: #0A2463; color: #fff; }
+    .cat-chip { padding: 8px 18px; border-radius: 999px; font-size: .83rem; font-weight: 700; border: 2px solid rgba(150,170,255,0.18); background: #111936; cursor: pointer; transition: all .18s; color: #aab4dc; }
+    .cat-chip:hover, .cat-chip.active { background: #13205a; border-color: #5b7dff; color: #fff; }
 
     /* ── Newsletter ── */
     .newsletter-box { background: linear-gradient(135deg,#059669,#047857); border-radius: 20px; padding: 40px; text-align: center; color: #fff; margin-top: 48px; }
@@ -130,12 +130,13 @@
     .newsletter-box p { opacity: .85; margin-bottom: 24px; font-size: .95rem; }
     .nl-form { display: flex; gap: 10px; max-width: 420px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
     .nl-input { flex: 1; min-width: 200px; padding: 12px 16px; border-radius: 10px; border: none; font-family: inherit; font-size: .9rem; outline: none; }
-    .nl-btn { background: #0A2463; color: #fff; border: none; border-radius: 10px; padding: 12px 24px; font-weight: 700; font-size: .9rem; cursor: pointer; font-family: inherit; white-space: nowrap; }
+    .nl-btn { background: #13205a; color: #fff; border: none; border-radius: 10px; padding: 12px 24px; font-weight: 700; font-size: .9rem; cursor: pointer; font-family: inherit; white-space: nowrap; }
     .nl-btn:hover { background: #1E3A8A; }
   </style>
   <meta name="theme-color" content="#0A2463" />
   <link rel="icon" href="/images/favicon image.png" />
   <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -189,7 +190,7 @@
 
       <!-- Card 2 -->
       <div class="blog-card" data-cat="waec" onclick="openArticle('a2')">
-        <div class="card-img" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0);">📝</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#163b28,#163b2a);">📝</div>
         <div class="card-body">
           <span class="card-tag tag-waec">WAEC</span>
           <h3>10 Proven Strategies to Score A1 in WAEC English Language</h3>
@@ -201,7 +202,7 @@
 
       <!-- Card 3 -->
       <div class="blog-card" data-cat="study" onclick="openArticle('a3')">
-        <div class="card-img" style="background:linear-gradient(135deg,#EDE9FE,#DDD6FE);">⏰</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1d163b,#1d163b);">⏰</div>
         <div class="card-body">
           <span class="card-tag tag-study">Study Skills</span>
           <h3>How to Create a Study Timetable That You Will Actually Follow</h3>
@@ -213,7 +214,7 @@
 
       <!-- Card 4 -->
       <div class="blog-card" data-cat="nysc" onclick="openArticle('a4')">
-        <div class="card-img" style="background:linear-gradient(135deg,#FEF3C7,#FDE68A);">🏕️</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#3b3416,#FDE68A);">🏕️</div>
         <div class="card-body">
           <span class="card-tag tag-nysc">NYSC</span>
           <h3>NYSC Camp Survival Guide: What Nobody Actually Tells You</h3>
@@ -225,7 +226,7 @@
 
       <!-- Card 5 -->
       <div class="blog-card" data-cat="anxiety" onclick="openArticle('a5')">
-        <div class="card-img" style="background:linear-gradient(135deg,#FEE2E2,#FECACA);">😰</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#3b1616,#3b1616);">😰</div>
         <div class="card-body">
           <span class="card-tag tag-anxiety">Exam Anxiety</span>
           <h3>Managing Exam Anxiety: Practical Techniques That Actually Work</h3>
@@ -237,7 +238,7 @@
 
       <!-- Card 6 -->
       <div class="blog-card" data-cat="waec" onclick="openArticle('a6')">
-        <div class="card-img" style="background:linear-gradient(135deg,#D1FAE5,#6EE7B7);">⚗️</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#163b28,#6EE7B7);">⚗️</div>
         <div class="card-body">
           <span class="card-tag tag-waec">WAEC</span>
           <h3>Pass WAEC Chemistry in 8 Weeks: A Focused Study Plan</h3>
@@ -249,7 +250,7 @@
 
       <!-- Card 7 -->
       <div class="blog-card" data-cat="after" onclick="openArticle('a7')">
-        <div class="card-img" style="background:linear-gradient(135deg,#CCFBF1,#99F6E4);">🎓</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#163b33,#163b34);">🎓</div>
         <div class="card-body">
           <span class="card-tag tag-after">After School</span>
           <h3>What to Do While Waiting for Your WAEC Results</h3>
@@ -261,7 +262,7 @@
 
       <!-- Card 8 -->
       <div class="blog-card" data-cat="jamb" onclick="openArticle('a8')">
-        <div class="card-img" style="background:linear-gradient(135deg,#DBEAFE,#BFDBFE);">📱</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#16263b,#16273b);">📱</div>
         <div class="card-body">
           <span class="card-tag tag-jamb">JAMB</span>
           <h3>JAMB Subject Combinations for Every Course in Nigeria (2026)</h3>
@@ -276,7 +277,7 @@
     <!-- Newsletter -->
     <div class="newsletter-box">
       <h3>📬 Get New Articles In Your Inbox</h3>
-      <p>Join 12,000+ Nigerian students who get free study tips, exam updates and guides every week.</p>
+      <p>Get free study tips, exam updates and guides every week.</p>
       <div class="nl-form">
         <input class="nl-input" type="email" placeholder="Your email address" />
         <button class="nl-btn">Subscribe Free</button>
