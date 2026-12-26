@@ -6,18 +6,14 @@
 (function () {
 
   /* ---- Topbar ---- */
-  const topbarHTML = `
-  <div class="topbar" id="topbar">
-    <span>📣 WAEC 2026 examinations are coming soon! <a href="/waec/">Get our free preparation guide and stay ahead &rarr;</a></span>
-    <button class="topbar__close" id="topbarClose" aria-label="Dismiss announcement">&#10005;</button>
-  </div>`;
+  const topbarHTML = '';
 
   /* ---- Navbar ---- */
   const navHTML = `
 <nav class="navbar" id="navbar">
   <div class="navbar__inner">
     <a href="/" class="navbar__logo">
-      <img src="/images/logo.png" alt="ExamBuddy Nigeria" style="height:42px;width:auto;display:block;">
+      <img class="brand-logo" src="/images/logo.png" alt="ExamBuddy Nigeria">
     </a>
     <div class="navbar__links">
       <a href="/"          data-page="index">Home</a>
@@ -48,7 +44,7 @@
       <a href="/dashboard/" id="eb-dashboard-btn" class="btn btn--blue btn--sm" style="display:none;align-items:center;gap:6px;">
         📊 Dashboard
       </a>
-      <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#F1F5F9;color:#0A2463;border:1px solid #E2E8F0;">
+      <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#0d1430;color:#eef1ff;border:1px solid rgba(150,170,255,0.18);">
         🚪 Log Out
       </button>
     </div>
@@ -73,26 +69,14 @@
     <a href="/about/">ℹ️ About</a>
     <a href="/dashboard/">📊 My Dashboard</a>
     <a href="/contact/">📧 Contact</a>
-    <div style="border-top:1px solid #E2E8F0;margin:8px 0;"></div>
+    <div style="border-top:1px solid rgba(150,170,255,0.18);margin:8px 0;"></div>
     <a href="/login/" id="mob-login-btn" class="btn btn--primary">👤 Log In / Sign Up</a>
     <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">🚪 Log Out</button>
   </div>
 </nav>`;
 
   /* ---- Newsletter ---- */
-  const newsletterHTML = `
-  <section class="newsletter">
-    <div class="container newsletter__inner">
-      <div>
-        <h2>Stay Exam-Ready 📬</h2>
-        <p>Get free study tips, past questions, and exam updates delivered to your inbox.</p>
-      </div>
-      <form class="newsletter-form" onsubmit="event.preventDefault();window.showToast&&showToast('🎉 Subscribed! Watch your inbox.')">
-        <input type="email" placeholder="Enter your email address" required aria-label="Email address" />
-        <button type="submit" class="btn btn--primary">Subscribe Free</button>
-      </form>
-    </div>
-  </section>`;
+  const newsletterHTML = '';
 
   /* ---- Footer ---- */
   const footerHTML = `
@@ -104,13 +88,8 @@
             <div class="navbar__logo-mark">E</div>
             ExamBuddy Nigeria
           </div>
-          <p>Your ultimate Nigerian exam companion. Free guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, IELTS, and more.</p>
-          <div class="social-links">
-            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
-            <a href="#" class="social-link" aria-label="Instagram">📷</a>
-            <a href="#" class="social-link" aria-label="Facebook">f</a>
-            <a href="#" class="social-link" aria-label="YouTube">▶</a>
-          </div>
+          <p>An independent study site, not affiliated with any exam body. Guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, IELTS, and more.</p>
+          
         </div>
         <div class="footer__col">
           <h5>Exam Guides</h5>

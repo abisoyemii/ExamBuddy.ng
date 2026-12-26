@@ -111,7 +111,7 @@ with open('audit_results.txt', 'w', encoding='utf-8') as out:
 
     # robots.txt
     rb = open(os.path.join(BASE,'robots.txt'), encoding='utf-8').read()
-    out.write(f'ROBOTS: sitemap_ok={"https://exambuddy.ng/sitemap.xml" in rb}\n')
+    out.write(f'ROBOTS: sitemap_ok={"https://www.exambuddy.com.ng/sitemap.xml" in rb}\n')
 
     # 404 page
     out.write(f'404 PAGE: {"exists" if os.path.exists(os.path.join(BASE,"404.html")) else "MISSING"}\n')

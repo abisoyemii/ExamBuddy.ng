@@ -10,9 +10,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
   <meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
-  <title>JAMB Past Questions 2014–2025 – CBT Practice Mode | ExamBuddy Nigeria</title>
-  <meta name="description" content="Practice JAMB UTME past questions online. All subjects 2014-2025. Use of English, Mathematics, Biology, Chemistry, Physics, Economics, Government, Literature, Geography, Commerce, Accounting, CRS/IRS. Instant answers." />
-  <link rel="canonical" href="https://exambuddy.ng/pq-jamb/" />
+  <title>JAMB Past Questions Prep: Free Practice Online | ExamBuddy</title>
+  <meta name="description" content="Preparing with JAMB past questions? Practise JAMB questions free online by subject, check your answers and see explanations on your phone." />
+  <link rel="canonical" href="https://www.exambuddy.com.ng/pq-jamb/" />
   <link rel="icon" href="/images/favicon image.png" />
   
   
@@ -23,41 +23,41 @@
 
   <style>
     .quiz-shell { display: grid; grid-template-columns: 310px 1fr; gap: 32px; align-items: start; }
-    .quiz-sidebar { position: sticky; top: 88px; background: #fff; border: 1px solid #E2E8F0; border-radius: 20px; overflow: hidden; }
-    .sidebar-section { padding: 20px; border-bottom: 1px solid #E2E8F0; }
+    .quiz-sidebar { position: sticky; top: 88px; background: #111936; border: 1px solid rgba(150,170,255,0.18); border-radius: 20px; overflow: hidden; }
+    .sidebar-section { padding: 20px; border-bottom: 1px solid rgba(150,170,255,0.18); }
     .sidebar-section:last-child { border-bottom: none; }
     .sidebar-section h4 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #94A3B8; margin-bottom: 12px; }
-    .filter-btn { display: block; width: 100%; text-align: left; padding: 9px 14px; border-radius: 8px; font-size: .88rem; font-weight: 600; color: #475569; cursor: pointer; transition: all .18s; border: none; background: none; font-family: inherit; }
-    .filter-btn:hover { background: #F1F5F9; color: #0A2463; }
-    .filter-btn.active { background: #0A2463; color: #fff; }
+    .filter-btn { display: block; width: 100%; text-align: left; padding: 9px 14px; border-radius: 8px; font-size: .88rem; font-weight: 600; color: #aab4dc; cursor: pointer; transition: all .18s; border: none; background: none; font-family: inherit; }
+    .filter-btn:hover { background: #0d1430; color: #eef1ff; }
+    .filter-btn.active { background: #13205a; color: #fff; }
     .year-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 6px; }
-    .year-btn { padding: 7px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #475569; cursor: pointer; transition: all .18s; border: 1px solid #E2E8F0; background: #fff; text-align: center; }
-    .year-btn:hover { border-color: #0A2463; color: #0A2463; }
+    .year-btn { padding: 7px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #aab4dc; cursor: pointer; transition: all .18s; border: 1px solid rgba(150,170,255,0.18); background: #111936; text-align: center; }
+    .year-btn:hover { border-color: #5b7dff; color: #eef1ff; }
     .year-btn.active { background: #059669; border-color: #059669; color: #fff; }
-    .score-box { background: linear-gradient(135deg,#0A2463,#1A3A6B); border-radius: 14px; padding: 20px; text-align: center; color: #fff; }
-    .score-box .s-num { font-size: 2.2rem; font-weight: 800; color: #10B981; }
+    .score-box { background: linear-gradient(135deg,#13205a,#13205a); border-radius: 14px; padding: 20px; text-align: center; color: #fff; }
+    .score-box .s-num { font-size: 2.2rem; font-weight: 800; color: #85f4d0; }
     .score-box .s-lbl { font-size: .78rem; color: rgba(255,255,255,.65); margin-top: 2px; }
     .q-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 12px; }
-    .q-header h2 { font-size: 1.4rem; color: #0A2463; }
-    .q-count { font-size: .85rem; color: #64748B; background: #F1F5F9; padding: 6px 14px; border-radius: 999px; }
-    .question-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; margin-bottom: 24px; transition: box-shadow .2s; }
+    .q-header h2 { font-size: 1.4rem; color: #eef1ff; }
+    .q-count { font-size: .85rem; color: #aab4dc; background: #0d1430; padding: 6px 14px; border-radius: 999px; }
+    .question-card { background: #111936; border: 1px solid rgba(150,170,255,0.18); border-radius: 20px; padding: 28px; margin-bottom: 24px; transition: box-shadow .2s; }
     .question-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,.08); }
     .q-meta { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
-    .q-num  { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #F1F5F9; padding: 4px 10px; border-radius: 6px; }
-    .q-year { font-size: .75rem; font-weight: 700; color: #2563EB; background: rgba(37,99,235,.1); padding: 4px 10px; border-radius: 6px; }
-    .q-text { font-size: 1rem; color: #0A2463; font-weight: 500; line-height: 1.65; margin-bottom: 20px; }
+    .q-num  { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #0d1430; padding: 4px 10px; border-radius: 6px; }
+    .q-year { font-size: .75rem; font-weight: 700; color: #86a8f4; background: rgba(37,99,235,.1); padding: 4px 10px; border-radius: 6px; }
+    .q-text { font-size: 1rem; color: #eef1ff; font-weight: 500; line-height: 1.65; margin-bottom: 20px; }
     .options { display: flex; flex-direction: column; gap: 10px; }
-    .option-btn { display: flex; align-items: center; gap: 14px; padding: 13px 18px; border-radius: 12px; border: 2px solid #E2E8F0; background: #fff; cursor: pointer; font-size: .93rem; color: #1E293B; font-family: inherit; text-align: left; transition: all .18s ease; font-weight: 500; width: 100%; }
+    .option-btn { display: flex; align-items: center; gap: 14px; padding: 13px 18px; border-radius: 12px; border: 2px solid rgba(150,170,255,0.18); background: #111936; cursor: pointer; font-size: .93rem; color: #eef1ff; font-family: inherit; text-align: left; transition: all .18s ease; font-weight: 500; width: 100%; }
     .option-btn:hover:not(:disabled) { border-color: #2563EB; background: rgba(37,99,235,.04); }
-    .option-btn .opt-letter { width: 28px; height: 28px; border-radius: 50%; background: #F1F5F9; color: #0A2463; font-weight: 800; font-size: .8rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .18s; }
+    .option-btn .opt-letter { width: 28px; height: 28px; border-radius: 50%; background: #0d1430; color: #eef1ff; font-weight: 800; font-size: .8rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .18s; }
     .option-btn.correct { border-color: #059669; background: rgba(5,150,105,.07); }
     .option-btn.correct .opt-letter { background: #059669; color: #fff; }
     .option-btn.wrong { border-color: #EF4444; background: rgba(239,68,68,.07); }
     .option-btn.wrong .opt-letter { background: #EF4444; color: #fff; }
     .option-btn:disabled { cursor: default; }
-    .explanation { margin-top: 16px; padding: 14px 18px; background: rgba(5,150,105,.07); border-left: 4px solid #059669; border-radius: 0 10px 10px 0; font-size: .88rem; color: #475569; display: none; }
+    .explanation { margin-top: 16px; padding: 14px 18px; background: rgba(5,150,105,.07); border-left: 4px solid #059669; border-radius: 0 10px 10px 0; font-size: .88rem; color: #aab4dc; display: none; }
     .explanation.show { display: block; }
-    .no-results { text-align: center; padding: 80px 20px; color: #64748B; }
+    .no-results { text-align: center; padding: 80px 20px; color: #aab4dc; }
     .no-results .icon { font-size: 3rem; margin-bottom: 16px; }
     @media(max-width:900px){ .quiz-shell { grid-template-columns: 1fr; } .quiz-sidebar { position: static; } .year-grid { grid-template-columns: repeat(4,1fr); } }
     @media(max-width:480px){ .year-grid { grid-template-columns: repeat(3,1fr); } }
@@ -68,17 +68,18 @@
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
   <meta property="og:type"        content="website" />
   <meta property="og:site_name"   content="ExamBuddy Nigeria" />
-  <meta property="og:url"         content="https://exambuddy.ng/pq-jamb/" />
-  <meta property="og:title"       content="JAMB CBT Past Questions Practice – All Subjects | ExamBuddy Nigeria" />
-  <meta property="og:description" content="Practice JAMB UTME past questions in CBT mode. 400+ questions across all subjects, 2015–2024. Free." />
-  <meta property="og:image"       content="https://exambuddy.ng/images/og-cover.png" />
+  <meta property="og:url"         content="https://www.exambuddy.com.ng/pq-jamb/" />
+  <meta property="og:title"       content="JAMB Past Questions Prep: Free Practice Online | ExamBuddy" />
+  <meta property="og:description" content="Preparing with JAMB past questions? Practise JAMB questions free online by subject, check your answers and see explanations on your phone." />
+  <meta property="og:image"       content="https://www.exambuddy.com.ng/images/og-cover.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale"      content="en_NG" />
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="JAMB CBT Past Questions Practice – All Subjects | ExamBuddy Nigeria" />
-  <meta name="twitter:description" content="Practice JAMB UTME past questions in CBT mode. 400+ questions across all subjects, 2015–2024. Free." />
-  <meta name="twitter:image"       content="https://exambuddy.ng/images/og-cover.png" />
+  <meta name="twitter:title"       content="JAMB Past Questions Prep: Free Practice Online | ExamBuddy" />
+  <meta name="twitter:description" content="Preparing with JAMB past questions? Practise JAMB questions free online by subject, check your answers and see explanations on your phone." />
+  <meta name="twitter:image"       content="https://www.exambuddy.com.ng/images/og-cover.png" />
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -94,11 +95,11 @@
 <section class="page-hero" style="background:linear-gradient(135deg,#064E3B,#065F46 50%,#059669);">
   <div class="container page-hero__inner">
     <span class="label label--white">🎯 JAMB CBT Practice</span>
-    <h1>JAMB Past Questions 2014–2025</h1>
+    <h1>JAMB Practice Questions</h1>
     <p>Simulate JAMB CBT conditions. Click your answer — get instant feedback with explanation. Aim for 40 seconds per question.</p>
     <div class="badge-row">
       <span class="badge">12 Subjects</span>
-      <span class="badge">12 Years</span>
+      
       <span class="badge">⚡ CBT Style</span>
       <span class="badge">📋 Examiner Mode</span>
     </div>
@@ -125,26 +126,26 @@ body.cbt-result .breadcrumb { display: none; }
 
 /* ── PRE-EXAM SETUP CARD (sits inside the normal section layout) ── */
 .cbt-setup-card {
-  background: #fff;
-  border: 1px solid #E2E8F0;
+  background: #111936;
+  border: 1px solid rgba(150,170,255,0.18);
   border-radius: 20px;
   padding: 48px 40px;
   max-width: 720px;
   margin: 0 auto 40px;
   text-align: center;
 }
-.cbt-setup-card h2 { color: #0A2463; margin-bottom: 10px; }
-.cbt-setup-card p { color: #64748B; margin-bottom: 28px; }
+.cbt-setup-card h2 { color: #eef1ff; margin-bottom: 10px; }
+.cbt-setup-card p { color: #aab4dc; margin-bottom: 28px; }
 .cbt-setup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 32px; }
-.cbt-setup-item { background: #F8FAFC; border: 2px solid #E2E8F0; border-radius: 14px; padding: 20px 16px; cursor: pointer; transition: all .2s; }
-.cbt-setup-item:hover { border-color: #0A2463; background: rgba(10,36,99,.03); }
+.cbt-setup-item { background: #0d1430; border: 2px solid rgba(150,170,255,0.18); border-radius: 14px; padding: 20px 16px; cursor: pointer; transition: all .2s; }
+.cbt-setup-item:hover { border-color: #5b7dff; background: rgba(10,36,99,.03); }
 .cbt-setup-item.selected { border-color: #059669; background: rgba(5,150,105,.06); }
 .cbt-setup-item .si-icon { font-size: 2rem; margin-bottom: 8px; }
-.cbt-setup-item .si-name { font-weight: 700; color: #0A2463; font-size: .95rem; }
-.cbt-setup-item .si-count { font-size: .78rem; color: #64748B; margin-top: 3px; }
+.cbt-setup-item .si-name { font-weight: 700; color: #eef1ff; font-size: .95rem; }
+.cbt-setup-item .si-count { font-size: .78rem; color: #aab4dc; margin-top: 3px; }
 .cbt-setup-info { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
-.cbt-info-badge { background: #F1F5F9; border-radius: 10px; padding: 10px 20px; font-size: .88rem; font-weight: 600; color: #334155; }
-.cbt-info-badge strong { color: #0A2463; }
+.cbt-info-badge { background: #0d1430; border-radius: 10px; padding: 10px 20px; font-size: .88rem; font-weight: 600; color: #eef1ff; }
+.cbt-info-badge strong { color: #eef1ff; }
 .cbt-start-btn { font-size: 1.05rem; padding: 15px 40px; }
 
 /* ── FULLSCREEN EXAM WRAPPER ── */
@@ -152,12 +153,12 @@ body.cbt-result .breadcrumb { display: none; }
   display: none;
   flex-direction: column;
   min-height: 100vh;
-  background: #F8FAFC;
+  background: #0d1430;
 }
 
 /* Exam header bar */
 .cbt-exam-header {
-  background: #0A2463;
+  background: #13205a;
   color: #fff;
   padding: 0 24px;
   height: 60px;
@@ -234,29 +235,29 @@ body.cbt-result .breadcrumb { display: none; }
   font-family: 'Outfit', sans-serif;
   cursor: pointer;
   transition: all .18s;
-  border: 2px solid #E2E8F0;
-  background: #fff;
-  color: #334155;
+  border: 2px solid rgba(150,170,255,0.18);
+  background: #111936;
+  color: #eef1ff;
 }
-.cbt-nav-btn:hover:not(:disabled) { border-color: #0A2463; color: #0A2463; }
+.cbt-nav-btn:hover:not(:disabled) { border-color: #5b7dff; color: #eef1ff; }
 .cbt-nav-btn:disabled { opacity: .4; cursor: not-allowed; }
-.cbt-nav-btn.review-btn { border-color: #F59E0B; color: #92400E; background: #FFFBEB; }
+.cbt-nav-btn.review-btn { border-color: #F59E0B; color: #f3af86; background: #3b3416; }
 .cbt-nav-btn.review-btn.marked { background: #F59E0B; color: #fff; border-color: #F59E0B; }
 
-.cbt-q-info { font-size: .82rem; color: #64748B; margin-left: auto; font-weight: 600; }
+.cbt-q-info { font-size: .82rem; color: #aab4dc; margin-left: auto; font-weight: 600; }
 
 /* The question card — reuses existing .question-card styles */
 .cbt-question-card {
-  background: #fff;
-  border: 1px solid #E2E8F0;
+  background: #111936;
+  border: 1px solid rgba(150,170,255,0.18);
   border-radius: 20px;
   padding: 28px;
   margin-bottom: 20px;
 }
 .cbt-q-meta { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
-.cbt-q-num  { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #F1F5F9; padding: 4px 10px; border-radius: 6px; }
-.cbt-q-year { font-size: .75rem; font-weight: 700; color: #2563EB; background: rgba(37,99,235,.1); padding: 4px 10px; border-radius: 6px; }
-.cbt-q-text { font-size: 1rem; color: #0A2463; font-weight: 500; line-height: 1.65; margin-bottom: 20px; }
+.cbt-q-num  { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #0d1430; padding: 4px 10px; border-radius: 6px; }
+.cbt-q-year { font-size: .75rem; font-weight: 700; color: #86a8f4; background: rgba(37,99,235,.1); padding: 4px 10px; border-radius: 6px; }
+.cbt-q-text { font-size: 1rem; color: #eef1ff; font-weight: 500; line-height: 1.65; margin-bottom: 20px; }
 .cbt-options { display: flex; flex-direction: column; gap: 10px; }
 
 /* CBT option buttons — same look as existing .option-btn */
@@ -266,11 +267,11 @@ body.cbt-result .breadcrumb { display: none; }
   gap: 14px;
   padding: 13px 18px;
   border-radius: 12px;
-  border: 2px solid #E2E8F0;
-  background: #fff;
+  border: 2px solid rgba(150,170,255,0.18);
+  background: #111936;
   cursor: pointer;
   font-size: .93rem;
-  color: #1E293B;
+  color: #eef1ff;
   font-family: 'Outfit', sans-serif;
   text-align: left;
   transition: all .18s ease;
@@ -281,14 +282,14 @@ body.cbt-result .breadcrumb { display: none; }
 .cbt-opt .opt-letter {
   width: 28px; height: 28px;
   border-radius: 50%;
-  background: #F1F5F9;
-  color: #0A2463;
+  background: #0d1430;
+  color: #eef1ff;
   font-weight: 800; font-size: .8rem;
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0; transition: all .18s;
 }
-.cbt-opt.selected { border-color: #0A2463; background: rgba(10,36,99,.06); }
-.cbt-opt.selected .opt-letter { background: #0A2463; color: #fff; }
+.cbt-opt.selected { border-color: #5b7dff; background: rgba(10,36,99,.06); }
+.cbt-opt.selected .opt-letter { background: #13205a; color: #fff; }
 /* Post-submit result colours */
 .cbt-opt.correct { border-color: #059669; background: rgba(5,150,105,.07); }
 .cbt-opt.correct .opt-letter { background: #059669; color: #fff; }
@@ -302,15 +303,15 @@ body.cbt-result .breadcrumb { display: none; }
   border-left: 4px solid #059669;
   border-radius: 0 10px 10px 0;
   font-size: .88rem;
-  color: #475569;
+  color: #aab4dc;
   display: none;
 }
 .cbt-explanation.show { display: block; }
 
 /* Sidebar panel */
 .cbt-side-panel {
-  background: #fff;
-  border-left: 1px solid #E2E8F0;
+  background: #111936;
+  border-left: 1px solid rgba(150,170,255,0.18);
   padding: 24px 16px;
   overflow-y: auto;
   display: flex;
@@ -336,11 +337,11 @@ body.cbt-result .breadcrumb { display: none; }
   width: 100%;
   aspect-ratio: 1;
   border-radius: 6px;
-  border: 2px solid #E2E8F0;
-  background: #F8FAFC;
+  border: 2px solid rgba(150,170,255,0.18);
+  background: #0d1430;
   font-size: .78rem;
   font-weight: 700;
-  color: #64748B;
+  color: #aab4dc;
   cursor: pointer;
   font-family: 'Outfit', sans-serif;
   transition: all .15s;
@@ -348,14 +349,14 @@ body.cbt-result .breadcrumb { display: none; }
   align-items: center;
   justify-content: center;
 }
-.cbt-pnum:hover { border-color: #0A2463; color: #0A2463; }
+.cbt-pnum:hover { border-color: #5b7dff; color: #eef1ff; }
 .cbt-pnum.answered  { background: #059669; border-color: #059669; color: #fff; }
 .cbt-pnum.reviewed  { background: #F59E0B; border-color: #F59E0B; color: #fff; }
-.cbt-pnum.current   { outline: 3px solid #0A2463; outline-offset: 1px; }
+.cbt-pnum.current   { outline: 3px solid #5b7dff; outline-offset: 1px; }
 
 /* Legend */
 .cbt-legend { display: flex; flex-direction: column; gap: 6px; }
-.cbt-legend-item { display: flex; align-items: center; gap: 8px; font-size: .78rem; color: #475569; }
+.cbt-legend-item { display: flex; align-items: center; gap: 8px; font-size: .78rem; color: #aab4dc; }
 .cbt-legend-dot {
   width: 14px; height: 14px;
   border-radius: 3px;
@@ -367,18 +368,18 @@ body.cbt-result .breadcrumb { display: none; }
 .cbt-jump-input {
   flex: 1;
   padding: 8px 10px;
-  border: 2px solid #E2E8F0;
+  border: 2px solid rgba(150,170,255,0.18);
   border-radius: 8px;
   font-family: 'Outfit', sans-serif;
   font-size: .88rem;
   font-weight: 600;
-  color: #0A2463;
+  color: #eef1ff;
   outline: none;
 }
-.cbt-jump-input:focus { border-color: #0A2463; }
+.cbt-jump-input:focus { border-color: #5b7dff; }
 .cbt-jump-go {
   padding: 8px 14px;
-  background: #0A2463;
+  background: #13205a;
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -390,9 +391,9 @@ body.cbt-result .breadcrumb { display: none; }
 
 /* Summary stats in sidebar */
 .cbt-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.cbt-stat-box { background: #F8FAFC; border-radius: 10px; padding: 10px 8px; text-align: center; }
-.cbt-stat-box .sv { font-size: 1.3rem; font-weight: 800; color: #0A2463; }
-.cbt-stat-box .sl { font-size: .7rem; color: #64748B; font-weight: 600; }
+.cbt-stat-box { background: #0d1430; border-radius: 10px; padding: 10px 8px; text-align: center; }
+.cbt-stat-box .sv { font-size: 1.3rem; font-weight: 800; color: #eef1ff; }
+.cbt-stat-box .sl { font-size: .7rem; color: #aab4dc; font-weight: 600; }
 
 /* ── RESULTS PAGE ── */
 .cbt-result-wrap {
@@ -400,8 +401,8 @@ body.cbt-result .breadcrumb { display: none; }
   padding: 48px 0 80px;
 }
 .cbt-result-card {
-  background: #fff;
-  border: 1px solid #E2E8F0;
+  background: #111936;
+  border: 1px solid rgba(150,170,255,0.18);
   border-radius: 24px;
   padding: 48px 40px;
   max-width: 900px;
@@ -415,13 +416,13 @@ body.cbt-result .breadcrumb { display: none; }
   display: flex; flex-direction: column;
   align-items: center; justify-content: center;
   font-family: 'Outfit', sans-serif;
-  border: 8px solid #E2E8F0;
+  border: 8px solid rgba(150,170,255,0.18);
   position: relative;
 }
-.cbt-result-score-ring .rsr-pct { font-size: 2.4rem; font-weight: 900; color: #0A2463; }
-.cbt-result-score-ring .rsr-lbl { font-size: .75rem; color: #64748B; font-weight: 600; }
-.cbt-result-hero h2 { font-size: 1.6rem; color: #0A2463; margin-bottom: 6px; }
-.cbt-result-hero p { color: #64748B; }
+.cbt-result-score-ring .rsr-pct { font-size: 2.4rem; font-weight: 900; color: #eef1ff; }
+.cbt-result-score-ring .rsr-lbl { font-size: .75rem; color: #aab4dc; font-weight: 600; }
+.cbt-result-hero h2 { font-size: 1.6rem; color: #eef1ff; margin-bottom: 6px; }
+.cbt-result-hero p { color: #aab4dc; }
 .cbt-result-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
@@ -429,51 +430,51 @@ body.cbt-result .breadcrumb { display: none; }
   margin-bottom: 36px;
 }
 .cbt-rs-box {
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
+  background: #0d1430;
+  border: 1px solid rgba(150,170,255,0.18);
   border-radius: 14px;
   padding: 20px 16px;
   text-align: center;
 }
 .cbt-rs-box .rsb-val { font-size: 2rem; font-weight: 900; margin-bottom: 4px; }
-.cbt-rs-box .rsb-lbl { font-size: .78rem; font-weight: 600; color: #64748B; }
-.rsb-green .rsb-val { color: #059669; }
+.cbt-rs-box .rsb-lbl { font-size: .78rem; font-weight: 600; color: #aab4dc; }
+.rsb-green .rsb-val { color: #7ffbd4; }
 .rsb-red   .rsb-val { color: #EF4444; }
-.rsb-blue  .rsb-val { color: #0A2463; }
-.rsb-gold  .rsb-val { color: #D97706; }
+.rsb-blue  .rsb-val { color: #eef1ff; }
+.rsb-gold  .rsb-val { color: #fbc17e; }
 
 /* Per-subject result table */
 .cbt-result-breakdown { margin-bottom: 36px; }
-.cbt-result-breakdown h3 { color: #0A2463; font-size: 1.1rem; margin-bottom: 16px; }
+.cbt-result-breakdown h3 { color: #eef1ff; font-size: 1.1rem; margin-bottom: 16px; }
 .sub-result-row {
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 12px 0;
-  border-bottom: 1px solid #F1F5F9;
+  border-bottom: 1px solid rgba(150,170,255,0.18);
 }
 .sub-result-row:last-child { border-bottom: none; }
-.srr-name { font-weight: 700; color: #0A2463; min-width: 150px; font-size: .9rem; }
-.srr-bar-wrap { flex: 1; background: #F1F5F9; border-radius: 999px; height: 8px; overflow: hidden; }
+.srr-name { font-weight: 700; color: #eef1ff; min-width: 150px; font-size: .9rem; }
+.srr-bar-wrap { flex: 1; background: #0d1430; border-radius: 999px; height: 8px; overflow: hidden; }
 .srr-bar { height: 100%; border-radius: 999px; background: #059669; transition: width .6s; }
-.srr-score { font-weight: 800; font-size: .88rem; color: #334155; min-width: 60px; text-align: right; }
+.srr-score { font-weight: 800; font-size: .88rem; color: #eef1ff; min-width: 60px; text-align: right; }
 
 /* Review answers section */
 .cbt-review-list { display: flex; flex-direction: column; gap: 16px; }
 .cbt-review-item {
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
+  background: #0d1430;
+  border: 1px solid rgba(150,170,255,0.18);
   border-radius: 14px;
   padding: 18px 20px;
 }
 .cbt-review-item .ri-head { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
-.cbt-review-item .ri-qnum { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #E2E8F0; padding: 3px 8px; border-radius: 5px; }
-.cbt-review-item .ri-status-correct { font-size: .75rem; font-weight: 700; color: #059669; background: rgba(5,150,105,.1); padding: 3px 8px; border-radius: 5px; }
+.cbt-review-item .ri-qnum { font-size: .75rem; font-weight: 800; color: #94A3B8; background: #18214a; padding: 3px 8px; border-radius: 5px; }
+.cbt-review-item .ri-status-correct { font-size: .75rem; font-weight: 700; color: #7ffbd4; background: rgba(5,150,105,.1); padding: 3px 8px; border-radius: 5px; }
 .cbt-review-item .ri-status-wrong   { font-size: .75rem; font-weight: 700; color: #EF4444; background: rgba(239,68,68,.1);  padding: 3px 8px; border-radius: 5px; }
-.cbt-review-item .ri-status-skip    { font-size: .75rem; font-weight: 700; color: #D97706; background: rgba(217,119,6,.1);  padding: 3px 8px; border-radius: 5px; }
-.cbt-review-item .ri-qtext { font-size: .92rem; color: #1E293B; font-weight: 500; margin-bottom: 10px; }
+.cbt-review-item .ri-status-skip    { font-size: .75rem; font-weight: 700; color: #fbc17e; background: rgba(217,119,6,.1);  padding: 3px 8px; border-radius: 5px; }
+.cbt-review-item .ri-qtext { font-size: .92rem; color: #eef1ff; font-weight: 500; margin-bottom: 10px; }
 .cbt-review-item .ri-ans  { font-size: .85rem; }
-.cbt-review-item .ri-exp  { font-size: .83rem; color: #475569; margin-top: 8px; padding: 10px 14px; background: rgba(5,150,105,.06); border-left: 3px solid #059669; border-radius: 0 8px 8px 0; }
+.cbt-review-item .ri-exp  { font-size: .83rem; color: #aab4dc; margin-top: 8px; padding: 10px 14px; background: rgba(5,150,105,.06); border-left: 3px solid #059669; border-radius: 0 8px 8px 0; }
 
 /* Result action buttons */
 .cbt-result-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
@@ -489,7 +490,7 @@ body.cbt-result .breadcrumb { display: none; }
 }
 .cbt-modal-overlay.open { display: flex; }
 .cbt-modal {
-  background: #fff;
+  background: #111936;
   border-radius: 20px;
   padding: 36px 32px;
   max-width: 440px;
@@ -497,12 +498,12 @@ body.cbt-result .breadcrumb { display: none; }
   text-align: center;
   box-shadow: 0 20px 60px rgba(0,0,0,.25);
 }
-.cbt-modal h3 { color: #0A2463; margin-bottom: 10px; font-size: 1.2rem; }
-.cbt-modal p  { color: #64748B; margin-bottom: 24px; font-size: .92rem; line-height: 1.6; }
+.cbt-modal h3 { color: #eef1ff; margin-bottom: 10px; font-size: 1.2rem; }
+.cbt-modal p  { color: #aab4dc; margin-bottom: 24px; font-size: .92rem; line-height: 1.6; }
 .cbt-modal-btns { display: flex; gap: 12px; justify-content: center; }
 .cbt-modal-btns button { padding: 11px 26px; border-radius: 8px; font-weight: 700; font-size: .9rem; cursor: pointer; font-family: 'Outfit', sans-serif; border: 2px solid transparent; transition: all .18s; }
-.cbt-modal-cancel { background: #F1F5F9; color: #334155; border-color: #E2E8F0; }
-.cbt-modal-cancel:hover { background: #E2E8F0; }
+.cbt-modal-cancel { background: #0d1430; color: #eef1ff; border-color: rgba(150,170,255,0.18); }
+.cbt-modal-cancel:hover { background: #18214a; }
 .cbt-modal-confirm { background: #059669; color: #fff; }
 .cbt-modal-confirm:hover { background: #047857; }
 
@@ -513,14 +514,14 @@ body.cbt-result .breadcrumb { display: none; }
   border-radius: 10px;
   padding: 10px 16px;
   font-size: .85rem;
-  color: #065F46;
+  color: #82f7d6;
   margin-bottom: 20px;
 }
 
 /* Responsive */
 @media(max-width:900px){
   .cbt-exam-body { grid-template-columns: 1fr; }
-  .cbt-side-panel { border-left: none; border-top: 1px solid #E2E8F0; }
+  .cbt-side-panel { border-left: none; border-top: 1px solid rgba(150,170,255,0.18); }
   .cbt-result-card { padding: 28px 20px; }
 }
 @media(max-width:600px){
@@ -553,10 +554,10 @@ body.cbt-result .breadcrumb { display: none; }
           <div class="year-grid" id="yearGrid"></div>
         </div>
         <!-- ══ EXAMINER CONTROLS ══ -->
-        <div class="sidebar-section" style="background:#F0FDF4;border-radius:12px;margin:8px;">
-          <h4 style="color:#065F46;">🎓 Examiner Controls</h4>
+        <div class="sidebar-section" style="background:#163b22;border-radius:12px;margin:8px;">
+          <h4 style="color:#82f7d6;">🎓 Examiner Controls</h4>
           <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">CBT Subjects</label>
+            <label style="font-size:.78rem;font-weight:700;color:#eef1ff;display:block;margin-bottom:4px;">CBT Subjects</label>
             <div id="cbtSubjectChecks" style="display:flex;flex-direction:column;gap:4px;max-height:160px;overflow-y:auto;font-size:.82rem;">
               <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" checked value="english"> Use of English</label>
               <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" value="mathematics"> Mathematics</label>
@@ -573,8 +574,8 @@ body.cbt-result .breadcrumb { display: none; }
             </div>
           </div>
           <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Year Filter for CBT</label>
-            <select id="cbtYearFilter" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
+            <label style="font-size:.78rem;font-weight:700;color:#eef1ff;display:block;margin-bottom:4px;">Year Filter for CBT</label>
+            <select id="cbtYearFilter" style="width:100%;padding:7px 10px;border:2px solid rgba(150,170,255,0.18);border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#eef1ff;background:#111936;">
               <option value="all">All Years (2014–2025)</option>
               <option value="2025">2025 Only</option>
               <option value="2024">2024 Only</option>
@@ -591,8 +592,8 @@ body.cbt-result .breadcrumb { display: none; }
             </select>
           </div>
           <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Questions per Subject</label>
-            <select id="cbtQperSub" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
+            <label style="font-size:.78rem;font-weight:700;color:#eef1ff;display:block;margin-bottom:4px;">Questions per Subject</label>
+            <select id="cbtQperSub" style="width:100%;padding:7px 10px;border:2px solid rgba(150,170,255,0.18);border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#eef1ff;background:#111936;">
               <option value="5">5 per subject</option>
               <option value="10" selected>10 per subject</option>
               <option value="15">15 per subject</option>
@@ -601,8 +602,8 @@ body.cbt-result .breadcrumb { display: none; }
             </select>
           </div>
           <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Exam Duration</label>
-            <select id="cbtDuration" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
+            <label style="font-size:.78rem;font-weight:700;color:#eef1ff;display:block;margin-bottom:4px;">Exam Duration</label>
+            <select id="cbtDuration" style="width:100%;padding:7px 10px;border:2px solid rgba(150,170,255,0.18);border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#eef1ff;background:#111936;">
               <option value="30">30 Minutes</option>
               <option value="45">45 Minutes</option>
               <option value="90">90 Minutes</option>
@@ -611,8 +612,8 @@ body.cbt-result .breadcrumb { display: none; }
             </select>
           </div>
           <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Question Order</label>
-            <select id="cbtOrder" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
+            <label style="font-size:.78rem;font-weight:700;color:#eef1ff;display:block;margin-bottom:4px;">Question Order</label>
+            <select id="cbtOrder" style="width:100%;padding:7px 10px;border:2px solid rgba(150,170,255,0.18);border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#eef1ff;background:#111936;">
               <option value="random" selected>Random (Shuffle)</option>
               <option value="bysubject">By Subject</option>
               <option value="byyear">By Year</option>
@@ -685,9 +686,9 @@ body.cbt-result .breadcrumb { display: none; }
       </div>
 
       <!-- Error message -->
-      <div id="cbtError" style="display: none; text-align: center; padding: 40px; background: #FEE2E2; border: 1px solid #FCA5A5; border-radius: 8px; margin: 20px 0;">
+      <div id="cbtError" style="display: none; text-align: center; padding: 40px; background: #3b1616; border: 1px solid #FCA5A5; border-radius: 8px; margin: 20px 0;">
         <div style="font-size: 2rem; margin-bottom: 16px;">❌</div>
-        <div class="error-text" style="color: #DC2626; font-weight: 600;"></div>
+        <div class="error-text" style="color: #ee8b8b; font-weight: 600;"></div>
       </div>
 
       <div class="cbt-q-nav-row">
@@ -729,10 +730,10 @@ body.cbt-result .breadcrumb { display: none; }
 
       <!-- Legend -->
       <div class="cbt-legend">
-        <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#F8FAFC;border:2px solid #E2E8F0;"></div> Not Answered</div>
+        <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#0d1430;border:2px solid rgba(150,170,255,0.18);"></div> Not Answered</div>
         <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#059669;"></div> Answered</div>
         <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#F59E0B;"></div> Marked for Review</div>
-        <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#0A2463;border:3px solid #0A2463;"></div> Current Question</div>
+        <div class="cbt-legend-item"><div class="cbt-legend-dot" style="background:#13205a;border:3px solid #5b7dff;"></div> Current Question</div>
       </div>
 
     </div>
@@ -759,7 +760,7 @@ body.cbt-result .breadcrumb { display: none; }
       <div class="cbt-result-breakdown" id="resultBreakdown"></div>
 
       <details style="margin-bottom:32px;">
-        <summary style="cursor:pointer;font-weight:700;color:#0A2463;padding:12px 0;font-size:1rem;">📖 Review All Answers</summary>
+        <summary style="cursor:pointer;font-weight:700;color:#eef1ff;padding:12px 0;font-size:1rem;">📖 Review All Answers</summary>
         <div class="cbt-review-list" id="cbtReviewList" style="margin-top:16px;"></div>
       </details>
 
@@ -1960,7 +1961,7 @@ function renderQuestions() {
   const countEl   = document.getElementById('qCount');
 
   if (!filtered.length) {
-    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--text-muted)"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter.</p></div>`;
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:#aab4dc"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter.</p></div>`;
     countEl.textContent = '0 questions';
     return;
   }

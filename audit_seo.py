@@ -12,7 +12,7 @@ from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 
 BASE_DIR = Path(__file__).parent
-DOMAIN = "https://exambuddy.ng"
+DOMAIN = "https://www.exambuddy.com.ng"
 
 class SEOAudit:
     def __init__(self):

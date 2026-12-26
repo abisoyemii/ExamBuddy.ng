@@ -7,7 +7,7 @@ page_files = [p for p in root.glob('*.html') if p.name not in ignore_files]
 page_files.sort()
 
 mapping = {}
-domains = ['https://www.exambuddy.com.ng/', 'https://exambuddy.com/', 'https://exambuddy.ng/']
+domains = ['https://www.exambuddy.com.ng/', 'https://exambuddy.com/', 'https://www.exambuddy.com.ng/']
 for page in page_files + [root / 'index.html']:
     name = page.name
     if name == 'index.html':

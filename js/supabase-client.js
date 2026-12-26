@@ -51,7 +51,7 @@
     const anonKey = getSupabaseAnonKey();
 
     client = window.supabase.createClient(url, anonKey, {
-      auth: { detectSessionInUrl: false, persistSession: true }
+      auth: { detectSessionInUrl: true, persistSession: true }
     });
 
     return client;

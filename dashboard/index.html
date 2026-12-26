@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>My Dashboard – ExamBuddy Nigeria</title>
   <meta name="description" content="Track your JAMB, WAEC, and NECO CBT practice scores, subject performance, and improvement over time." />
-  <link rel="canonical" href="https://exambuddy.ng/dashboard/" />
+  <link rel="canonical" href="https://www.exambuddy.com.ng/dashboard/" />
   <link rel="icon" href="/images/favicon image.png" />
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
@@ -21,7 +21,7 @@
   <style>
     /* ── Dashboard Layout ── */
     .dash-hero {
-      background: linear-gradient(135deg, #0A2463 0%, #1E3A8A 50%, #1D4ED8 100%);
+      background: linear-gradient(135deg, #13205a 0%, #1E3A8A 50%, #1D4ED8 100%);
       padding: 48px 0 40px;
       color: #fff;
     }
@@ -48,14 +48,14 @@
     .dash-sidebar { display: flex; flex-direction: column; gap: 20px; }
 
     .dash-card {
-      background: #fff;
-      border: 1px solid #E2E8F0;
+      background: #111936;
+      border: 1px solid rgba(150,170,255,0.18);
       border-radius: 20px;
       overflow: hidden;
     }
     .dash-card__head {
       padding: 16px 20px;
-      border-bottom: 1px solid #E2E8F0;
+      border-bottom: 1px solid rgba(150,170,255,0.18);
       font-size: .78rem;
       font-weight: 700;
       text-transform: uppercase;
@@ -72,8 +72,8 @@
       margin-bottom: 28px;
     }
     .stat-box {
-      background: #fff;
-      border: 1px solid #E2E8F0;
+      background: #111936;
+      border: 1px solid rgba(150,170,255,0.18);
       border-radius: 16px;
       padding: 20px;
       text-align: center;
@@ -81,14 +81,14 @@
     .stat-box__num {
       font-size: 2rem;
       font-weight: 800;
-      color: #0A2463;
+      color: #eef1ff;
       line-height: 1;
       margin-bottom: 6px;
     }
-    .stat-box__num.green { color: #059669; }
-    .stat-box__num.gold  { color: #D97706; }
+    .stat-box__num.green { color: #7ffbd4; }
+    .stat-box__num.gold  { color: #fbc17e; }
     .stat-box__num.red   { color: #EF4444; }
-    .stat-box__lbl { font-size: .78rem; color: #64748B; font-weight: 600; }
+    .stat-box__lbl { font-size: .78rem; color: #aab4dc; font-weight: 600; }
 
     /* ── Exam tabs ── */
     .exam-tabs { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
@@ -97,14 +97,14 @@
       border-radius: 999px;
       font-size: .85rem;
       font-weight: 700;
-      border: 2px solid #E2E8F0;
-      background: #fff;
-      color: #475569;
+      border: 2px solid rgba(150,170,255,0.18);
+      background: #111936;
+      color: #aab4dc;
       cursor: pointer;
       transition: all .18s;
     }
-    .exam-tab:hover { border-color: #0A2463; color: #0A2463; }
-    .exam-tab.active { background: #0A2463; border-color: #0A2463; color: #fff; }
+    .exam-tab:hover { border-color: #5b7dff; color: #eef1ff; }
+    .exam-tab.active { background: #13205a; border-color: #5b7dff; color: #fff; }
 
     /* ── History table ── */
     .history-wrap { overflow-x: auto; }
@@ -121,17 +121,17 @@
       text-transform: uppercase;
       letter-spacing: .08em;
       color: #94A3B8;
-      border-bottom: 1px solid #E2E8F0;
+      border-bottom: 1px solid rgba(150,170,255,0.18);
       white-space: nowrap;
     }
     .history-table td {
       padding: 12px 14px;
-      border-bottom: 1px solid #F1F5F9;
-      color: #334155;
+      border-bottom: 1px solid rgba(150,170,255,0.18);
+      color: #eef1ff;
       vertical-align: middle;
     }
     .history-table tr:last-child td { border-bottom: none; }
-    .history-table tr:hover td { background: #F8FAFC; }
+    .history-table tr:hover td { background: #0d1430; }
 
     .score-pill {
       display: inline-block;
@@ -140,9 +140,9 @@
       font-size: .78rem;
       font-weight: 800;
     }
-    .score-pill.green { background: rgba(5,150,105,.12); color: #059669; }
-    .score-pill.gold  { background: rgba(217,119,6,.12);  color: #B45309; }
-    .score-pill.red   { background: rgba(239,68,68,.12);  color: #DC2626; }
+    .score-pill.green { background: rgba(5,150,105,.12); color: #7ffbd4; }
+    .score-pill.gold  { background: rgba(217,119,6,.12);  color: #f9b581; }
+    .score-pill.red   { background: rgba(239,68,68,.12);  color: #ee8b8b; }
 
     /* ── Subject performance ── */
     .subject-grid {
@@ -157,11 +157,11 @@
       align-items: center;
       margin-bottom: 6px;
     }
-    .subject-item__name { font-size: .82rem; font-weight: 700; color: #334155; }
-    .subject-item__pct  { font-size: .8rem; font-weight: 800; color: #0A2463; }
+    .subject-item__name { font-size: .82rem; font-weight: 700; color: #eef1ff; }
+    .subject-item__pct  { font-size: .8rem; font-weight: 800; color: #eef1ff; }
     .subject-bar {
       height: 7px;
-      background: #E2E8F0;
+      background: #18214a;
       border-radius: 999px;
       overflow: hidden;
     }
@@ -184,9 +184,9 @@
       width: 14px;
       height: 14px;
       border-radius: 3px;
-      background: #E2E8F0;
+      background: #18214a;
     }
-    .streak-dot.active { background: #0A2463; }
+    .streak-dot.active { background: #13205a; }
     .streak-dot.today  { background: #2563EB; box-shadow: 0 0 0 2px #BFDBFE; }
 
     /* ── Empty state ── */
@@ -196,7 +196,7 @@
       color: #94A3B8;
     }
     .empty-state .icon { font-size: 3.5rem; margin-bottom: 16px; }
-    .empty-state h3 { font-size: 1.1rem; font-weight: 700; color: #475569; margin-bottom: 8px; }
+    .empty-state h3 { font-size: 1.1rem; font-weight: 700; color: #aab4dc; margin-bottom: 8px; }
     .empty-state p { font-size: .9rem; line-height: 1.6; max-width: 340px; margin: 0 auto 24px; }
 
     /* ── Trend mini chart ── */
@@ -229,7 +229,7 @@
       bottom: calc(100% + 4px);
       left: 50%;
       transform: translateX(-50%);
-      background: #0A2463;
+      background: #13205a;
       color: #fff;
       font-size: .65rem;
       font-weight: 700;
@@ -243,7 +243,7 @@
     /* ── Clear data button ── */
     .btn--danger {
       background: rgba(239,68,68,.1);
-      color: #DC2626;
+      color: #ee8b8b;
       border: 1px solid rgba(239,68,68,.2);
     }
     .btn--danger:hover { background: rgba(239,68,68,.2); }
@@ -259,6 +259,7 @@
       .dash-hero h1 { font-size: 1.5rem; }
     }
   </style>
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 <div id="nav-root"></div>
@@ -281,7 +282,7 @@
       </div>
       <div class="dash-hero__actions">
         <a href="/past-questions/" class="btn btn--white btn--sm">📝 Practice Now</a>
-        <button id="dashLogoutBtn" class="btn btn--outline btn--sm" onclick="ebSignOut ? ebSignOut() : null" style="display:none;border-color:rgba(255,255,255,.4);color:#fff;">Sign Out</button>
+        <button id="dashLogoutBtn" class="btn btn--outline btn--sm" onclick="ebSignOut ? ebSignOut() : null" style="display:none;border-color:rgba(150,170,255,0.18);color:#fff;">Sign Out</button>
         <a href="/login/" class="btn btn--white btn--sm" id="dashLoginBtn">👤 Log In</a>
         <button class="btn btn--danger btn--sm" onclick="confirmClear()">🗑️ Clear History</button>
       </div>
@@ -290,7 +291,7 @@
 </div>
 
 <!-- Main -->
-<section class="section" style="background:#F8FAFC;min-height:60vh;">
+<section class="section" style="background:#0d1430;min-height:60vh;">
   <div class="container">
 
     <!-- Stats Row -->
@@ -380,10 +381,10 @@
 
 <!-- Clear Confirm Modal -->
 <div id="clearModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;display:none;align-items:center;justify-content:center;">
-  <div style="background:#fff;border-radius:20px;padding:32px;max-width:380px;width:90%;text-align:center;">
+  <div style="background:#111936;border-radius:20px;padding:32px;max-width:380px;width:90%;text-align:center;">
     <div style="font-size:2.5rem;margin-bottom:12px;">⚠️</div>
-    <h3 style="font-size:1.1rem;font-weight:800;color:#0A2463;margin-bottom:8px;">Clear All History?</h3>
-    <p style="font-size:.9rem;color:#64748B;margin-bottom:24px;">This will permanently delete all your exam history and scores. This cannot be undone.</p>
+    <h3 style="font-size:1.1rem;font-weight:800;color:#eef1ff;margin-bottom:8px;">Clear All History?</h3>
+    <p style="font-size:.9rem;color:#aab4dc;margin-bottom:24px;">This will permanently delete all your exam history and scores. This cannot be undone.</p>
     <div style="display:flex;gap:12px;justify-content:center;">
       <button onclick="document.getElementById('clearModal').style.display='none'" class="btn btn--outline btn--sm">Cancel</button>
       <button onclick="clearAllHistory()" class="btn btn--sm" style="background:#EF4444;color:#fff;">Yes, Clear All</button>
@@ -414,7 +415,7 @@ const HISTORY_KEY = 'exambuddy_history';
 let dashboardLoading = false;
 
 const DASHBOARD_LOADING_HTML = `
-  <div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;">
+  <div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#aab4dc;">
     <div class="icon">⏳</div>
     <h3>Loading your dashboard...</h3>
     <p>Please wait while we fetch your latest practice results.</p>
@@ -468,13 +469,17 @@ function showDashboardLoading() {
   document.getElementById('historyContainer').innerHTML = DASHBOARD_LOADING_HTML;
 }
 
+function hideDashboardLoading() {
+  dashboardLoading = false;
+}
+
 function showDashboardError(message) {
   dashboardLoading = false;
   document.getElementById('statTotal').textContent = '—';
   document.getElementById('statBest').textContent = '—';
   document.getElementById('statAvg').textContent = '—';
   document.getElementById('statStreak').textContent = '—';
-  document.getElementById('subjectPerf').innerHTML = `<div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;"><div class="icon">⚠️</div><h3>Error Loading Data</h3><p>${message}</p></div>`;
+  document.getElementById('subjectPerf').innerHTML = `<div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#aab4dc;"><div class="icon">⚠️</div><h3>Error Loading Data</h3><p>${message}</p></div>`;
   document.getElementById('streakRow').innerHTML = '';
   document.getElementById('trendChart').innerHTML = '<p style="color:#94A3B8;font-size:.8rem;align-self:center;width:100%;text-align:center;">Unable to load trend data.</p>';
   document.getElementById('historyContainer').innerHTML = `<div class="empty-state" style="padding:60px 20px;text-align:center;"><div class="icon">⚠️</div><h3>Unable to Load History</h3><p>${message}</p><a href="javascript:location.reload()" class="btn btn--primary btn--sm">Refresh Page</a></div>`;
@@ -696,7 +701,7 @@ async function initDashboard() {
   if (!user) return;
 
   await renderDashboard();
-  const name = user.user_metadata?.full_name || user.email.split('@')[0];
+  const name = user.full_name || user.email.split('@')[0];
   const h1 = document.querySelector('.dash-hero h1');
   if (h1) h1.textContent = '📊 ' + name + '\'s Dashboard';
 
@@ -706,7 +711,7 @@ async function initDashboard() {
   if (loginBtn) loginBtn.style.display = 'none';
 }
 
-document.addEventListener('eb:supabase-ready', initDashboard);
+window.addEventListener('eb:supabase-ready', initDashboard);
 if (window._sbReady) initDashboard();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>

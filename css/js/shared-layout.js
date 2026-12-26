@@ -270,8 +270,8 @@ function injectSchema() {
         "@context": "https://schema.org",
         "@type": "EducationalOrganization",
         "name": "ExamBuddy Nigeria",
-        "url": "https://exambuddy.ng",
-        "logo": "https://exambuddy.ng/images/logo.png",
+        "url": "https://www.exambuddy.com.ng",
+        "logo": "https://www.exambuddy.com.ng/images/logo.png",
         "description": "Free WAEC, JAMB, NECO and NYSC exam preparation guides for Nigerian students.",
         "address": { "@type": "PostalAddress", "addressCountry": "NG" }
       },
@@ -279,10 +279,10 @@ function injectSchema() {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "ExamBuddy Nigeria",
-        "url": "https://exambuddy.ng",
+        "url": "https://www.exambuddy.com.ng",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://exambuddy.ng/blog/?q={search_term_string}",
+          "target": "https://www.exambuddy.com.ng/blog/?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
@@ -406,11 +406,11 @@ function injectSchema() {
       "@type": "Blog",
       "name": "ExamBuddy Nigeria Blog",
       "description": "Free study guides, exam tips and strategies for Nigerian students preparing for JAMB, WAEC, NECO and NYSC.",
-      "url": "https://exambuddy.ng/blog/",
+      "url": "https://www.exambuddy.com.ng/blog/",
       "publisher": {
         "@type": "Organization",
         "name": "ExamBuddy Nigeria",
-        "url": "https://exambuddy.ng"
+        "url": "https://www.exambuddy.com.ng"
       }
     },
 
@@ -510,16 +510,16 @@ function injectSchema() {
       "@context": "https://schema.org",
       "@type": "AboutPage",
       "name": "About ExamBuddy Nigeria",
-      "url": "https://exambuddy.ng/about/",
+      "url": "https://www.exambuddy.com.ng/about/",
       "description": "ExamBuddy Nigeria is a free exam preparation platform built by Nigerian graduates to help students ace WAEC, JAMB, NECO and NYSC.",
-      "publisher": { "@type": "Organization", "name": "ExamBuddy Nigeria", "url": "https://exambuddy.ng" }
+      "publisher": { "@type": "Organization", "name": "ExamBuddy Nigeria", "url": "https://www.exambuddy.com.ng" }
     },
 
     'contact': {
       "@context": "https://schema.org",
       "@type": "ContactPage",
       "name": "Contact ExamBuddy Nigeria",
-      "url": "https://exambuddy.ng/contact/"
+      "url": "https://www.exambuddy.com.ng/contact/"
     },
 
     'study-resources': {
@@ -527,7 +527,7 @@ function injectSchema() {
       "@type": "CollectionPage",
       "name": "Free Study Resources – ExamBuddy Nigeria",
       "description": "Free downloadable JAMB and WAEC past questions, study timetables, syllabus PDFs and formula sheets for Nigerian students.",
-      "url": "https://exambuddy.ng/study-resources/"
+      "url": "https://www.exambuddy.com.ng/study-resources/"
     },
 
     'exam-portals': {
@@ -535,7 +535,7 @@ function injectSchema() {
       "@type": "WebPage",
       "name": "Nigerian Exam Portals – WAEC, JAMB, NYSC, NECO | ExamBuddy",
       "description": "Direct links to official Nigerian exam portals: WAEC, JAMB, NYSC and NECO.",
-      "url": "https://exambuddy.ng/exam-portals/"
+      "url": "https://www.exambuddy.com.ng/exam-portals/"
     },
 
     'past-questions': {
@@ -543,7 +543,7 @@ function injectSchema() {
       "@type": "WebPage",
       "name": "JAMB & WAEC Past Questions – Free CBT Practice | ExamBuddy Nigeria",
       "description": "Practice JAMB and WAEC past questions free. CBT mode with instant scoring and explanations.",
-      "url": "https://exambuddy.ng/past-questions/"
+      "url": "https://www.exambuddy.com.ng/past-questions/"
     },
 
     'pq-jamb': {
@@ -551,7 +551,7 @@ function injectSchema() {
       "@type": "WebPage",
       "name": "JAMB Past Questions 2014–2026 – Free CBT Practice | ExamBuddy Nigeria",
       "description": "Practice JAMB UTME past questions from 2014 to 2026 in CBT mode. 12 subjects, instant scoring, detailed explanations.",
-      "url": "https://exambuddy.ng/pq-jamb/"
+      "url": "https://www.exambuddy.com.ng/pq-jamb/"
     },
 
     'pq-waec': {
@@ -559,7 +559,7 @@ function injectSchema() {
       "@type": "WebPage",
       "name": "WAEC Past Questions 2015–2026 – Free CBT Practice | ExamBuddy Nigeria",
       "description": "Practice WAEC past questions in CBT mode. 8 subjects, instant feedback, detailed answer explanations.",
-      "url": "https://exambuddy.ng/pq-waec/"
+      "url": "https://www.exambuddy.com.ng/pq-waec/"
     },
 
     'ielts': {

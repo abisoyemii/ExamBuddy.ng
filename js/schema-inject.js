@@ -7,7 +7,7 @@
 
 (function () {
   const rawPath = location.pathname.replace(/\/$/, ''); const pageName = rawPath.split('/').pop(); const page = pageName === '' ? 'index' : pageName.replace('.html', '');
-  const BASE = 'https://exambuddy.ng';
+  const BASE = 'https://www.exambuddy.com.ng';
 
   /* ── Helper: inject a schema block ── */
   function inject(data) {

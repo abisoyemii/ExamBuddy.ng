@@ -31,16 +31,16 @@
   <meta name="robots" content="index, follow" />
 
   <!-- ═══ CANONICAL & SITEMAP ═══ -->
-  <link rel="canonical" href="https://exambuddy.ng/" />
+  <link rel="canonical" href="https://www.exambuddy.com.ng/" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 
   <!-- ═══ OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ═══ -->
   <meta property="og:type"        content="website" />
   <meta property="og:site_name"   content="ExamBuddy Nigeria" />
-  <meta property="og:url"         content="https://exambuddy.ng/" />
+  <meta property="og:url"         content="https://www.exambuddy.com.ng/" />
   <meta property="og:title"       content="ExamBuddy Nigeria – WAEC Preparation, JAMB Success Tips & NECO Guides 2026" />
   <meta property="og:description" content="Free WAEC preparation, JAMB success tips, and NECO exam guides for Nigerian students. Study plans, past questions, CBT strategies, and exam day checklists." />
-  <meta property="og:image"       content="https://exambuddy.ng/images/og-cover.png" />
+  <meta property="og:image"       content="https://www.exambuddy.com.ng/images/og-cover.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale"      content="en_NG" />
@@ -49,7 +49,7 @@
   <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:title"       content="ExamBuddy Nigeria – WAEC Preparation, JAMB Success Tips & NECO Guides 2026" />
   <meta name="twitter:description" content="Free WAEC preparation, JAMB success tips, and NECO exam guides for Nigerian students. Study plans, past questions, CBT strategies, and exam day checklists." />
-  <meta name="twitter:image"       content="https://exambuddy.ng/images/og-cover.png" />
+  <meta name="twitter:image"       content="https://www.exambuddy.com.ng/images/og-cover.png" />
 
   <!-- ═══ JSON-LD SCHEMA: Organization ═══ -->
   <script type="application/ld+json">
@@ -57,8 +57,8 @@
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
     "name": "ExamBuddy Nigeria",
-    "url": "https://exambuddy.ng",
-    "logo": "https://exambuddy.ng/images/logo.png",
+    "url": "https://www.exambuddy.com.ng",
+    "logo": "https://www.exambuddy.com.ng/images/logo.png",
     "description": "Free WAEC, JAMB, NECO and NYSC exam preparation guides for Nigerian students.",
     "address": {
       "@type": "PostalAddress",
@@ -74,10 +74,10 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "ExamBuddy Nigeria",
-    "url": "https://exambuddy.ng",
+    "url": "https://www.exambuddy.com.ng",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://exambuddy.ng/blog/?q={search_term_string}",
+      "target": "https://www.exambuddy.com.ng/blog/?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   }
@@ -94,48 +94,41 @@
   <!-- ═══ STYLESHEETS ═══ -->
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/theme.css" />
 </head>
 <body>
 
 <div id="nav-root"></div>
 
 <!-- HERO -->
-<section class="hero">
-
-  <!-- 1. Particle background canvas -->
-  <canvas id="hero-canvas"></canvas>
-
-  <div class="container">
-    <div class="hero__inner">
-
-      <!-- 2. LEFT: existing hero text -->
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="dot"></span>
-          Trusted by 50,000+ Nigerian Students
-        </div>
-        <h1>Your Ultimate <span class="highlight">Nigerian<br>Exam</span> Companion</h1>
-        <p>Ace WAEC, JAMB, NECO, NYSC and more with free study guides, expert tips, past questions, and direct access to official exam portals — all in one place.</p>
-        <div class="hero-btns">
-          <a href="/exam-portals/" class="btn btn-gold btn-lg">🔗 Access Exam Portals</a>
-          <a href="/resources/" class="btn btn-outline-white btn-lg">📁 Free Resources</a>
-        </div>
-        <div class="hero-stats">
-          <div><span class="hero-stat-num" data-target="50" data-suffix="K+">0</span><span class="hero-stat-label">Students Helped</span></div>
-          <div><span class="hero-stat-num" data-target="36" data-suffix="">0</span><span class="hero-stat-label">States Covered</span></div>
-          <div><span class="hero-stat-num" data-target="500" data-suffix="+">0</span><span class="hero-stat-label">Free Resources</span></div>
-          <div><span class="hero-stat-num" data-target="98" data-suffix="%">0</span><span class="hero-stat-label">Positive Feedback</span></div>
-        </div>
+<section class="lamp">
+  <div class="container lamp__grid">
+    <div>
+      <h1>Practise tonight. Walk in ready.</h1>
+      <p class="lede">Guides, practice questions and your score history for JAMB, WAEC, NECO and more, made to work on your phone.</p>
+      <div class="hero-btns">
+        <a href="/pq-jamb/" class="btn btn-gold btn-lg">Start practising</a>
+        <a href="/login/" class="btn btn-outline-white btn-lg">Track my progress</a>
       </div>
-
-      <!-- 3. RIGHT: animated orb -->
-      <div class="hero__orb-wrap">
-        <canvas id="orb-canvas" width="420" height="420"></canvas>
-      </div>
-
+    </div>
+    <div class="sheet" id="sheet">
+      <h2>Try one: if 3x + 5 = 20, what is x?</h2>
+      <button type="button"><b>A</b> 3</button>
+      <button type="button" data-ok><b>B</b> 5</button>
+      <button type="button"><b>C</b> 8</button>
+      <button type="button"><b>D</b> 15</button>
+      <output aria-live="polite">Shade your answer.</output>
     </div>
   </div>
 </section>
+<script>
+document.querySelectorAll('#sheet button').forEach(function(b){b.addEventListener('click',function(){
+  var s=document.getElementById('sheet');
+  s.querySelectorAll('button').forEach(function(x){x.classList.remove('right','wrong')});
+  b.classList.add(b.hasAttribute('data-ok')?'right':'wrong');
+  s.querySelector('output').textContent=b.hasAttribute('data-ok')?'Correct. 3x = 15, so x = 5.':'Not yet. Take 5 from both sides first.';
+})});
+</script>
 
 <!-- AD BANNER -->
 <div class="container">
@@ -222,7 +215,7 @@
     </div>
     <div class="grid-4">
       <div class="portal-card">
-        <div class="portal-logo" style="background:linear-gradient(135deg,#0A2463,#1B4FD8)">📝</div>
+        <div class="portal-logo" style="background:linear-gradient(135deg,#13205a,#1B4FD8)">📝</div>
         <h3>WAEC Portal</h3>
         <p>Check results, verify certificates, register as private candidate.</p>
         <div class="portal-tip">✓ Free result checker</div>
@@ -269,17 +262,17 @@
         <div class="checklist">
           <div class="check-item"><span class="check-icon">✓</span><span>100% free — no paid tiers, no hidden charges</span></div>
           <div class="check-item"><span class="check-icon">✓</span><span>Written by Nigerian educators and graduates</span></div>
-          <div class="check-item"><span class="check-icon">✓</span><span>All information verified against official sources</span></div>
+          <div class="check-item"><span class="check-icon">✓</span><span>Links to official exam portals</span></div>
           <div class="check-item"><span class="check-icon">✓</span><span>Updated every exam season with latest changes</span></div>
           <div class="check-item"><span class="check-icon">✓</span><span>Works on any device, even with slow internet</span></div>
           <div class="check-item"><span class="check-icon">✓</span><span>No login required — just browse and learn</span></div>
         </div>
       </div>
       <div class="grid-2">
-        <div class="stat-box"><div class="stat-num" data-target="50" data-suffix="K+">0</div><div class="stat-label">Students Helped</div></div>
-        <div class="stat-box"><div class="stat-num" data-target="4" data-suffix="">0</div><div class="stat-label">Exam Bodies Covered</div></div>
-        <div class="stat-box"><div class="stat-num" data-target="500" data-suffix="+">0</div><div class="stat-label">Free Resources</div></div>
-        <div class="stat-box"><div class="stat-num" data-target="36" data-suffix="">0</div><div class="stat-label">States Reached</div></div>
+        <div class="stat-box"><div class="stat-label">Practise on your phone</div></div>
+      <div class="stat-box"><div class="stat-label">See your scores over time</div></div>
+      <div class="stat-box"><div class="stat-label">Read clear exam guides</div></div>
+      <div class="stat-box"><div class="stat-label">Find official portals fast</div></div>
       </div>
     </div>
   </div>
@@ -294,16 +287,16 @@
     </div>
     <div class="grid-3">
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#EFF6FF">📝</div>
+        <div class="blog-card-img" style="background:#0d1430">📝</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">WAEC</div>
-          <h3>10 WAEC Strategies That Guarantee A1 in English</h3>
+          <h3>10 WAEC Strategies for English</h3>
           <p>Proven techniques from students who scored A1 in WAEC English Language — from essay structure to comprehension tricks.</p>
           <a href="/blog/" class="btn btn-outline btn-sm mt-16">Read Article →</a>
         </div>
       </div>
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#F0FDF4">🎯</div>
+        <div class="blog-card-img" style="background:#163b22">🎯</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">JAMB</div>
           <h3>How to Score 300+ in JAMB UTME (Realistic Guide)</h3>
@@ -312,7 +305,7 @@
         </div>
       </div>
       <div class="blog-card animate-fadein">
-        <div class="blog-card-img" style="background:#FFFBEB">🏕️</div>
+        <div class="blog-card-img" style="background:#3b3416">🏕️</div>
         <div class="blog-card-body">
           <div class="blog-card-tag">NYSC</div>
           <h3>NYSC Camp Survival Guide: What Nobody Tells You</h3>
@@ -328,7 +321,7 @@
 <section class="cta-section">
   <div class="container">
     <h2>Ready to Start Preparing?</h2>
-    <p>Join over 50,000 Nigerian students who use ExamBuddy to prepare smarter — not harder.</p>
+    <p>Prepare smarter: practise, check your score, and work on what you missed.</p>
     <div class="cta-btns">
       <a href="/waec/" class="btn btn-gold btn-lg">Start with WAEC →</a>
       <a href="/study-resources/" class="btn btn-outline-white btn-lg">Download Free Resources</a>
@@ -342,8 +335,8 @@
 <div class="container" style="max-width:780px; margin-bottom:32px;">
   <div class="disclaimer">
     <div class="disclaimer__head">⚠️ Disclaimer</div>
-    <p style="font-size:.85rem; color:#92400E;">
-      ExamBuddy Nigeria is an independent information website. We are not affiliated with WAEC, JAMB, NECO, NYSC, or any Nigerian government body. See our full <a href="/disclaimer/" style="color:#92400E; font-weight:700;">Disclaimer</a> and <a href="/privacy/" style="color:#92400E; font-weight:700;">Privacy Policy</a>.
+    <p style="font-size:.85rem; color:#f3af86;">
+      ExamBuddy Nigeria is an independent information website. We are not affiliated with WAEC, JAMB, NECO, NYSC, or any Nigerian government body. See our full <a href="/disclaimer/" style="color:#f3af86; font-weight:700;">Disclaimer</a> and <a href="/privacy/" style="color:#f3af86; font-weight:700;">Privacy Policy</a>.
     </p>
   </div>
 </div>
