@@ -18,7 +18,7 @@
   <style>
     .auth-page {
       min-height: 100vh;
-      background: linear-gradient(135deg, #0A2463 0%, #163580 50%, #0E4D8A 100%);
+      background: #0A2463;
       display: flex; align-items: center; justify-content: center;
       padding: 40px 16px; position: relative; overflow: hidden;
     }
@@ -39,7 +39,7 @@
     }
     .auth-logo-mark {
       width: 44px; height: 44px;
-      background: linear-gradient(135deg, #1B4FD8, #059669);
+      background: #1B4FD8;
       border-radius: 12px; display: flex; align-items: center;
       justify-content: center; color: white;
       font-size: 1.3rem; font-weight: 900;
@@ -81,7 +81,7 @@
     .auth-alert.info   { background: #EFF6FF; color: #1E40AF; border: 1px solid #BFDBFE; }
     .btn-auth {
       width: 100%; padding: 14px;
-      background: linear-gradient(135deg, #1B4FD8, #0A2463);
+      background: #1B4FD8;
       color: white; border: none; border-radius: 10px;
       font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 700;
       cursor: pointer; transition: all 0.2s;
@@ -125,7 +125,7 @@
 
       <!-- ═══ PANEL 1: Request reset email ═══ -->
       <div class="panel active" id="panel-request">
-        <div class="auth-icon">🔑</div>
+        <div class="auth-icon"></div>
         <div class="auth-title">Forgot your password?</div>
         <div class="auth-sub">Enter your email address and we'll send you a link to reset your password.</div>
 
@@ -139,7 +139,7 @@
 
         <button class="btn-auth" id="request-btn" onclick="handleRequestReset()">
           <div class="spinner"></div>
-          <span class="btn-text">📬 Send Reset Link</span>
+          <span class="btn-text">Send Reset Link</span>
         </button>
 
         <div class="auth-link">
@@ -150,14 +150,14 @@
       <!-- ═══ PANEL 2: Email sent confirmation ═══ -->
       <div class="panel" id="panel-sent">
         <div style="text-align:center;padding:10px 0;">
-          <div class="auth-icon">📬</div>
+          <div class="auth-icon"></div>
           <div class="auth-title">Check your inbox!</div>
           <div class="auth-sub">
             We sent a password reset link to <strong id="sent-email"></strong>.
             The link expires in <strong>1 hour</strong>.
           </div>
           <div class="auth-alert show info" style="justify-content:center;">
-            ℹ️ Check your spam folder if you don't see it within 2 minutes.
+            Check your spam folder if you don't see it within 2 minutes.
           </div>
           <button class="btn-auth" onclick="showPanel('panel-request')" style="max-width:220px;margin:0 auto 16px;">
             <span class="btn-text">← Try a different email</span>
@@ -170,7 +170,7 @@
 
       <!-- ═══ PANEL 3: New password form (after clicking email link) ═══ -->
       <div class="panel" id="panel-newpw">
-        <div class="auth-icon">🔒</div>
+        <div class="auth-icon"></div>
         <div class="auth-title">Set new password</div>
         <div class="auth-sub">Choose a strong new password for your account.</div>
 
@@ -181,7 +181,7 @@
           <div class="password-wrap">
             <input type="password" id="new-password" placeholder="At least 8 characters"
               autocomplete="new-password" oninput="checkPwStrength(this.value)" />
-            <button class="toggle-pw" type="button" onclick="togglePw('new-password', this)" tabindex="-1">👁️</button>
+            <button class="toggle-pw" type="button" onclick="togglePw('new-password', this)" tabindex="-1">Show</button>
           </div>
           <div class="pw-strength">
             <div class="pw-strength-bar"><div class="pw-strength-fill" id="pw-fill"></div></div>
@@ -195,21 +195,21 @@
           <div class="password-wrap">
             <input type="password" id="confirm-password" placeholder="Repeat your new password"
               autocomplete="new-password" />
-            <button class="toggle-pw" type="button" onclick="togglePw('confirm-password', this)" tabindex="-1">👁️</button>
+            <button class="toggle-pw" type="button" onclick="togglePw('confirm-password', this)" tabindex="-1">Show</button>
           </div>
           <div class="field-error" id="confirm-pw-err">Passwords do not match.</div>
         </div>
 
         <button class="btn-auth" id="newpw-btn" onclick="handleSetNewPassword()">
           <div class="spinner"></div>
-          <span class="btn-text">🔐 Update Password</span>
+          <span class="btn-text">Update Password</span>
         </button>
       </div>
 
       <!-- ═══ PANEL 4: Success ═══ -->
       <div class="panel" id="panel-success">
         <div style="text-align:center;padding:10px 0;">
-          <div class="auth-icon">✅</div>
+          <div class="auth-icon"></div>
           <div class="auth-title">Password updated!</div>
           <div class="auth-sub">Your password has been changed successfully. You can now log in with your new password.</div>
           <a href="/login/" class="btn-auth" style="max-width:200px;margin:0 auto;text-decoration:none;">
@@ -243,7 +243,7 @@
   function togglePw(inputId, btn) {
     const input = document.getElementById(inputId);
     input.type  = input.type === 'password' ? 'text' : 'password';
-    btn.textContent = input.type === 'password' ? '👁️' : '🙈';
+    btn.textContent = input.type === 'password' ? 'Show' : 'Hide';
   }
 
   /* ── Password strength ── */
@@ -262,7 +262,7 @@
       { w:'25%',  c:'#EF4444', t:'Weak' },
       { w:'50%',  c:'#F59E0B', t:'Fair' },
       { w:'75%',  c:'#3B82F6', t:'Good' },
-      { w:'100%', c:'#059669', t:'Strong 💪' },
+      { w:'100%', c:'#059669', t:'Strong' },
     ];
     const lvl = levels[Math.min(score, 4)];
     fill.style.width = lvl.w;
@@ -275,7 +275,7 @@
   function showAlert(id, type, msg) {
     const el = document.getElementById(id);
     el.className = 'auth-alert show ' + type;
-    el.innerHTML = (type === 'success' ? '✅ ' : type === 'error' ? '❌ ' : 'ℹ️ ') + msg;
+    el.innerHTML = (type === 'success' ? '' : type === 'error' ? '' : '') + msg;
   }
   function setLoading(btnId, loading) {
     const btn = document.getElementById(btnId);

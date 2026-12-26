@@ -21,7 +21,7 @@
   <style>
     .auth-page {
       min-height: 100vh;
-      background: linear-gradient(135deg, #0A2463 0%, #163580 50%, #0E4D8A 100%);
+      background: #0A2463;
       display: flex; align-items: center; justify-content: center;
       padding: 40px 16px;
       position: relative; overflow: hidden;
@@ -46,7 +46,7 @@
     }
     .auth-logo-mark {
       width: 44px; height: 44px;
-      background: linear-gradient(135deg, #1B4FD8, #059669);
+      background: #1B4FD8;
       border-radius: 12px;
       display: flex; align-items: center; justify-content: center;
       color: white; font-size: 1.3rem; font-weight: 900;
@@ -125,7 +125,7 @@
     /* Submit btn */
     .btn-auth {
       width: 100%; padding: 14px;
-      background: linear-gradient(135deg, #1B4FD8, #0A2463);
+      background: #1B4FD8;
       color: white; border: none; border-radius: 10px;
       font-family: 'Outfit', sans-serif;
       font-size: 1rem; font-weight: 700;
@@ -246,7 +246,7 @@
 
       <!-- ═══ SIGN IN FORM ═══ -->
       <div class="auth-form active" id="form-signin">
-        <h2>Welcome back 👋</h2>
+        <h2>Welcome back</h2>
         <p class="subtitle">Log in to track your scores and access your dashboard</p>
 
         <div class="auth-alert" id="signin-alert"></div>
@@ -261,7 +261,7 @@
           <label for="signin-password">Password</label>
           <div class="password-wrap">
             <input type="password" id="signin-password" placeholder="Enter your password" autocomplete="current-password" />
-            <button class="toggle-pw" type="button" onclick="togglePw('signin-password', this)" tabindex="-1">👁️</button>
+            <button class="toggle-pw" type="button" onclick="togglePw('signin-password', this)" tabindex="-1">Show</button>
           </div>
           <div class="field-error" id="signin-pw-err">Please enter your password.</div>
         </div>
@@ -270,7 +270,7 @@
 
         <button class="btn-auth" id="signin-btn" onclick="handleSignIn()">
           <div class="spinner"></div>
-          <span class="btn-text">🔐 Log In</span>
+          <span class="btn-text">Log In</span>
         </button>
 
         <div class="auth-switch">
@@ -280,11 +280,11 @@
 
       <!-- ═══ SIGN UP FORM ═══ -->
       <div class="auth-form" id="form-signup">
-        <h2>Join ExamBuddy Free 🎓</h2>
+        <h2>Join ExamBuddy Free</h2>
         <p class="subtitle">Track your progress, save exam scores, and prepare smarter</p>
 
         <div class="auth-benefits">
-          <p>✨ What you get free</p>
+          <p>What you get free</p>
           <div class="auth-benefit-item"><span>✓</span><span>Save & track all your CBT exam scores</span></div>
           <div class="auth-benefit-item"><span>✓</span><span>Personal dashboard with performance charts</span></div>
           <div class="auth-benefit-item"><span>✓</span><span>Access exam history across devices</span></div>
@@ -308,7 +308,7 @@
           <label for="signup-password">Password</label>
           <div class="password-wrap">
             <input type="password" id="signup-password" placeholder="At least 8 characters" autocomplete="new-password" oninput="checkPwStrength(this.value)" />
-            <button class="toggle-pw" type="button" onclick="togglePw('signup-password', this)" tabindex="-1">👁️</button>
+            <button class="toggle-pw" type="button" onclick="togglePw('signup-password', this)" tabindex="-1">Show</button>
           </div>
           <div class="pw-strength">
             <div class="pw-strength-bar"><div class="pw-strength-fill" id="pw-fill"></div></div>
@@ -319,7 +319,7 @@
 
         <button class="btn-auth" id="signup-btn" onclick="handleSignUp()">
           <div class="spinner"></div>
-          <span class="btn-text">🚀 Create Free Account</span>
+          <span class="btn-text">Create Free Account</span>
         </button>
 
         <p style="font-size:0.75rem;color:#94A3B8;text-align:center;margin-top:14px;">
@@ -335,7 +335,7 @@
       <!-- ═══ SUCCESS STATE (shown after signup) ═══ -->
       <div class="auth-form" id="form-success">
         <div style="text-align:center;padding:20px 0;">
-          <div style="font-size:4rem;margin-bottom:16px;">📬</div>
+          <div style="font-size:4rem;margin-bottom:16px;"></div>
           <h2 style="margin-bottom:12px;">Check your email!</h2>
           <p style="color:#64748B;font-size:0.95rem;margin-bottom:24px;">
             We sent a confirmation link to <strong id="success-email"></strong>.
@@ -377,10 +377,10 @@
     const input = document.getElementById(inputId);
     if (input.type === 'password') {
       input.type = 'text';
-      btn.textContent = '🙈';
+      btn.textContent = 'Hide';
     } else {
       input.type = 'password';
-      btn.textContent = '👁️';
+      btn.textContent = 'Show';
     }
   }
 
@@ -399,7 +399,7 @@
       { w: '25%',  c: '#EF4444', t: 'Weak' },
       { w: '50%',  c: '#F59E0B', t: 'Fair' },
       { w: '75%',  c: '#3B82F6', t: 'Good' },
-      { w: '100%', c: '#059669', t: 'Strong 💪' },
+      { w: '100%', c: '#059669', t: 'Strong' },
     ];
     const lvl = levels[Math.min(score, 4)];
     fill.style.width      = lvl.w;
@@ -412,7 +412,7 @@
   function showAlert(id, type, msg) {
     const el = document.getElementById(id);
     el.className = 'auth-alert show ' + type;
-    el.innerHTML = (type === 'success' ? '✅ ' : type === 'error' ? '❌ ' : 'ℹ️ ') + msg;
+    el.innerHTML = (type === 'success' ? '' : type === 'error' ? '' : '') + msg;
   }
   function hideAlert(id) {
     document.getElementById(id).className = 'auth-alert';

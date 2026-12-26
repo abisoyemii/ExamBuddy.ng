@@ -8,7 +8,7 @@
   /* ---- Topbar ---- */
   const topbarHTML = `
   <div class="topbar" id="topbar">
-    <span>🎯 JAMB 2026 Registration is open! Check cut-off marks and requirements &rarr;
+    <span>JAMB 2026 Registration is open! Check cut-off marks and requirements &rarr;
       <a href="/jamb/">Read our JAMB Guide</a>
     </span>
     <button class="topbar__close" id="topbarClose" aria-label="Dismiss announcement">&#10005;</button>
@@ -40,15 +40,15 @@
       </button>
     </div>
     <div class="mobile-nav" id="mobileNav">
-      <a href="/">🏠 Home</a>
-      <a href="/waec/">📝 WAEC</a>
-      <a href="/jamb/">🎯 JAMB</a>
-      <a href="/nysc/">🏕️ NYSC</a>
-      <a href="/neco/">📋 NECO</a>
-      <a href="/blog/">✍️ Blog</a>
-      <a href="/exam-portals/">🌐 Portals</a>
-      <a href="/about/">ℹ️ About</a>
-      <a href="/contact/">📧 Contact</a>
+      <a href="/">Home</a>
+      <a href="/waec/">WAEC</a>
+      <a href="/jamb/">JAMB</a>
+      <a href="/nysc/">NYSC</a>
+      <a href="/neco/">NECO</a>
+      <a href="/blog/">Blog</a>
+      <a href="/exam-portals/">Portals</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
       <a href="/exam-portals/" class="btn btn--primary">Exam Portals &rarr;</a>
     </div>
   </nav>`;
@@ -58,10 +58,10 @@
   <section class="newsletter">
     <div class="container newsletter__inner">
       <div>
-        <h2>Stay Exam-Ready 📬</h2>
+        <h2>Stay Exam-Ready</h2>
         <p>Get free study tips, past questions, and exam updates delivered to your inbox.</p>
       </div>
-      <form class="newsletter-form" onsubmit="event.preventDefault();window.showToast&&showToast('🎉 Subscribed! Watch your inbox for updates.')">
+      <form class="newsletter-form" onsubmit="event.preventDefault();window.showToast&&showToast('Subscribed! Watch your inbox for updates.')">
         <input type="email" placeholder="Enter your email address" required aria-label="Email address" />
         <button type="submit" class="btn btn--primary">Subscribe Free</button>
       </form>
@@ -78,7 +78,7 @@
           <p>Your ultimate Nigerian exam companion. Free guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, and more.</p>
           <div class="social-links">
             <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
-            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Instagram"></a>
             <a href="#" class="social-link" aria-label="Facebook">f</a>
             <a href="#" class="social-link" aria-label="YouTube">▶</a>
           </div>

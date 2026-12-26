@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
   <style>
-    .uni-hero{background:linear-gradient(135deg,#7C2D12,#C2410C 60%,#EA580C);padding:56px 0 40px}
+    .uni-hero{background:#7C2D12;padding:56px 0 40px}
     .uni-hero h1{color:#fff;font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:10px}
     .uni-hero p{color:rgba(255,255,255,.85);max-width:560px;font-size:1rem}
     .quiz-shell{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
@@ -42,7 +42,7 @@
     .filter-btn{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:8px;font-size:.87rem;font-weight:600;color:#475569;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
     .filter-btn:hover{background:#FFF7ED;color:#7C2D12}
     .filter-btn.active{background:#C2410C;color:#fff}
-    .score-box{background:linear-gradient(135deg,#7C2D12,#9A3412);border-radius:12px;padding:18px;text-align:center;color:#fff}
+    .score-box{background:#7C2D12;border-radius:12px;padding:18px;text-align:center;color:#fff}
     .score-box .s-num{font-size:2rem;font-weight:800;color:#FCD34D}
     .score-box .s-lbl{font-size:.75rem;color:rgba(255,255,255,.65);margin-top:2px}
     .question-card{background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:24px;margin-bottom:20px;transition:box-shadow .2s}
@@ -82,14 +82,14 @@
 
 <section class="uni-hero">
   <div class="container">
-    <span class="label label--white">🌳 Obafemi Awolowo University</span>
+    <span class="label label--white">Obafemi Awolowo University</span>
     <h1>OAU Post-UTME Practice Questions</h1>
     <p>Practice authentic OAU Ile-Ife screening questions across all subjects. Instant answers and detailed explanations included.</p>
     <div class="badge-row" style="margin-top:16px;">
-      <span class="badge">📚 6 Subjects</span>
-      <span class="badge">✅ 2015–2024</span>
-      <span class="badge">💡 Instant Feedback</span>
-      <span class="badge">🆓 Free</span>
+      <span class="badge">6 Subjects</span>
+      <span class="badge">2015–2024</span>
+      <span class="badge">Instant Feedback</span>
+      <span class="badge">Free</span>
     </div>
   </div>
 </section>
@@ -140,22 +140,22 @@
     </div>
     <div class="cards-grid cards-grid--2">
       <div class="exam-card">
-        <div class="exam-card__icon">📋</div>
+        <div class="exam-card__icon"></div>
         <h3>Screening Format</h3>
         <p>OAU conducts a Computer Based Test post-UTME screening. It typically involves 50 questions across your JAMB subjects, to be completed in 30–45 minutes. Questions are rigorous and test deep understanding.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">🎯</div>
+        <div class="exam-card__icon"></div>
         <h3>OAU Admission Tips</h3>
         <p>OAU is highly competitive. Focus heavily on your 4 JAMB subjects. OAU questions often go beyond basic recall — expect application, analysis, and inference questions across all subjects.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">📊</div>
+        <div class="exam-card__icon"></div>
         <h3>Aggregate Calculation</h3>
         <p>OAU weighs JAMB score and Post-UTME score. O'Level results contribute to departmental ranking. All three components are important — especially for competitive courses.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">🔗</div>
+        <div class="exam-card__icon"></div>
         <h3>Official OAU Portal</h3>
         <p>Register for Post-UTME, check admission status, and complete clearance on the official OAU portal.</p>
         <a href="https://www.oauife.edu.ng" target="_blank" rel="noopener" class="btn btn--outline btn--sm" style="margin-top:12px;">Visit OAU Portal →</a>
@@ -345,16 +345,16 @@ function checkAnswer(btn, selected, correct, idx, exp) {
   card.querySelectorAll('.option-btn').forEach(b => b.disabled = true);
   if (selected === correct) {
     btn.classList.add('correct'); score++; total++;
-    window.showToast && showToast('✅ Correct!');
+    window.showToast && showToast('Correct!');
   } else {
     btn.classList.add('wrong'); total++;
     card.querySelectorAll('.option-btn').forEach(b => {
       if (b.querySelector('.opt-letter').textContent.trim() === correct) b.classList.add('correct');
     });
-    window.showToast && showToast('❌ Incorrect — see explanation.');
+    window.showToast && showToast('Incorrect — see explanation.');
   }
   const expDiv = document.getElementById(`exp-${idx}`);
-  expDiv.innerHTML = '<strong>✏️ Explanation:</strong> ' + exp;
+  expDiv.innerHTML = '<strong>Explanation:</strong> ' + exp;
   expDiv.classList.add('show');
   document.getElementById('scoreNum').textContent = score + '/' + total;
 }
@@ -362,7 +362,7 @@ function checkAnswer(btn, selected, correct, idx, exp) {
 function resetScore() {
   score = 0; total = 0;
   document.getElementById('scoreNum').textContent = '0/0';
-  window.showToast && showToast('🔄 Score reset!');
+  window.showToast && showToast('Score reset!');
 }
 
 document.querySelectorAll('.filter-btn').forEach(btn => {

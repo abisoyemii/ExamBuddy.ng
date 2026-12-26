@@ -24,7 +24,7 @@ document.head.insertAdjacentHTML('beforeend', `<style id="cbt-styles">
 .sc-chip:has(input:checked){border-color:#0A2463;background:#EFF6FF;color:#0A2463}
 .sc-sel,.sc-num{width:100%;padding:10px 13px;border:2px solid #E2E8F0;border-radius:10px;font-size:.93rem;font-family:inherit;color:#0A2463;background:#fff;outline:none;box-sizing:border-box;-webkit-appearance:none}
 .sc-sel:focus,.sc-num:focus{border-color:#0A2463}
-.sc-go{width:100%;padding:14px;background:linear-gradient(135deg,#059669,#065F46);color:#fff;border:none;border-radius:12px;font-size:1rem;font-weight:800;cursor:pointer;font-family:inherit;margin-top:20px;letter-spacing:.02em;transition:opacity .2s}
+.sc-go{width:100%;padding:14px;background:#059669;color:#fff;border:none;border-radius:12px;font-size:1rem;font-weight:800;cursor:pointer;font-family:inherit;margin-top:20px;letter-spacing:.02em;transition:opacity .2s}
 .sc-go:hover{opacity:.9}
 .sc-resume{display:none;margin-top:18px;padding-top:18px;border-top:1px solid #E2E8F0}
 .sc-resume p{font-size:.84rem;color:#64748B;margin:0 0 10px}
@@ -95,7 +95,7 @@ document.head.insertAdjacentHTML('beforeend', `<style id="cbt-styles">
 .pq-btn.cur{border-color:#0A2463;background:#0A2463;color:#fff}
 .pq-btn.ans{border-color:#059669;background:#059669;color:#fff}
 .pq-btn.flg{border-color:#D97706;background:#FEF3C7;color:#92400E}
-.pq-btn.ans.flg{border-color:#D97706;background:linear-gradient(135deg,#059669 50%,#FEF3C7 50%);color:#fff}
+.pq-btn.ans.flg{border-color:#D97706;background:#059669;color:#fff}
 .cbt-legend-grid{display:flex;flex-wrap:wrap;gap:7px}
 .leg-item{display:flex;align-items:center;gap:4px;font-size:.69rem;color:#64748B}
 .leg-dot{width:11px;height:11px;border-radius:3px;flex-shrink:0}
@@ -118,7 +118,7 @@ document.head.insertAdjacentHTML('beforeend', `<style id="cbt-styles">
 #cbt-result{display:none;position:fixed;inset:0;z-index:9970;background:#F8FAFC;overflow-y:auto;padding:32px 16px 60px}
 #cbt-result.show{display:block}
 .res-wrap{max-width:800px;margin:0 auto}
-.res-hero{background:linear-gradient(135deg,#0A2463,#1e3a8a);color:#fff;border-radius:20px;padding:32px;text-align:center;margin-bottom:22px}
+.res-hero{background:#0A2463;color:#fff;border-radius:20px;padding:32px;text-align:center;margin-bottom:22px}
 .res-hero h2{font-size:1.65rem;margin:0 0 4px}
 .res-hero>p{opacity:.75;font-size:.88rem;margin:0 0 16px}
 .res-big-score{font-size:3.8rem;font-weight:900;color:#10B981;line-height:1}
@@ -423,11 +423,11 @@ document.body.insertAdjacentHTML('beforeend', `
 <!-- ======= SETUP SCREEN ======= -->
 <div id="cbt-setup">
   <div class="sc-card">
-    <div style="font-size:2rem;margin-bottom:10px">🎯</div>
+    <div style="font-size:2rem;margin-bottom:10px"></div>
     <h2>JAMB CBT Practice</h2>
     <p>Configure your session then press <strong>Start Exam</strong>.</p>
 
-    <span class="sc-lbl">📚 Subjects — Use of English is compulsory; select up to 3 more</span>
+    <span class="sc-lbl">Subjects — Use of English is compulsory; select up to 3 more</span>
     <div class="sc-subj-grid" id="sc-grid">
       ${SUBJ_META.map(s=>`
         <label class="sc-chip">
@@ -436,19 +436,19 @@ document.body.insertAdjacentHTML('beforeend', `
         </label>`).join('')}
     </div>
 
-    <span class="sc-lbl">📅 Year</span>
+    <span class="sc-lbl">Year</span>
     <select class="sc-sel" id="sc-yr">
       <option value="all">All Years (2015 – 2024)</option>
       ${[2024,2023,2022,2021,2020,2019,2018,2017,2016,2015].map(y=>`<option value="${y}">${y}</option>`).join('')}
     </select>
 
-    <span class="sc-lbl">⏱ Duration (minutes)</span>
+    <span class="sc-lbl">Duration (minutes)</span>
     <input type="number" class="sc-num" id="sc-dur" value="120" min="5" max="240">
 
-    <button class="sc-go" onclick="cbtStart()">🚀 Start Exam</button>
+    <button class="sc-go" onclick="cbtStart()">Start Exam</button>
 
     <div class="sc-resume" id="sc-resume">
-      <p>⚡ You have an unfinished session saved.</p>
+      <p>You have an unfinished session saved.</p>
       <div class="sc-resume-row">
         <button class="sc-btn-yes" onclick="cbtResume()">Resume Exam</button>
         <button class="sc-btn-no"  onclick="cbtDiscard()">New Exam</button>
@@ -460,7 +460,7 @@ document.body.insertAdjacentHTML('beforeend', `
 <!-- ======= EXAM SCREEN ======= -->
 <div id="cbt-exam">
   <div class="cbt-bar">
-    <span class="cbt-bar-title">📋 JAMB CBT</span>
+    <span class="cbt-bar-title">JAMB CBT</span>
     <span class="cbt-bar-sub" id="cb-sub">—</span>
     <span class="cbt-bar-spacer"></span>
     <div class="cbt-clock" id="cb-clock">02:00:00</div>
@@ -482,7 +482,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <div class="cbt-nav-row">
         <button class="cbt-nbtn" onclick="cbtPrev()">◀ Prev</button>
         <button class="cbt-nbtn" onclick="cbtNext()">Next ▶</button>
-        <button class="cbt-nbtn" id="cb-flag" onclick="cbtFlag()">🚩 Mark for Review</button>
+        <button class="cbt-nbtn" id="cb-flag" onclick="cbtFlag()">Mark for Review</button>
         <button class="cbt-nbtn primary" onclick="cbtConfirm()">Submit Exam</button>
       </div>
     </div>
@@ -515,7 +515,7 @@ document.body.insertAdjacentHTML('beforeend', `
 <div id="cbt-result">
   <div class="res-wrap">
     <div class="res-hero">
-      <div style="font-size:1.9rem;margin-bottom:8px">🏆</div>
+      <div style="font-size:1.9rem;margin-bottom:8px"></div>
       <h2>Exam Complete</h2>
       <p>JAMB UTME CBT Practice · ExamBuddy Nigeria</p>
       <div class="res-big-score" id="rn-score">0/0</div>
@@ -531,9 +531,9 @@ document.body.insertAdjacentHTML('beforeend', `
       </table>
     </div>
     <div class="res-actions">
-      <button class="res-btn-p" onclick="document.getElementById('rn-rev').scrollIntoView({behavior:'smooth'})">📖 Review Answers</button>
-      <button class="res-btn-o" onclick="cbtRetake()">🔄 Retake Exam</button>
-      <button class="res-btn-g" onclick="location.href='/past-questions/'">🏠 Back to Hub</button>
+      <button class="res-btn-p" onclick="document.getElementById('rn-rev').scrollIntoView({behavior:'smooth'})">Review Answers</button>
+      <button class="res-btn-o" onclick="cbtRetake()">Retake Exam</button>
+      <button class="res-btn-g" onclick="location.href='/past-questions/'">Back to Hub</button>
     </div>
     <div class="res-block" id="rn-rev">
       <p class="res-block-hd">Full Answer Review</p>
@@ -545,7 +545,7 @@ document.body.insertAdjacentHTML('beforeend', `
 <!-- ======= SUBMIT MODAL ======= -->
 <div class="cbt-overlay" id="cb-modal">
   <div class="cbt-modal">
-    <h3>⚠️ Submit Exam?</h3>
+    <h3>Submit Exam?</h3>
     <p id="cb-modal-msg">Are you sure?</p>
     <div class="cbt-modal-info" id="cb-modal-info"></div>
     <div class="cbt-modal-btns">
@@ -637,13 +637,13 @@ function _renderQ() {
   const nAns = Object.keys(S.answers).length;
   const nFlg = Object.values(S.flags).filter(Boolean).length;
   document.getElementById('cb-stats').innerHTML =
-    `<span class="cbt-pill a">✅ ${nAns} answered</span>
-     <span class="cbt-pill f">🚩 ${nFlg} flagged</span>
-     <span class="cbt-pill u">⭕ ${S.qs.length - nAns} left</span>`;
+    `<span class="cbt-pill a">${nAns} answered</span>
+     <span class="cbt-pill f">${nFlg} flagged</span>
+     <span class="cbt-pill u">${S.qs.length - nAns} left</span>`;
 
   // Flag button
   const fb = document.getElementById('cb-flag');
-  fb.textContent = flagged ? '🚩 Unmark' : '🚩 Mark for Review';
+  fb.textContent = flagged ? 'Unmark' : 'Mark for Review';
   fb.className   = 'cbt-nbtn' + (flagged ? ' flagged' : '');
 
   // Question card — reuses your EXISTING CSS classes:
@@ -654,7 +654,7 @@ function _renderQ() {
       <div class="q-meta">
         <span class="q-num">Q${S.cur + 1}</span>
         <span class="q-year">JAMB ${q.year}</span>
-        ${flagged ? '<span class="cbt-flag-tag">🚩 Flagged</span>' : ''}
+        ${flagged ? '<span class="cbt-flag-tag">Flagged</span>' : ''}
       </div>
       <div class="q-text">${q.q}</div>
       <div class="options">
@@ -761,12 +761,12 @@ function _tick() {
   const s  = String(t % 60).padStart(2, '0');
   const el = document.getElementById('cb-clock');
   if (!el) return;
-  el.textContent = `⏱ ${h}:${m}:${s}`;
+  el.textContent = `${h}:${m}:${s}`;
   el.className = 'cbt-clock' + (t <= 60 ? ' danger' : t <= 300 ? ' warn' : '');
 }
 
 function _autoSubmit() {
-  alert('⏰ Time is up! Submitting your exam now.');
+  alert('Time is up! Submitting your exam now.');
   cbtSubmit();
 }
 
@@ -831,11 +831,11 @@ function _showResults() {
     `<span class="res-grade-badge ${gcls}">Grade ${grade}</span>`;
 
   document.getElementById('rn-cards').innerHTML = `
-    <div class="res-card">     <div class="rci">📋</div><div class="rcn">${total}</div>   <div class="rcl">Total</div></div>
-    <div class="res-card ok">  <div class="rci">✅</div><div class="rcn">${right}</div>   <div class="rcl">Correct</div></div>
-    <div class="res-card bad"> <div class="rci">❌</div><div class="rcn">${wrong}</div>   <div class="rcl">Wrong</div></div>
-    <div class="res-card">     <div class="rci">⭕</div><div class="rcn">${skipped}</div> <div class="rcl">Skipped</div></div>
-    <div class="res-card">     <div class="rci">📊</div><div class="rcn">${pct}%</div>   <div class="rcl">Score</div></div>`;
+    <div class="res-card">     <div class="rci"></div><div class="rcn">${total}</div>   <div class="rcl">Total</div></div>
+    <div class="res-card ok">  <div class="rci"></div><div class="rcn">${right}</div>   <div class="rcl">Correct</div></div>
+    <div class="res-card bad"> <div class="rci"></div><div class="rcn">${wrong}</div>   <div class="rcl">Wrong</div></div>
+    <div class="res-card">     <div class="rci"></div><div class="rcn">${skipped}</div> <div class="rcl">Skipped</div></div>
+    <div class="res-card">     <div class="rci"></div><div class="rcn">${pct}%</div>   <div class="rcl">Score</div></div>`;
 
   document.getElementById('rn-tbody').innerHTML =
     Object.values(bySub).map(b => `<tr>
@@ -854,7 +854,7 @@ function _showResults() {
       const ok   = c && c === q.ans;
       const bad  = c && c !== q.ans;
       const scls = ok ? 'ok' : bad ? 'bad' : 'skip';
-      const stxt = ok ? '✅ Correct' : bad ? '❌ Wrong' : '⭕ Skipped';
+      const stxt = ok ? 'Correct' : bad ? 'Wrong' : 'Skipped';
       return `<div class="rev-q">
         <div class="rev-meta">
           <span class="rev-num">Q${i+1}</span>
@@ -867,12 +867,12 @@ function _showResults() {
           let st = '';
           if (l === q.ans) st = 'color:#166534;font-weight:700';
           else if (l === c && c !== q.ans) st = 'color:#991B1B;font-weight:700';
-          return `<div class="rev-opt" style="${st}">${opt}${l===q.ans?' ✅':''}${l===c&&c!==q.ans?' ❌':''}</div>`;
+          return `<div class="rev-opt" style="${st}">${opt}${l===q.ans?' (correct)':''}${l===c&&c!==q.ans?' (your answer)':''}</div>`;
         }).join('')}
         ${c
           ? `<div class="rev-opt" style="margin-top:5px;color:#475569"><strong>Your answer:</strong> ${c} &nbsp;·&nbsp; <strong>Correct:</strong> ${q.ans}</div>`
           : `<div class="rev-opt" style="color:#94A3B8">Not attempted</div>`}
-        <div class="rev-exp"><strong>✏️ Explanation:</strong> ${q.exp}</div>
+        <div class="rev-exp"><strong>Explanation:</strong> ${q.exp}</div>
       </div>`;
     }).join('');
 

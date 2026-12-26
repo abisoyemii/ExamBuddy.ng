@@ -62,14 +62,14 @@
   </div>
 </div>
 
-<section class="page-hero" style="background:linear-gradient(135deg,#134E4A,#0F766E 50%,#0D9488);">
+<section class="page-hero" style="background:#134E4A;">
   <div class="container page-hero__inner">
-    <span class="label label--white">📧 Get in Touch</span>
+    <span class="label label--white">Get in Touch</span>
     <h1>Contact ExamBuddy Nigeria</h1>
     <p>Have a question, found an error, or want to partner with us?</p>
     <div class="badge-row">
       
-      <span class="badge">📧 hello@exambuddy.ng</span>
+      <span class="badge">hello@exambuddy.ng</span>
     </div>
   </div>
 </section>
@@ -86,7 +86,7 @@
 
         <!-- SUCCESS STATE -->
         <div id="form-success" style="display:none; background:#D1FAE5; border:1px solid #6EE7B7; border-radius:14px; padding:32px; text-align:center;">
-          <div style="font-size:3rem; margin-bottom:12px;">✅</div>
+          <div style="font-size:3rem; margin-bottom:12px;"></div>
           <h3 style="color:#065F46; margin-bottom:8px;">Message sent!</h3>
           <p style="color:#065F46; font-size:.92rem;">Thanks for reaching out. We'll reply to your email within 24 hours on weekdays.</p>
           <button onclick="resetForm()" class="btn btn--primary btn--sm" style="margin-top:16px;">Send Another Message</button>
@@ -95,7 +95,7 @@
         <!-- FORM -->
         <div id="contact-form">
           <!-- Web3Forms hidden fields -->
-          <!-- ⚠️ REPLACE THE access_key VALUE BELOW WITH YOUR WEB3FORMS KEY -->
+          <!-- REPLACE THE access_key VALUE BELOW WITH YOUR WEB3FORMS KEY -->
           <!-- Get your free key at: https://web3forms.com -->
           <input type="hidden" name="access_key" id="web3forms-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
           <input type="hidden" name="subject" value="New ExamBuddy Contact Form Submission" />
@@ -147,7 +147,7 @@
 
           <button type="button" class="btn btn--primary btn--lg btn--full" id="submit-btn" onclick="handleContactSubmit()">
             <span id="btn-text">Send Message →</span>
-            <span id="btn-spinner" style="display:none;">⏳ Sending...</span>
+            <span id="btn-spinner" style="display:none;">Sending...</span>
           </button>
 
           <p style="font-size:.75rem; color:#94A3B8; text-align:center; margin-top:12px;">
@@ -162,7 +162,7 @@
         <h2 class="section-title">Contact Information</h2>
         <div style="display:flex; flex-direction:column; gap:16px; margin-bottom:32px;">
           <div style="display:flex; gap:14px; align-items:flex-start; background:#F8FAFC; border-radius:14px; padding:20px; border:1px solid #E2E8F0;">
-            <div style="font-size:1.4rem; flex-shrink:0;">📧</div>
+            <div style="font-size:1.4rem; flex-shrink:0;"></div>
             <div>
               <h4 style="color:#0A2463; margin-bottom:4px;">General Enquiries</h4>
               <a href="mailto:hello@exambuddy.ng" style="color:#1B4FD8; font-weight:700;">hello@exambuddy.ng</a>
@@ -170,7 +170,7 @@
             </div>
           </div>
           <div style="display:flex; gap:14px; align-items:flex-start; background:#F8FAFC; border-radius:14px; padding:20px; border:1px solid #E2E8F0;">
-            <div style="font-size:1.4rem; flex-shrink:0;">🤝</div>
+            <div style="font-size:1.4rem; flex-shrink:0;"></div>
             <div>
               <h4 style="color:#0A2463; margin-bottom:4px;">Partnerships &amp; Advertising</h4>
               <a href="mailto:ads@exambuddy.ng" style="color:#1B4FD8; font-weight:700;">ads@exambuddy.ng</a>
@@ -178,7 +178,7 @@
             </div>
           </div>
           <div style="display:flex; gap:14px; align-items:flex-start; background:#F8FAFC; border-radius:14px; padding:20px; border:1px solid #E2E8F0;">
-            <div style="font-size:1.4rem; flex-shrink:0;">✍️</div>
+            <div style="font-size:1.4rem; flex-shrink:0;"></div>
             <div>
               <h4 style="color:#0A2463; margin-bottom:4px;">Content Submissions</h4>
               <a href="mailto:write@exambuddy.ng" style="color:#1B4FD8; font-weight:700;">write@exambuddy.ng</a>
@@ -188,13 +188,13 @@
         </div>
 
         <div class="alert alert--info">
-          ⏰ <strong>Response time:</strong> We respond to all messages within 24 hours on weekdays (Monday–Friday). Weekend messages are answered the following Monday.
+          <strong>Response time:</strong> We respond to all messages within 24 hours on weekdays (Monday–Friday). Weekend messages are answered the following Monday.
         </div>
 
         <div style="margin-top:24px; background:#FEF3C7; border:1px solid #F59E0B; border-radius:14px; padding:20px;">
-          <h3 style="color:#92400E; margin-bottom:10px;">⚠️ Important Note</h3>
+          <h3 style="color:#92400E; margin-bottom:10px;">Important Note</h3>
           <p style="font-size:.88rem; color:#92400E;">ExamBuddy is <strong>not an exam body</strong>. We cannot check your results, retrieve your exam number, fix portal issues, or contact WAEC, JAMB, NYSC, or NECO on your behalf. For exam-related issues, please contact the relevant exam body directly via their official website.</p>
-          <a href="/exam-portals/" class="btn btn--sm" style="margin-top:12px; background:#92400E; color:white; border:none;">🔗 Official Exam Portals →</a>
+          <a href="/exam-portals/" class="btn btn--sm" style="margin-top:12px; background:#92400E; color:white; border:none;">Official Exam Portals →</a>
         </div>
       </div>
     </div>
@@ -258,15 +258,15 @@
     errBox.style.display = 'none';
 
     if (!fname || !lname || !email || !subject || !message) {
-      errBox.textContent = '⚠️ Please fill in all required fields.';
+      errBox.textContent = 'Please fill in all required fields.';
       errBox.style.display = 'block'; return;
     }
     if (!/\S+@\S+\.\S+/.test(email)) {
-      errBox.textContent = '⚠️ Please enter a valid email address.';
+      errBox.textContent = 'Please enter a valid email address.';
       errBox.style.display = 'block'; return;
     }
     if (!consent) {
-      errBox.textContent = '⚠️ Please accept the Privacy Policy to continue.';
+      errBox.textContent = 'Please accept the Privacy Policy to continue.';
       errBox.style.display = 'block'; return;
     }
 
@@ -300,7 +300,7 @@
         throw new Error(data.message || 'Submission failed');
       }
     } catch(err) {
-      errBox.textContent = '❌ Failed to send message. Please email us directly at hello@exambuddy.ng';
+      errBox.textContent = 'Failed to send message. Please email us directly at hello@exambuddy.ng';
       errBox.style.display = 'block';
       document.getElementById('btn-text').style.display    = 'inline';
       document.getElementById('btn-spinner').style.display = 'none';

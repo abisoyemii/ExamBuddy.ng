@@ -40,7 +40,7 @@
   }
   </script>
   <style>
-    .uni-hero{background:linear-gradient(135deg,#0A2463,#1B4FD8 60%,#2563EB);padding:56px 0 40px}
+    .uni-hero{background:#0A2463;padding:56px 0 40px}
     .uni-hero h1{color:#fff;font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:10px}
     .uni-hero p{color:rgba(255,255,255,.8);max-width:560px;font-size:1rem}
     .quiz-shell{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
@@ -51,7 +51,7 @@
     .filter-btn{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:8px;font-size:.87rem;font-weight:600;color:#475569;cursor:pointer;transition:all .18s;border:none;background:none;font-family:inherit}
     .filter-btn:hover{background:#F1F5F9;color:#0A2463}
     .filter-btn.active{background:#0A2463;color:#fff}
-    .score-box{background:linear-gradient(135deg,#0A2463,#1A3A6B);border-radius:12px;padding:18px;text-align:center;color:#fff}
+    .score-box{background:#0A2463;border-radius:12px;padding:18px;text-align:center;color:#fff}
     .score-box .s-num{font-size:2rem;font-weight:800;color:#10B981}
     .score-box .s-lbl{font-size:.75rem;color:rgba(255,255,255,.65);margin-top:2px}
     .q-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:10px}
@@ -91,14 +91,14 @@
 
 <section class="uni-hero">
   <div class="container">
-    <span class="label label--white">🏛️ University of Lagos</span>
+    <span class="label label--white">University of Lagos</span>
     <h1>UNILAG Post-UTME Practice Questions</h1>
     <p>Practice real UNILAG screening questions across all subjects. Click any option for instant feedback and explanation.</p>
     <div class="badge-row" style="margin-top:16px;">
-      <span class="badge">📚 6 Subjects</span>
-      <span class="badge">✅ 2015–2024</span>
-      <span class="badge">💡 Instant Answers</span>
-      <span class="badge">🆓 Free</span>
+      <span class="badge">6 Subjects</span>
+      <span class="badge">2015–2024</span>
+      <span class="badge">Instant Answers</span>
+      <span class="badge">Free</span>
     </div>
   </div>
 </section>
@@ -151,22 +151,22 @@
     </div>
     <div class="cards-grid cards-grid--2">
       <div class="exam-card">
-        <div class="exam-card__icon">📋</div>
+        <div class="exam-card__icon"></div>
         <h3>Screening Format</h3>
         <p>UNILAG conducts a Computer Based Screening test. It covers the same subjects as your JAMB combination. Duration is typically 30–45 minutes with 50–60 questions.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">📊</div>
+        <div class="exam-card__icon"></div>
         <h3>How Admission is Calculated</h3>
         <p>UNILAG uses a weighted aggregate of your JAMB score (50–60%) and Post-UTME score (40–50%). O'Level grades also contribute to departmental ranking.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">🎯</div>
+        <div class="exam-card__icon"></div>
         <h3>Preparation Tips</h3>
         <p>Focus on your JAMB subjects — that is what UNILAG tests. Practice past questions, work on speed, and review your weakest subject daily. UNILAG questions are typically harder than JAMB.</p>
       </div>
       <div class="exam-card">
-        <div class="exam-card__icon">🔗</div>
+        <div class="exam-card__icon"></div>
         <h3>Official Portal</h3>
         <p>Check your screening date, print your exam slip, and accept your admission on the official UNILAG and JAMB CAPS portals.</p>
         <a href="https://www.unilag.edu.ng" target="_blank" rel="noopener" class="btn btn--outline btn--sm" style="margin-top:12px;">Visit UNILAG Portal →</a>
@@ -180,8 +180,8 @@
     <h2>Also Practice JAMB CBT</h2>
     <p>Your JAMB score determines 50–60% of your UNILAG admission. Practise JAMB past questions too.</p>
     <div class="cta-strip__btns">
-      <a href="/pq-jamb/" class="btn btn--primary btn--lg">🎯 JAMB Past Questions</a>
-      <a href="/cutoff-marks/" class="btn btn--outline-white btn--lg">📊 All Cut-off Marks</a>
+      <a href="/pq-jamb/" class="btn btn--primary btn--lg">JAMB Past Questions</a>
+      <a href="/cutoff-marks/" class="btn btn--outline-white btn--lg">All Cut-off Marks</a>
     </div>
   </div>
 </section>
@@ -356,16 +356,16 @@ function checkAnswer(btn, selected, correct, idx, exp) {
   card.querySelectorAll('.option-btn').forEach(b => b.disabled = true);
   if (selected === correct) {
     btn.classList.add('correct'); score++; total++;
-    window.showToast && showToast('✅ Correct!');
+    window.showToast && showToast('Correct!');
   } else {
     btn.classList.add('wrong'); total++;
     card.querySelectorAll('.option-btn').forEach(b => {
       if (b.querySelector('.opt-letter').textContent.trim() === correct) b.classList.add('correct');
     });
-    window.showToast && showToast('❌ Incorrect — see explanation.');
+    window.showToast && showToast('Incorrect — see explanation.');
   }
   const expDiv = document.getElementById(`exp-${idx}`);
-  expDiv.innerHTML = '<strong>✏️ Explanation:</strong> ' + exp;
+  expDiv.innerHTML = '<strong>Explanation:</strong> ' + exp;
   expDiv.classList.add('show');
   document.getElementById('scoreNum').textContent = score + '/' + total;
 }
@@ -373,7 +373,7 @@ function checkAnswer(btn, selected, correct, idx, exp) {
 function resetScore() {
   score = 0; total = 0;
   document.getElementById('scoreNum').textContent = '0/0';
-  window.showToast && showToast('🔄 Score reset!');
+  window.showToast && showToast('Score reset!');
 }
 
 document.querySelectorAll('.filter-btn').forEach(btn => {

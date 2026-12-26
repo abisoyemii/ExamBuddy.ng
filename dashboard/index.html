@@ -21,7 +21,7 @@
   <style>
     /* ── Dashboard Layout ── */
     .dash-hero {
-      background: linear-gradient(135deg, #0A2463 0%, #1E3A8A 50%, #1D4ED8 100%);
+      background: #0A2463;
       padding: 48px 0 40px;
       color: #fff;
     }
@@ -277,14 +277,14 @@
   <div class="container">
     <div class="dash-hero__inner">
       <div>
-        <h1>📊 My Dashboard</h1>
+        <h1>My Dashboard</h1>
         <p>Track your CBT practice scores, subject performance, and progress over time.</p>
       </div>
       <div class="dash-hero__actions">
-        <a href="/past-questions/" class="btn btn--white btn--sm">📝 Practice Now</a>
+        <a href="/past-questions/" class="btn btn--white btn--sm">Practice Now</a>
         <button id="dashLogoutBtn" class="btn btn--outline btn--sm" onclick="ebSignOut ? ebSignOut() : null" style="display:none;border-color:rgba(255,255,255,.4);color:#fff;">Sign Out</button>
-        <a href="/login/" class="btn btn--white btn--sm" id="dashLoginBtn">👤 Log In</a>
-        <button class="btn btn--danger btn--sm" onclick="confirmClear()">🗑️ Clear History</button>
+        <a href="/login/" class="btn btn--white btn--sm" id="dashLoginBtn">Log In</a>
+        <button class="btn btn--danger btn--sm" onclick="confirmClear()">Clear History</button>
       </div>
     </div>
   </div>
@@ -309,7 +309,7 @@
         <div class="stat-box__lbl">Average Score</div>
       </div>
       <div class="stat-box">
-        <div class="stat-box__num" id="statStreak">0🔥</div>
+        <div class="stat-box__num" id="statStreak">0</div>
         <div class="stat-box__lbl">Day Streak</div>
       </div>
     </div>
@@ -366,7 +366,7 @@
           <div class="dash-card__head">Exam History</div>
           <div id="historyContainer">
             <div class="empty-state" id="emptyState">
-              <div class="icon">📋</div>
+              <div class="icon"></div>
               <h3>No Exam History Yet</h3>
               <p>Complete a CBT practice exam and your results will appear here automatically.</p>
               <a href="/past-questions/" class="btn btn--primary btn--sm">Start Practising →</a>
@@ -382,7 +382,7 @@
 <!-- Clear Confirm Modal -->
 <div id="clearModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;display:none;align-items:center;justify-content:center;">
   <div style="background:#fff;border-radius:20px;padding:32px;max-width:380px;width:90%;text-align:center;">
-    <div style="font-size:2.5rem;margin-bottom:12px;">⚠️</div>
+    <div style="font-size:2.5rem;margin-bottom:12px;"></div>
     <h3 style="font-size:1.1rem;font-weight:800;color:#0A2463;margin-bottom:8px;">Clear All History?</h3>
     <p style="font-size:.9rem;color:#64748B;margin-bottom:24px;">This will permanently delete all your exam history and scores. This cannot be undone.</p>
     <div style="display:flex;gap:12px;justify-content:center;">
@@ -416,7 +416,7 @@ let dashboardLoading = false;
 
 const DASHBOARD_LOADING_HTML = `
   <div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;">
-    <div class="icon">⏳</div>
+    <div class="icon"></div>
     <h3>Loading your dashboard...</h3>
     <p>Please wait while we fetch your latest practice results.</p>
   </div>
@@ -479,10 +479,10 @@ function showDashboardError(message) {
   document.getElementById('statBest').textContent = '—';
   document.getElementById('statAvg').textContent = '—';
   document.getElementById('statStreak').textContent = '—';
-  document.getElementById('subjectPerf').innerHTML = `<div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;"><div class="icon">⚠️</div><h3>Error Loading Data</h3><p>${message}</p></div>`;
+  document.getElementById('subjectPerf').innerHTML = `<div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;"><div class="icon"></div><h3>Error Loading Data</h3><p>${message}</p></div>`;
   document.getElementById('streakRow').innerHTML = '';
   document.getElementById('trendChart').innerHTML = '<p style="color:#94A3B8;font-size:.8rem;align-self:center;width:100%;text-align:center;">Unable to load trend data.</p>';
-  document.getElementById('historyContainer').innerHTML = `<div class="empty-state" style="padding:60px 20px;text-align:center;"><div class="icon">⚠️</div><h3>Unable to Load History</h3><p>${message}</p><a href="javascript:location.reload()" class="btn btn--primary btn--sm">Refresh Page</a></div>`;
+  document.getElementById('historyContainer').innerHTML = `<div class="empty-state" style="padding:60px 20px;text-align:center;"><div class="icon"></div><h3>Unable to Load History</h3><p>${message}</p><a href="javascript:location.reload()" class="btn btn--primary btn--sm">Refresh Page</a></div>`;
 }
 
 /* ── Render everything ── */
@@ -508,7 +508,7 @@ function renderStats(history) {
   if (!total) {
     document.getElementById('statBest').textContent = '—';
     document.getElementById('statAvg').textContent = '—';
-    document.getElementById('statStreak').textContent = '0🔥';
+    document.getElementById('statStreak').textContent = '0';
     return;
   }
 
@@ -535,7 +535,7 @@ function renderStats(history) {
     if (days.has(key)) { streak++; }
     else if (i > 0) { break; }
   }
-  document.getElementById('statStreak').textContent = streak + (streak > 0 ? '🔥' : '');
+  document.getElementById('statStreak').textContent = streak + (streak > 0 ? '' : '');
 }
 
 function renderStreak(history) {
@@ -626,7 +626,7 @@ function renderHistory(filtered) {
   if (!filtered.length) {
     container.innerHTML = `
       <div class="empty-state" id="emptyState">
-        <div class="icon">📋</div>
+        <div class="icon"></div>
         <h3>No Exam History Yet</h3>
         <p>Complete a CBT practice exam and your results will appear here automatically.</p>
         <a href="/past-questions/" class="btn btn--primary btn--sm">Start Practising →</a>
@@ -692,7 +692,7 @@ function clearAllHistory() {
   localStorage.removeItem(HISTORY_KEY);
   document.getElementById('clearModal').style.display = 'none';
   renderDashboard();
-  window.showToast && showToast('✅ History cleared.');
+  window.showToast && showToast('History cleared.');
 }
 
 // Init — wait for Supabase, then render
@@ -703,7 +703,7 @@ async function initDashboard() {
   await renderDashboard();
   const name = user.full_name || user.email.split('@')[0];
   const h1 = document.querySelector('.dash-hero h1');
-  if (h1) h1.textContent = '📊 ' + name + '\'s Dashboard';
+  if (h1) h1.textContent = '' + name + '\'s Dashboard';
 
   const logoutBtn = document.getElementById('dashLogoutBtn');
   const loginBtn = document.getElementById('dashLoginBtn');

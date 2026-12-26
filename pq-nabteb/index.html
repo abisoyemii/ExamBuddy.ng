@@ -29,7 +29,7 @@
     .yb{padding:7px;border-radius:8px;font-size:.82rem;font-weight:700;color:#475569;cursor:pointer;transition:all .18s;border:1px solid #E2E8F0;background:#fff;text-align:center}
     .yb:hover{border-color:#0A2463;color:#0A2463}
     .yb.active{background:#EA580C;border-color:#EA580C;color:#fff}
-    .sc{background:linear-gradient(135deg,#7C2D12,#EA580C);border-radius:14px;padding:18px;text-align:center;color:#fff}
+    .sc{background:#7C2D12;border-radius:14px;padding:18px;text-align:center;color:#fff}
     .sn{font-size:2.2rem;font-weight:800;color:#FED7AA}
     .sl{font-size:.75rem;color:rgba(255,255,255,.65);margin-top:2px}
     .qh{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:10px}
@@ -104,12 +104,12 @@
 <body>
 <div id="nav-root"></div>
 <div class="breadcrumb"><div class="container breadcrumb__inner"><a href="/">Home</a><span class="breadcrumb__sep">›</span><a href="/past-questions/">Past Questions</a><span class="breadcrumb__sep">›</span><span>NABTEB</span></div></div>
-<section class="page-hero" style="background:linear-gradient(135deg,#7C2D12,#C2410C 50%,#EA580C);">
+<section class="page-hero" style="background:#7C2D12;">
   <div class="container page-hero__inner">
-    <span class="label label--white">🔧 NABTEB Practice Mode</span>
+    <span class="label label--white">NABTEB Practice Mode</span>
     <h1>NABTEB Practice Questions</h1>
     <p>Practice real NABTEB technical past questions with click-to-reveal answers and explanations. All technical subjects covered.</p>
-    <div class="badge-row"><span class="badge">8 Subjects</span><span class="badge">300+ Questions</span><span class="badge">💡 Instant Answers</span></div>
+    <div class="badge-row"><span class="badge">8 Subjects</span><span class="badge">300+ Questions</span><span class="badge">Instant Answers</span></div>
   </div>
 </section>
 <section class="section">
@@ -325,9 +325,9 @@ let currentSubject='english',currentYear='all',score=0,total=0;
 function buildYearGrid(){const g=document.getElementById('yearGrid');g.innerHTML=`<button class="yb active" onclick="setYear('all',this)">All</button>`;YEARS.forEach(y=>{g.innerHTML+=`<button class="yb" onclick="setYear(${y},this)">${y}</button>`});}
 function setSubject(s,el){currentSubject=s;document.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));el.classList.add('active');document.getElementById('qTitle').textContent=el.textContent;renderQuestions();}
 function setYear(y,el){currentYear=y;document.querySelectorAll('.yb').forEach(b=>b.classList.remove('active'));el.classList.add('active');renderQuestions();}
-function renderQuestions(){const data=NABTEB_DATA[currentSubject]||[];const filtered=currentYear==='all'?data:data.filter(q=>q.year===currentYear);const c=document.getElementById('questionsContainer');const ct=document.getElementById('qCount');if(!filtered.length){c.innerHTML=`<div style="text-align:center;padding:60px 20px;color:#64748B"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter. Try selecting "All" years.</p></div>`;ct.textContent='0 questions';return;}ct.textContent=`${filtered.length} question${filtered.length>1?'s':''}`;c.innerHTML=filtered.map((q,i)=>`<div class="qcard" id="qc${i}"><div class="qm"><span class="qn">Q${i+1}</span><span class="qyr">NABTEB ${q.year}</span></div><div class="qt">${q.q}</div><div class="opts">${q.opts.map((o,oi)=>{const l=['A','B','C','D'][oi];return`<button class="ob" onclick="ca(this,'${l}','${q.ans}',${i},'${q.exp.replace(/'/g,"\\'")}')"><span class="ol">${l}</span>${o.substring(3)}</button>`}).join('')}</div><div class="exp" id="ex${i}"></div></div>`).join('');}
-function ca(btn,sel,cor,idx,exp){const card=document.getElementById(`qc${idx}`);const btns=card.querySelectorAll('.ob');btns.forEach(b=>b.disabled=true);if(sel===cor){btn.classList.add('correct');score++;total++;window.showToast&&showToast('✅ Correct!');}else{btn.classList.add('wrong');total++;btns.forEach(b=>{if(b.querySelector('.ol').textContent.trim()===cor)b.classList.add('correct');});window.showToast&&showToast('❌ Incorrect.');}document.getElementById(`ex${idx}`).innerHTML=`<strong>✏️ Explanation:</strong> ${exp}`;document.getElementById(`ex${idx}`).classList.add('show');document.getElementById('scoreNum').textContent=`${score}/${total}`;}
-function resetScore(){score=0;total=0;document.getElementById('scoreNum').textContent='0/0';window.showToast&&showToast('🔄 Score reset!');}
+function renderQuestions(){const data=NABTEB_DATA[currentSubject]||[];const filtered=currentYear==='all'?data:data.filter(q=>q.year===currentYear);const c=document.getElementById('questionsContainer');const ct=document.getElementById('qCount');if(!filtered.length){c.innerHTML=`<div style="text-align:center;padding:60px 20px;color:#64748B"><div style="font-size:2.5rem;margin-bottom:12px"></div><p>No questions for this filter. Try selecting "All" years.</p></div>`;ct.textContent='0 questions';return;}ct.textContent=`${filtered.length} question${filtered.length>1?'s':''}`;c.innerHTML=filtered.map((q,i)=>`<div class="qcard" id="qc${i}"><div class="qm"><span class="qn">Q${i+1}</span><span class="qyr">NABTEB ${q.year}</span></div><div class="qt">${q.q}</div><div class="opts">${q.opts.map((o,oi)=>{const l=['A','B','C','D'][oi];return`<button class="ob" onclick="ca(this,'${l}','${q.ans}',${i},'${q.exp.replace(/'/g,"\\'")}')"><span class="ol">${l}</span>${o.substring(3)}</button>`}).join('')}</div><div class="exp" id="ex${i}"></div></div>`).join('');}
+function ca(btn,sel,cor,idx,exp){const card=document.getElementById(`qc${idx}`);const btns=card.querySelectorAll('.ob');btns.forEach(b=>b.disabled=true);if(sel===cor){btn.classList.add('correct');score++;total++;window.showToast&&showToast('Correct!');}else{btn.classList.add('wrong');total++;btns.forEach(b=>{if(b.querySelector('.ol').textContent.trim()===cor)b.classList.add('correct');});window.showToast&&showToast('Incorrect.');}document.getElementById(`ex${idx}`).innerHTML=`<strong>Explanation:</strong> ${exp}`;document.getElementById(`ex${idx}`).classList.add('show');document.getElementById('scoreNum').textContent=`${score}/${total}`;}
+function resetScore(){score=0;total=0;document.getElementById('scoreNum').textContent='0/0';window.showToast&&showToast('Score reset!');}
 buildYearGrid();renderQuestions();document.querySelectorAll('.fb').forEach(btn=>{btn.addEventListener('click',function(){setSubject(this.getAttribute('data-subject'),this);});});
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>

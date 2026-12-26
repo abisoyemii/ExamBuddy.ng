@@ -34,7 +34,7 @@
     .year-btn { padding: 7px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #475569; cursor: pointer; transition: all .18s; border: 1px solid #E2E8F0; background: #fff; text-align: center; }
     .year-btn:hover { border-color: #0A2463; color: #0A2463; }
     .year-btn.active { background: #059669; border-color: #059669; color: #fff; }
-    .score-box { background: linear-gradient(135deg,#0A2463,#1A3A6B); border-radius: 14px; padding: 20px; text-align: center; color: #fff; }
+    .score-box { background: #0A2463; border-radius: 14px; padding: 20px; text-align: center; color: #fff; }
     .score-box .s-num { font-size: 2.2rem; font-weight: 800; color: #10B981; }
     .score-box .s-lbl { font-size: .78rem; color: rgba(255,255,255,.65); margin-top: 2px; }
     .q-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 12px; }
@@ -92,16 +92,16 @@
   </div>
 </div>
 
-<section class="page-hero" style="background:linear-gradient(135deg,#064E3B,#065F46 50%,#059669);">
+<section class="page-hero" style="background:#064E3B;">
   <div class="container page-hero__inner">
-    <span class="label label--white">🎯 JAMB CBT Practice</span>
+    <span class="label label--white">JAMB CBT Practice</span>
     <h1>JAMB Practice Questions</h1>
     <p>Simulate JAMB CBT conditions. Click your answer — get instant feedback with explanation. Aim for 40 seconds per question.</p>
     <div class="badge-row">
       <span class="badge">12 Subjects</span>
       
-      <span class="badge">⚡ CBT Style</span>
-      <span class="badge">📋 Examiner Mode</span>
+      <span class="badge">CBT Style</span>
+      <span class="badge">Examiner Mode</span>
     </div>
   </div>
 </section>
@@ -555,7 +555,7 @@ body.cbt-result .breadcrumb { display: none; }
         </div>
         <!-- ══ EXAMINER CONTROLS ══ -->
         <div class="sidebar-section" style="background:#F0FDF4;border-radius:12px;margin:8px;">
-          <h4 style="color:#065F46;">🎓 Examiner Controls</h4>
+          <h4 style="color:#065F46;">Examiner Controls</h4>
           <div style="margin-bottom:10px;">
             <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">CBT Subjects</label>
             <div id="cbtSubjectChecks" style="display:flex;flex-direction:column;gap:4px;max-height:160px;overflow-y:auto;font-size:.82rem;">
@@ -629,7 +629,7 @@ body.cbt-result .breadcrumb { display: none; }
           <button class="btn btn--outline btn--sm btn--full" style="margin-top:12px;" onclick="resetScore()">Reset Score</button>
         </div>
         <div class="sidebar-section">
-          <button class="btn btn--green btn--sm btn--full" onclick="launchCBT()">🎯 Start CBT Exam</button>
+          <button class="btn btn--green btn--sm btn--full" onclick="launchCBT()">Start CBT Exam</button>
         </div>
       </div>
 
@@ -639,20 +639,20 @@ body.cbt-result .breadcrumb { display: none; }
           <span class="q-count" id="qCount">Loading...</span>
         </div>
         <div class="cbt-setup-card">
-          <div style="font-size:3rem;margin-bottom:12px;">🎯</div>
+          <div style="font-size:3rem;margin-bottom:12px;"></div>
           <h2>JAMB CBT Exam Mode</h2>
           <p>Select subjects in the <strong>Examiner Controls</strong> panel, configure year, duration, and question order — then click <strong>Start CBT Exam</strong>.</p>
           <div class="cbt-setup-info">
-            <div class="cbt-info-badge">⏱ <strong>Configurable</strong> Timer</div>
-            <div class="cbt-info-badge">📋 <strong>12</strong> Subjects</div>
-            <div class="cbt-info-badge">💾 Auto-saved answers</div>
-            <div class="cbt-info-badge">📊 Instant results</div>
-            <div class="cbt-info-badge">📅 <strong>2014–2025</strong></div>
-            <div class="cbt-info-badge">🎓 Examiner Controls</div>
+            <div class="cbt-info-badge"><strong>Configurable</strong> Timer</div>
+            <div class="cbt-info-badge"><strong>12</strong> Subjects</div>
+            <div class="cbt-info-badge">Auto-saved answers</div>
+            <div class="cbt-info-badge">Instant results</div>
+            <div class="cbt-info-badge"><strong>2014–2025</strong></div>
+            <div class="cbt-info-badge">Examiner Controls</div>
           </div>
           <p style="font-size:.88rem;color:#94A3B8;">Use the green examiner panel on the left to customise your exam before starting.</p>
         </div>
-        <div class="cbt-tip">⏱ <strong>CBT Tip:</strong> In the real JAMB exam, you have ~40 seconds per question. Time yourself as you practise!</div>
+        <div class="cbt-tip"><strong>CBT Tip:</strong> In the real JAMB exam, you have ~40 seconds per question. Time yourself as you practise!</div>
         <div id="questionsContainer"></div>
       </div>
     </div>
@@ -681,13 +681,13 @@ body.cbt-result .breadcrumb { display: none; }
     <div class="cbt-q-panel" id="cbtQPanel">
       <!-- Loading indicator -->
       <div id="cbtLoader" style="display: none; text-align: center; padding: 40px;">
-        <div style="font-size: 2rem; margin-bottom: 16px;">⏳</div>
+        <div style="font-size: 2rem; margin-bottom: 16px;"></div>
         <div class="loader-text">Loading...</div>
       </div>
 
       <!-- Error message -->
       <div id="cbtError" style="display: none; text-align: center; padding: 40px; background: #FEE2E2; border: 1px solid #FCA5A5; border-radius: 8px; margin: 20px 0;">
-        <div style="font-size: 2rem; margin-bottom: 16px;">❌</div>
+        <div style="font-size: 2rem; margin-bottom: 16px;"></div>
         <div class="error-text" style="color: #DC2626; font-weight: 600;"></div>
       </div>
 
@@ -760,13 +760,13 @@ body.cbt-result .breadcrumb { display: none; }
       <div class="cbt-result-breakdown" id="resultBreakdown"></div>
 
       <details style="margin-bottom:32px;">
-        <summary style="cursor:pointer;font-weight:700;color:#0A2463;padding:12px 0;font-size:1rem;">📖 Review All Answers</summary>
+        <summary style="cursor:pointer;font-weight:700;color:#0A2463;padding:12px 0;font-size:1rem;">Review All Answers</summary>
         <div class="cbt-review-list" id="cbtReviewList" style="margin-top:16px;"></div>
       </details>
 
       <div class="cbt-result-actions">
-        <button class="btn btn--outline" onclick="cbtRetake()">🔁 Retake Exam</button>
-        <button class="btn btn--primary" onclick="cbtNewExam()">🎯 New Exam</button>
+        <button class="btn btn--outline" onclick="cbtRetake()">Retake Exam</button>
+        <button class="btn btn--primary" onclick="cbtNewExam()">New Exam</button>
         <a href="/pq-waec/" class="btn btn--gold">Try WAEC Practice</a>
       </div>
     </div>
@@ -1396,8 +1396,8 @@ function saveToHistory(examName, total, correct, wrong, skipped, pct, subjectMap
 /* ================================================================
    JAMB CBT ENGINE — ExamBuddy Nigeria
    Full JAMB-style Computer Based Test simulation
-   ✔ localStorage persistence  ✔ countdown timer  ✔ question palette
-   ✔ mark for review  ✔ navigation  ✔ auto-submit  ✔ results
+   localStorage persistence  countdown timer  question palette
+   mark for review  navigation  auto-submit  results
    
    IMPORTANT: No existing class names modified. No existing CSS changed.
 ================================================================ */
@@ -1507,10 +1507,10 @@ function renderCBTQuestion() {
   const markBtn = document.getElementById('cbtMarkBtn');
   if (CBT.reviewed[idx]) {
     markBtn.classList.add('marked');
-    markBtn.textContent = '🚩 Marked for Review';
+    markBtn.textContent = 'Marked for Review';
   } else {
     markBtn.classList.remove('marked');
-    markBtn.textContent = '🚩 Mark for Review';
+    markBtn.textContent = 'Mark for Review';
   }
 
   // Render question card
@@ -1670,7 +1670,7 @@ function renderTimer() {
 
 function autoSubmit() {
   // Show time-out modal instead of confirm modal
-  document.getElementById('cbtModalTitle').textContent = '⏰ Time is Up!';
+  document.getElementById('cbtModalTitle').textContent = 'Time is Up!';
   document.getElementById('cbtModalMsg').innerHTML = 'Your 45-minute exam time has ended. Your answers have been saved and will now be submitted automatically.';
   document.getElementById('cbtModalConfirm').textContent = 'See Results';
   document.getElementById('cbtModal').classList.add('open');
@@ -1780,9 +1780,9 @@ function showResults(results) {
 
   // Headline
   let headline, subline;
-  if (pct >= 70)      { headline = '🎉 Excellent Performance!'; subline = 'Outstanding! You are well prepared for JAMB.'; }
-  else if (pct >= 50) { headline = '👍 Good Effort!'; subline = 'You passed! Keep studying to improve your score further.'; }
-  else                { headline = '📚 Keep Practising!'; subline = 'Don\'t give up — review the explanations and try again!'; }
+  if (pct >= 70)      { headline = 'Excellent Performance!'; subline = 'Outstanding! You are well prepared for JAMB.'; }
+  else if (pct >= 50) { headline = 'Good Effort!'; subline = 'You passed! Keep studying to improve your score further.'; }
+  else                { headline = 'Keep Practising!'; subline = 'Don\'t give up — review the explanations and try again!'; }
   document.getElementById('resultHeadline').textContent = headline;
   document.getElementById('resultSubline').textContent  = subline;
 
@@ -1843,7 +1843,7 @@ function showResults(results) {
         </div>
         <div class="ri-qtext">${q.q}</div>
         <div class="cbt-options" style="pointer-events:none;">${optsHTML}</div>
-        <div class="ri-exp"><strong>✏️ Explanation:</strong> ${q.exp}</div>
+        <div class="ri-exp"><strong>Explanation:</strong> ${q.exp}</div>
       </div>
     `;
   }).join('');
@@ -1961,7 +1961,7 @@ function renderQuestions() {
   const countEl   = document.getElementById('qCount');
 
   if (!filtered.length) {
-    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--text-muted)"><div style="font-size:2.5rem;margin-bottom:12px">🔍</div><p>No questions for this filter.</p></div>`;
+    container.innerHTML = `<div style="text-align:center;padding:60px 20px;color:var(--text-muted)"><div style="font-size:2.5rem;margin-bottom:12px"></div><p>No questions for this filter.</p></div>`;
     countEl.textContent = '0 questions';
     return;
   }
@@ -1994,13 +1994,13 @@ function checkAnswer(btn, selected, correct, idx, exp) {
   buttons.forEach(b => b.disabled = true);
   if (selected === correct) {
     btn.classList.add('correct'); score++; total++;
-    window.showToast && showToast('✅ Correct!');
+    window.showToast && showToast('Correct!');
   } else {
     btn.classList.add('wrong'); total++;
     buttons.forEach(b => { if (b.querySelector('.opt-letter').textContent.trim() === correct) b.classList.add('correct'); });
-    window.showToast && showToast('❌ Incorrect — see explanation.');
+    window.showToast && showToast('Incorrect — see explanation.');
   }
-  document.getElementById(`exp-${idx}`).innerHTML = `<strong>✏️ Explanation:</strong> ${exp}`;
+  document.getElementById(`exp-${idx}`).innerHTML = `<strong>Explanation:</strong> ${exp}`;
   document.getElementById(`exp-${idx}`).classList.add('show');
   document.getElementById('scoreNum').textContent = `${score}/${total}`;
 }
@@ -2008,7 +2008,7 @@ function checkAnswer(btn, selected, correct, idx, exp) {
 function resetScore() {
   score = 0; total = 0;
   document.getElementById('scoreNum').textContent = '0/0';
-  window.showToast && showToast('🔄 Score reset!');
+  window.showToast && showToast('Score reset!');
 }
 
 /* ──────────────────────────────────────────
