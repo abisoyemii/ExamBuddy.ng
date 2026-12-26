@@ -31,19 +31,19 @@
     <div class="navbar__cta">
 
       <!-- Always visible -->
-      <a href="/exam-portals/" class="btn btn--outline btn--sm">🔗 Exam Portals</a>
+      <a href="/exam-portals/" class="btn btn--outline btn--sm">Exam Portals</a>
 
       <!-- Logged OUT state -->
       <a href="/login/" id="eb-login-btn" class="btn btn--blue btn--sm" style="display:flex;align-items:center;gap:6px;">
-        👤 Log In
+        Log In
       </a>
 
       <!-- Logged IN state (hidden until auth resolves) -->
       <a href="/dashboard/" id="eb-dashboard-btn" class="btn btn--blue btn--sm" style="display:none;align-items:center;gap:6px;">
-        📊 Dashboard
+        Dashboard
       </a>
       <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#F1F5F9;color:#0A2463;border:1px solid #E2E8F0;">
-        🚪 Log Out
+        Log Out
       </button>
     </div>
 
@@ -53,23 +53,23 @@
   </div>
 
   <div class="mobile-nav" id="mobileNav">
-    <a href="/">🏠 Home</a>
-    <a href="/waec/">📝 WAEC</a>
-    <a href="/jamb/">🎯 JAMB</a>
-    <a href="/nysc/">🏕️ NYSC</a>
-    <a href="/neco/">📋 NECO</a>
-    <a href="/ielts/">🌍 IELTS</a>
-    <a href="/sat/">🧠 SAT</a>
-    <a href="/cutoff-marks/">📊 Cut-off Marks 2026</a>
-    <a href="/past-questions/">📚 Past Questions</a>
-    <a href="/blog/">✍️ Blog</a>
-    <a href="/exam-portals/">🌐 Portals</a>
-    <a href="/about/">ℹ️ About</a>
-    <a href="/dashboard/">📊 My Dashboard</a>
-    <a href="/contact/">📧 Contact</a>
+    <a href="/">Home</a>
+    <a href="/waec/">WAEC</a>
+    <a href="/jamb/">JAMB</a>
+    <a href="/nysc/">NYSC</a>
+    <a href="/neco/">NECO</a>
+    <a href="/ielts/">IELTS</a>
+    <a href="/sat/">SAT</a>
+    <a href="/cutoff-marks/">Cut-off Marks 2026</a>
+    <a href="/past-questions/">Past Questions</a>
+    <a href="/blog/">Blog</a>
+    <a href="/exam-portals/">Portals</a>
+    <a href="/about/">About</a>
+    <a href="/dashboard/">My Dashboard</a>
+    <a href="/contact/">Contact</a>
     <div style="border-top:1px solid #E2E8F0;margin:8px 0;"></div>
-    <a href="/login/" id="mob-login-btn" class="btn btn--primary">👤 Log In / Sign Up</a>
-    <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">🚪 Log Out</button>
+    <a href="/login/" id="mob-login-btn" class="btn btn--primary">Log In / Sign Up</a>
+    <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">Log Out</button>
   </div>
 </nav>`;
 

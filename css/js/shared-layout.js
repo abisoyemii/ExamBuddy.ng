@@ -8,7 +8,7 @@
   /* ---- Topbar ---- */
   const topbarHTML = `
   <div class="topbar" id="topbar">
-    <span>📣 WAEC 2026 examinations are coming soon! <a href="/waec/">Get our free preparation guide and stay ahead e&rarr;</a></span>
+    <span>WAEC 2026 examinations are coming soon! <a href="/waec/">Get our free preparation guide and stay ahead e&rarr;</a></span>
     <button class="topbar__close" id="topbarClose" aria-label="Dismiss announcement">&#10005;</button>
   </div>`;
 
@@ -34,19 +34,19 @@
     <div class="navbar__cta" style="display:flex;align-items:center;gap:10px;">
 
       <!-- Always visible -->
-      <a href="/exam-portals/" class="btn btn--outline btn--sm">🔗 Exam Portals</a>
+      <a href="/exam-portals/" class="btn btn--outline btn--sm">Exam Portals</a>
 
       <!-- Logged OUT state -->
       <a href="/login/" id="eb-login-btn" class="btn btn--blue btn--sm" style="display:flex;align-items:center;gap:6px;">
-        👤 Log In
+        Log In
       </a>
 
       <!-- Logged IN state (hidden until auth resolves) -->
       <a href="/dashboard/" id="eb-dashboard-btn" class="btn btn--blue btn--sm" style="display:none;align-items:center;gap:6px;">
-        📊 Dashboard
+        Dashboard
       </a>
       <button onclick="ebSignOut()" id="eb-logout-btn" class="btn btn--sm" style="display:none;align-items:center;gap:6px;background:#F1F5F9;color:#0A2463;border:1px solid #E2E8F0;">
-        🚪 Log Out
+        Log Out
       </button>
     </div>
 
@@ -56,21 +56,21 @@
   </div>
 
   <div class="mobile-nav" id="mobileNav">
-    <a href="/">🏠 Home</a>
-    <a href="/waec/">📝 WAEC</a>
-    <a href="/jamb/">🎯 JAMB</a>
-    <a href="/nysc/">🏕️ NYSC</a>
-    <a href="/neco/">📋 NECO</a>
-    <a href="/ielts/">🌍 IELTS</a>
-    <a href="/cutoff-marks/">📊 Cut-off Marks 2026</a>
-    <a href="/blog/">✍️ Blog</a>
-    <a href="/exam-portals/">🌐 Portals</a>
-    <a href="/about/">ℹ️ About</a>
-    <a href="/dashboard/">📊 My Dashboard</a>
-    <a href="/contact/">📧 Contact</a>
+    <a href="/">Home</a>
+    <a href="/waec/">WAEC</a>
+    <a href="/jamb/">JAMB</a>
+    <a href="/nysc/">NYSC</a>
+    <a href="/neco/">NECO</a>
+    <a href="/ielts/">IELTS</a>
+    <a href="/cutoff-marks/">Cut-off Marks 2026</a>
+    <a href="/blog/">Blog</a>
+    <a href="/exam-portals/">Portals</a>
+    <a href="/about/">About</a>
+    <a href="/dashboard/">My Dashboard</a>
+    <a href="/contact/">Contact</a>
     <div style="border-top:1px solid #E2E8F0;margin:8px 0;"></div>
-    <a href="/login/" id="mob-login-btn" class="btn btn--primary">👤 Log In / Sign Up</a>
-    <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">🚪 Log Out</button>
+    <a href="/login/" id="mob-login-btn" class="btn btn--primary">Log In / Sign Up</a>
+    <button onclick="ebSignOut()" id="mob-logout-btn" class="btn btn--primary" style="display:none;">Log Out</button>
   </div>
 </nav>`;
 
@@ -79,10 +79,10 @@
   <section class="newsletter">
     <div class="container newsletter__inner">
       <div>
-        <h2>Stay Exam-Ready 📬</h2>
+        <h2>Stay Exam-Ready</h2>
         <p>Get free study tips, past questions, and exam updates delivered to your inbox.</p>
       </div>
-      <form class="newsletter-form" onsubmit="event.preventDefault();window.showToast&&showToast('🎉 Subscribed! Watch your inbox.')">
+      <form class="newsletter-form" onsubmit="event.preventDefault();window.showToast&&showToast('Subscribed! Watch your inbox.')">
         <input type="email" placeholder="Enter your email address" required aria-label="Email address" />
         <button type="submit" class="btn btn--primary">Subscribe Free</button>
       </form>
@@ -99,7 +99,7 @@
           <p>Your ultimate Nigerian exam companion. Free guides, resources, and direct links to official portals for WAEC, JAMB, NYSC, NECO, IELTS, and more.</p>
           <div class="social-links">
             <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
-            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Instagram"></a>
             <a href="#" class="social-link" aria-label="Facebook">f</a>
             <a href="#" class="social-link" aria-label="YouTube">▶</a>
           </div>

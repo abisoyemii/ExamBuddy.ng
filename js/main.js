@@ -92,7 +92,7 @@ var contactForm = document.getElementById('contact-form');
 if (contactForm) {
   contactForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    showToast('✅ Message sent! We\'ll reply within 24 hours.');
+    showToast('Message sent! We\'ll reply within 24 hours.');
     contactForm.reset();
   });
 }
@@ -100,7 +100,7 @@ if (contactForm) {
 /* ---------- Download buttons ---------- */
 document.querySelectorAll('[data-download]').forEach(function (btn) {
   btn.addEventListener('click', function () {
-    showToast('📥 Download starting... Check your downloads folder.');
+    showToast('Download starting... Check your downloads folder.');
   });
 });
 

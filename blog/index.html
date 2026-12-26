@@ -52,14 +52,14 @@
 
   <style>
     /* ── Blog Layout ── */
-    .blog-hero { background: linear-gradient(135deg,#1A1A2E,#16213E 50%,#0F3460); padding: 64px 0 48px; }
+    .blog-hero { background: #1A1A2E; padding: 64px 0 48px; }
     .blog-hero .label { background: rgba(255,255,255,.12); color: #fff; border-radius: 999px; padding: 6px 16px; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; display: inline-block; margin-bottom: 16px; }
     .blog-hero h1 { color: #fff; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.2; margin-bottom: 12px; }
     .blog-hero p { color: rgba(255,255,255,.75); font-size: 1.05rem; max-width: 560px; }
 
     /* ── Featured Post ── */
     .featured-post { background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,.1); margin-bottom: 48px; display: grid; grid-template-columns: 1fr 1fr; }
-    .featured-img { background: linear-gradient(135deg,#059669,#065F46); min-height: 320px; display: flex; align-items: center; justify-content: center; font-size: 6rem; }
+    .featured-img { background: #059669; min-height: 320px; display: flex; align-items: center; justify-content: center; font-size: 6rem; }
     .featured-body { padding: 40px; display: flex; flex-direction: column; justify-content: center; }
     .featured-tag { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: #059669; margin-bottom: 10px; }
     .featured-body h2 { font-size: 1.6rem; color: #0A2463; line-height: 1.3; margin-bottom: 14px; }
@@ -113,7 +113,7 @@
     .article-modal th { background: #0A2463; color: #fff; padding: 10px 14px; text-align: left; font-size: .8rem; }
     .article-modal td { padding: 10px 14px; border-bottom: 1px solid #E2E8F0; color: #334155; }
     .article-modal tr:nth-child(even) td { background: #F8FAFC; }
-    .art-cta { background: linear-gradient(135deg,#0A2463,#1A3A6B); border-radius: 16px; padding: 28px; text-align: center; margin-top: 36px; color: #fff; }
+    .art-cta { background: #0A2463; border-radius: 16px; padding: 28px; text-align: center; margin-top: 36px; color: #fff; }
     .art-cta h3 { color: #fff; margin-bottom: 8px; }
     .art-cta p { color: rgba(255,255,255,.75); font-size: .9rem; margin-bottom: 16px; }
     .art-cta .btn-cta { background: #059669; color: #fff; padding: 12px 28px; border-radius: 10px; font-weight: 700; font-size: .92rem; text-decoration: none; display: inline-block; }
@@ -125,7 +125,7 @@
     .cat-chip:hover, .cat-chip.active { background: #0A2463; border-color: #0A2463; color: #fff; }
 
     /* ── Newsletter ── */
-    .newsletter-box { background: linear-gradient(135deg,#059669,#047857); border-radius: 20px; padding: 40px; text-align: center; color: #fff; margin-top: 48px; }
+    .newsletter-box { background: #059669; border-radius: 20px; padding: 40px; text-align: center; color: #fff; margin-top: 48px; }
     .newsletter-box h3 { font-size: 1.4rem; margin-bottom: 8px; }
     .newsletter-box p { opacity: .85; margin-bottom: 24px; font-size: .95rem; }
     .nl-form { display: flex; gap: 10px; max-width: 420px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
@@ -152,7 +152,7 @@
 <!-- Hero -->
 <section class="blog-hero">
   <div class="container">
-    <span class="label">✍️ ExamBuddy Blog</span>
+    <span class="label">ExamBuddy Blog</span>
     <h1>Study Smarter,<br>Not Harder</h1>
     <p>Real, practical guides for Nigerian students — JAMB, WAEC, NECO, NYSC and beyond. Written by educators and graduates who've been through it.</p>
   </div>
@@ -165,19 +165,19 @@
     <!-- Category Filter -->
     <div class="categories-row" id="catRow">
       <button class="cat-chip active" onclick="filterCat('all',this)">All Articles</button>
-      <button class="cat-chip" onclick="filterCat('jamb',this)">🎯 JAMB</button>
-      <button class="cat-chip" onclick="filterCat('waec',this)">📝 WAEC</button>
-      <button class="cat-chip" onclick="filterCat('nysc',this)">🏕️ NYSC</button>
-      <button class="cat-chip" onclick="filterCat('study',this)">⏰ Study Skills</button>
-      <button class="cat-chip" onclick="filterCat('anxiety',this)">😰 Exam Anxiety</button>
-      <button class="cat-chip" onclick="filterCat('after',this)">🎓 After School</button>
+      <button class="cat-chip" onclick="filterCat('jamb',this)">JAMB</button>
+      <button class="cat-chip" onclick="filterCat('waec',this)">WAEC</button>
+      <button class="cat-chip" onclick="filterCat('nysc',this)">NYSC</button>
+      <button class="cat-chip" onclick="filterCat('study',this)">Study Skills</button>
+      <button class="cat-chip" onclick="filterCat('anxiety',this)">Exam Anxiety</button>
+      <button class="cat-chip" onclick="filterCat('after',this)">After School</button>
     </div>
 
     <!-- Featured Article -->
     <div class="featured-post" onclick="openArticle('a1')" style="cursor:pointer;">
-      <div class="featured-img">🎯</div>
+      <div class="featured-img"></div>
       <div class="featured-body">
-        <div class="featured-tag">⭐ Featured · JAMB</div>
+        <div class="featured-tag">Featured · JAMB</div>
         <h2>How to Score 300+ in JAMB UTME 2026 — A Realistic, Step-by-Step Guide</h2>
         <p>No magic, no shortcuts. This guide breaks down exactly how top-scoring candidates prepare — from 6 months out to exam day. Includes subject-by-subject strategy.</p>
         <div class="featured-meta">By ExamBuddy Editors &nbsp;·&nbsp; 12 min read &nbsp;·&nbsp; Updated March 2026</div>
@@ -190,84 +190,84 @@
 
       <!-- Card 2 -->
       <div class="blog-card" data-cat="waec" onclick="openArticle('a2')">
-        <div class="card-img" style="background:linear-gradient(135deg,#D1FAE5,#A7F3D0);">📝</div>
+        <div class="card-img" style="background:#D1FAE5;"></div>
         <div class="card-body">
           <span class="card-tag tag-waec">WAEC</span>
           <h3>10 Proven Strategies to Score A1 in WAEC English Language</h3>
           <p>Most students fail WAEC English not from lack of knowledge but from poor technique. Here's what top scorers do differently in the essay, summary, and comprehension papers.</p>
-          <div class="card-meta">📅 March 2026 &nbsp;·&nbsp; 10 min read</div>
+          <div class="card-meta">March 2026 &nbsp;·&nbsp; 10 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 3 -->
       <div class="blog-card" data-cat="study" onclick="openArticle('a3')">
-        <div class="card-img" style="background:linear-gradient(135deg,#EDE9FE,#DDD6FE);">⏰</div>
+        <div class="card-img" style="background:#EDE9FE;"></div>
         <div class="card-body">
           <span class="card-tag tag-study">Study Skills</span>
           <h3>How to Create a Study Timetable That You Will Actually Follow</h3>
           <p>Most timetables fail within 3 days. This guide shows you how to design a realistic, flexible schedule that works for Nigerian students — even with power cuts and distractions.</p>
-          <div class="card-meta">📅 February 2026 &nbsp;·&nbsp; 7 min read</div>
+          <div class="card-meta">February 2026 &nbsp;·&nbsp; 7 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 4 -->
       <div class="blog-card" data-cat="nysc" onclick="openArticle('a4')">
-        <div class="card-img" style="background:linear-gradient(135deg,#FEF3C7,#FDE68A);">🏕️</div>
+        <div class="card-img" style="background:#FEF3C7;"></div>
         <div class="card-body">
           <span class="card-tag tag-nysc">NYSC</span>
           <h3>NYSC Camp Survival Guide: What Nobody Actually Tells You</h3>
           <p>From what to pack to how to handle military drills, platoon selection, and the redeployment process — an honest, no-fluff guide from corps members who've been there.</p>
-          <div class="card-meta">📅 January 2026 &nbsp;·&nbsp; 9 min read</div>
+          <div class="card-meta">January 2026 &nbsp;·&nbsp; 9 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 5 -->
       <div class="blog-card" data-cat="anxiety" onclick="openArticle('a5')">
-        <div class="card-img" style="background:linear-gradient(135deg,#FEE2E2,#FECACA);">😰</div>
+        <div class="card-img" style="background:#FEE2E2;"></div>
         <div class="card-body">
           <span class="card-tag tag-anxiety">Exam Anxiety</span>
           <h3>Managing Exam Anxiety: Practical Techniques That Actually Work</h3>
           <p>Anxiety kills more exam scores than lack of preparation. Learn science-backed techniques used by students and athletes to stay calm and perform under pressure.</p>
-          <div class="card-meta">📅 February 2026 &nbsp;·&nbsp; 8 min read</div>
+          <div class="card-meta">February 2026 &nbsp;·&nbsp; 8 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 6 -->
       <div class="blog-card" data-cat="waec" onclick="openArticle('a6')">
-        <div class="card-img" style="background:linear-gradient(135deg,#D1FAE5,#6EE7B7);">⚗️</div>
+        <div class="card-img" style="background:#D1FAE5;"></div>
         <div class="card-body">
           <span class="card-tag tag-waec">WAEC</span>
           <h3>Pass WAEC Chemistry in 8 Weeks: A Focused Study Plan</h3>
           <p>Chemistry is one of the most failed WAEC subjects. This 8-week plan covers the highest-tested topics, with daily tasks and past question practice built in.</p>
-          <div class="card-meta">📅 March 2026 &nbsp;·&nbsp; 8 min read</div>
+          <div class="card-meta">March 2026 &nbsp;·&nbsp; 8 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 7 -->
       <div class="blog-card" data-cat="after" onclick="openArticle('a7')">
-        <div class="card-img" style="background:linear-gradient(135deg,#CCFBF1,#99F6E4);">🎓</div>
+        <div class="card-img" style="background:#CCFBF1;"></div>
         <div class="card-body">
           <span class="card-tag tag-after">After School</span>
           <h3>What to Do While Waiting for Your WAEC Results</h3>
           <p>The waiting period is 6–10 weeks. Most students waste it. Here's exactly how to use that time to get ahead — whether you're preparing for JAMB, learning a skill, or exploring options.</p>
-          <div class="card-meta">📅 January 2026 &nbsp;·&nbsp; 6 min read</div>
+          <div class="card-meta">January 2026 &nbsp;·&nbsp; 6 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
 
       <!-- Card 8 -->
       <div class="blog-card" data-cat="jamb" onclick="openArticle('a8')">
-        <div class="card-img" style="background:linear-gradient(135deg,#DBEAFE,#BFDBFE);">📱</div>
+        <div class="card-img" style="background:#DBEAFE;"></div>
         <div class="card-body">
           <span class="card-tag tag-jamb">JAMB</span>
           <h3>JAMB Subject Combinations for Every Course in Nigeria (2026)</h3>
           <p>The complete, updated list of JAMB subject combinations for all courses — Medicine, Engineering, Law, Business, Mass Comm, Computer Science, and 40+ more.</p>
-          <div class="card-meta">📅 March 2026 &nbsp;·&nbsp; 5 min read</div>
+          <div class="card-meta">March 2026 &nbsp;·&nbsp; 5 min read</div>
           <br/><a class="read-more" href="javascript:void(0)">Read Article →</a>
         </div>
       </div>
@@ -276,7 +276,7 @@
 
     <!-- Newsletter -->
     <div class="newsletter-box">
-      <h3>📬 Get New Articles In Your Inbox</h3>
+      <h3>Get New Articles In Your Inbox</h3>
       <p>Get free study tips, exam updates and guides every week.</p>
       <div class="nl-form">
         <input class="nl-input" type="email" placeholder="Your email address" />
@@ -295,7 +295,7 @@
 <div class="article-overlay" id="art-a1">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a1')">✕</button>
-    <span class="art-tag tag-jamb">🎯 JAMB</span>
+    <span class="art-tag tag-jamb">JAMB</span>
     <h2>How to Score 300+ in JAMB UTME 2026 — A Realistic, Step-by-Step Guide</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated March 2026 &nbsp;·&nbsp; 12 min read</div>
 
@@ -308,7 +308,7 @@
     <p>That sounds hard but it is very achievable. Here's what makes the difference: students who score 300+ don't know more than you. They are simply more familiar with how JAMB sets its questions. That familiarity comes from consistent past question practice.</p>
 
     <div class="tip-box">
-      <strong>✅ Key Insight</strong>
+      <strong>Key Insight</strong>
       JAMB repeats question patterns, concepts, and sometimes even exact questions across years. Students who have solved 5–10 years of past questions for each subject will recognise familiar patterns on exam day — and that recognition is worth 50+ marks.
     </div>
 
@@ -336,7 +336,7 @@
     <h3>Mathematics</h3>
     <p>Mathematics rewards consistent practice above everything else. Key high-yield topics for JAMB include: Number and Numeration (indices, surds, logarithms), Algebra (quadratic equations, simultaneous equations, inequalities), Geometry and Trigonometry, Statistics and Probability, and Calculus (differentiation and integration — yes, they test this).</p>
     <div class="tip-box">
-      <strong>💡 Mathematics Tip</strong>
+      <strong>Mathematics Tip</strong>
       Do NOT skip any topic. JAMB often picks questions from areas candidates assume won't come. Cover the full syllabus, then focus extra practice time on your 3 weakest topics.
     </div>
 
@@ -365,14 +365,14 @@
     <p>In the 7 days before your exam, do not introduce any new material. Your brain needs time to consolidate what it has learned. Instead: take one full practice test daily, review only the question types you consistently get wrong, sleep 7–8 hours every night (sleep is when memory consolidates), and visit your exam centre beforehand so you know the location and won't be rushed on exam day.</p>
 
     <div class="warning-box">
-      <strong>⚠️ Avoid These Traps in the Final Week</strong>
+      <strong>Avoid These Traps in the Final Week</strong>
       Do not stay up all night studying the day before. Do not compare yourself with other candidates online — social media exam anxiety is real. Do not try to cram new topics. Do not forget to eat breakfast on exam day — your brain needs fuel.
     </div>
 
     <div class="art-cta">
       <h3>Ready to Practice?</h3>
       <p>Use ExamBuddy's free JAMB CBT simulator — full past questions from 2014–2026, instant scoring, and detailed explanations.</p>
-      <a href="/pq-jamb/" class="btn-cta">🎯 Start JAMB Practice Now</a>
+      <a href="/pq-jamb/" class="btn-cta">Start JAMB Practice Now</a>
     </div>
   </div>
 </div>
@@ -381,7 +381,7 @@
 <div class="article-overlay" id="art-a2">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a2')">✕</button>
-    <span class="art-tag tag-waec">📝 WAEC</span>
+    <span class="art-tag tag-waec">WAEC</span>
     <h2>10 Proven Strategies to Score A1 in WAEC English Language</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated March 2026 &nbsp;·&nbsp; 10 min read</div>
     <div class="art-intro">
@@ -398,7 +398,7 @@
     <h2>Strategy 2: Master the Essay Formula</h2>
     <p>WAEC essay questions almost always fall into predictable types: Narrative (tell a story), Descriptive (describe a person/place/event), Expository (explain something), Argumentative (argue for/against), and Letter (formal or informal). For each type, there is an expected format. Practise writing one of each format every week for 6 weeks before the exam. WAEC examiners mark against a template — give them exactly what the template expects.</p>
     <div class="tip-box">
-      <strong>📝 Essay Structure That Always Works</strong>
+      <strong>Essay Structure That Always Works</strong>
       Introduction (3–4 sentences setting up your answer) → 3–4 body paragraphs (each making one clear point with evidence or example) → Conclusion (3–4 sentences summarising and giving a final thought). Never write less than 450 words. Never go over 600 words — you lose time for other questions.
     </div>
 
@@ -429,7 +429,7 @@
     <div class="art-cta">
       <h3>Practice WAEC English Past Questions</h3>
       <p>Test yourself with real WAEC English past questions from 2014–2026. Instant answers and explanations included.</p>
-      <a href="/pq-waec/" class="btn-cta">📝 Start WAEC Practice</a>
+      <a href="/pq-waec/" class="btn-cta">Start WAEC Practice</a>
     </div>
   </div>
 </div>
@@ -438,7 +438,7 @@
 <div class="article-overlay" id="art-a3">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a3')">✕</button>
-    <span class="art-tag tag-study">⏰ Study Skills</span>
+    <span class="art-tag tag-study">Study Skills</span>
     <h2>How to Create a Study Timetable That You Will Actually Follow</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated February 2026 &nbsp;·&nbsp; 7 min read</div>
     <div class="art-intro">
@@ -456,7 +456,7 @@
     <p>Instead of saying "Monday: 4 hours of Mathematics", say "Monday: 2 focused blocks of 90 minutes each". Each block has one subject and one specific goal — for example: "Practice 20 JAMB Mathematics questions on indices and logarithms". Specific goals are far more motivating than vague time allocations.</p>
 
     <div class="tip-box">
-      <strong>⏱ The 90-Minute Block Method</strong>
+      <strong>The 90-Minute Block Method</strong>
       Research on learning consistently shows that 90-minute focused sessions with 15–20 minute breaks outperform longer, unfocused marathon sessions. After 90 minutes, your brain's ability to retain new information drops sharply. Take a real break — walk around, eat something, rest your eyes — then return for the next block.
     </div>
 
@@ -484,7 +484,7 @@
     <div class="art-cta">
       <h3>Test Your Progress With CBT Practice</h3>
       <p>After each study block, test what you've learned. ExamBuddy's CBT tool lets you practice by subject, year, and topic.</p>
-      <a href="/pq-jamb/" class="btn-cta">🎯 Practice Past Questions Free</a>
+      <a href="/pq-jamb/" class="btn-cta">Practice Past Questions Free</a>
     </div>
   </div>
 </div>
@@ -493,7 +493,7 @@
 <div class="article-overlay" id="art-a4">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a4')">✕</button>
-    <span class="art-tag tag-nysc">🏕️ NYSC</span>
+    <span class="art-tag tag-nysc">NYSC</span>
     <h2>NYSC Camp Survival Guide: What Nobody Actually Tells You</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated January 2026 &nbsp;·&nbsp; 9 min read</div>
     <div class="art-intro">
@@ -528,7 +528,7 @@
     <p>The first 72 hours at camp involve clearance queues, document checks, medical screening, platoon allocation, and accommodation sorting. It is chaotic, loud, and exhausting. Keep your documents in a neat folder and remain calm. The queues move eventually. Do not argue with officials — it never ends well.</p>
 
     <div class="tip-box">
-      <strong>💡 Platoon Selection Tip</strong>
+      <strong>Platoon Selection Tip</strong>
       During platoon selection (bugling), try to get selected for platoons that interest you. Be present and visible when bugling is happening. Corps members who score well in early activities or display skills often get chosen for leadership positions, which come with some privileges at camp.
     </div>
 
@@ -547,7 +547,7 @@
     <div class="art-cta">
       <h3>Read Our Full NYSC Guide</h3>
       <p>Registration, camp, PPA, allawee, CDS, and passing out — everything in one complete guide.</p>
-      <a href="/nysc/" class="btn-cta">🏕️ Read Full NYSC Guide</a>
+      <a href="/nysc/" class="btn-cta">Read Full NYSC Guide</a>
     </div>
   </div>
 </div>
@@ -556,7 +556,7 @@
 <div class="article-overlay" id="art-a5">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a5')">✕</button>
-    <span class="art-tag tag-anxiety">😰 Exam Anxiety</span>
+    <span class="art-tag tag-anxiety">Exam Anxiety</span>
     <h2>Managing Exam Anxiety: Practical Techniques That Actually Work</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated February 2026 &nbsp;·&nbsp; 8 min read</div>
     <div class="art-intro">
@@ -573,7 +573,7 @@
     <p>Research from Harvard Business School found that telling yourself "I am excited" rather than trying to calm down actually improved performance. Anxiety and excitement have very similar physiological signatures — the difference is how you interpret the arousal. Instead of thinking "I'm terrified," try "I'm ready and excited to show what I know." This is not a trick — it genuinely changes how your brain processes the state.</p>
 
     <div class="tip-box">
-      <strong>🧠 The Science Behind This</strong>
+      <strong>The Science Behind This</strong>
       A 2014 study by Alison Wood Brooks found that participants who said "I am excited" before a performance task outperformed those who tried to calm down. The act of reframing converts anxious energy into productive energy rather than trying to suppress it.
     </div>
 
@@ -595,7 +595,7 @@
     <div class="art-cta">
       <h3>Build Confidence Through Practice</h3>
       <p>The single best way to reduce exam anxiety is thorough preparation. Start practising with real past questions today.</p>
-      <a href="/pq-jamb/" class="btn-cta">🎯 Start Free CBT Practice</a>
+      <a href="/pq-jamb/" class="btn-cta">Start Free CBT Practice</a>
     </div>
   </div>
 </div>
@@ -604,7 +604,7 @@
 <div class="article-overlay" id="art-a6">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a6')">✕</button>
-    <span class="art-tag tag-waec">📝 WAEC</span>
+    <span class="art-tag tag-waec">WAEC</span>
     <h2>Pass WAEC Chemistry in 8 Weeks: A Focused Study Plan</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated March 2026 &nbsp;·&nbsp; 8 min read</div>
     <div class="art-intro">
@@ -641,7 +641,7 @@
     </table>
 
     <div class="tip-box">
-      <strong>🔬 Chemistry Practical Tips</strong>
+      <strong>Chemistry Practical Tips</strong>
       WAEC Chemistry practical (Paper 3) covers titration, qualitative analysis, and simple chemistry experiments. Practise writing out full procedure, observation, and conclusion sections — even if you cannot do lab work at home. The format is fixed and learnable from past practical papers.
     </div>
 
@@ -651,7 +651,7 @@
     <div class="art-cta">
       <h3>Practice WAEC Chemistry Past Questions</h3>
       <p>Test your knowledge with real WAEC Chemistry questions and instant explanations.</p>
-      <a href="/pq-waec/" class="btn-cta">⚗️ Practice Chemistry Now</a>
+      <a href="/pq-waec/" class="btn-cta">Practice Chemistry Now</a>
     </div>
   </div>
 </div>
@@ -660,7 +660,7 @@
 <div class="article-overlay" id="art-a7">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a7')">✕</button>
-    <span class="art-tag tag-after">🎓 After School</span>
+    <span class="art-tag tag-after">After School</span>
     <h2>What to Do While Waiting for Your WAEC Results</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated January 2026 &nbsp;·&nbsp; 6 min read</div>
     <div class="art-intro">
@@ -678,7 +678,7 @@
     <p>This is the period to invest in a skill you might not have time for later. Skills that Nigerian students are successfully monetising in 2026 include: graphic design (Canva, Adobe), video editing, social media management, coding (web development), digital marketing, photography, tailoring/fashion design, and catering. Many free or cheap online courses exist — Coursera, Udemy, and YouTube have enough material to take you from zero to capable in 6–8 weeks.</p>
 
     <div class="tip-box">
-      <strong>💡 Skill Tip</strong>
+      <strong>Skill Tip</strong>
       Choose one skill and commit to it for the entire waiting period. 8 weeks of focused skill-building beats 8 weeks of dabbling in 5 different things. By the time your results come out, you could have a portfolio, a service to offer, and a side income.
     </div>
 
@@ -694,7 +694,7 @@
     <div class="art-cta">
       <h3>Start JAMB Preparation Today</h3>
       <p>Don't waste the waiting period. Begin JAMB practice now — free, online, no registration required.</p>
-      <a href="/pq-jamb/" class="btn-cta">🎯 Start JAMB Prep Free</a>
+      <a href="/pq-jamb/" class="btn-cta">Start JAMB Prep Free</a>
     </div>
   </div>
 </div>
@@ -703,7 +703,7 @@
 <div class="article-overlay" id="art-a8">
   <div class="article-modal">
     <button class="close-article" onclick="closeArticle('a8')">✕</button>
-    <span class="art-tag tag-jamb">🎯 JAMB</span>
+    <span class="art-tag tag-jamb">JAMB</span>
     <h2>JAMB Subject Combinations for Every Course in Nigeria (2026)</h2>
     <div class="art-meta">By ExamBuddy Editors &nbsp;·&nbsp; Updated March 2026 &nbsp;·&nbsp; 5 min read</div>
     <div class="art-intro">
@@ -711,7 +711,7 @@
     </div>
 
     <div class="warning-box">
-      <strong>⚠️ Important Warning</strong>
+      <strong>Important Warning</strong>
       Always verify your subject combination with your specific university, as individual institutions occasionally have requirements that differ from the general JAMB standard. Check the JAMB brochure at jamb.org.ng for the official list.
     </div>
 
@@ -780,7 +780,7 @@
     <div class="art-cta">
       <h3>Now Practice for JAMB</h3>
       <p>You have your subject combination — now practice with real past questions from 2014–2026.</p>
-      <a href="/pq-jamb/" class="btn-cta">🎯 Start JAMB CBT Practice</a>
+      <a href="/pq-jamb/" class="btn-cta">Start JAMB CBT Practice</a>
     </div>
   </div>
 </div>
