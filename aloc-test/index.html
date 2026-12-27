@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Question check | ExamBuddy</title>
+<meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
+<meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
+<link rel="icon" href="/images/favicon image.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/polish.css">
+<style>
+.chk{max-width:640px;margin:32px auto;padding:0 16px}
+.chk select,.chk input,.chk button{width:100%;font-size:16px;padding:12px;margin:6px 0;border:1px solid #cbd5e1;border-radius:10px}
+.chk .btn{justify-content:center}
+.chk article{border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin:16px 0;overflow-wrap:anywhere}
+.chk img{max-width:100%}
+.chk .right{font-weight:700}
+</style>
+</head>
+<body>
+<div id="nav-root"></div>
+<main class="chk">
+  <h1>Question check</h1>
+  <p>Private test of ALOC questions. Each search uses ALOC credits.</p>
+  <label for="exam">Exam</label>
+  <select id="exam"><option value="jamb">JAMB</option><option value="waec">WAEC</option><option value="neco">NECO</option></select>
+  <label for="subject">Subject</label>
+  <select id="subject"></select>
+  <label for="year">Year (leave empty for any)</label>
+  <input id="year" inputmode="numeric" maxlength="4">
+  <button class="btn btn--primary" id="go" type="button" disabled>Show 5 questions</button>
+  <p id="status" aria-live="polite">Checking your account...</p>
+  <div id="out"></div>
+  <p><small><a href="https://aloc.com.ng">Powered by ALOC API</a></small></p>
+</main>
+<div id="footer-root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="/js/supabase-client.js"></script>
+<script src="/js/supabase.js"></script>
+<script src="/js/shared-layout.js"></script>
+<script src="/js/main.js"></script>
+<script>
+(function () {
+  var started = false;
+  var $ = function (id) { return document.getElementById(id); };
+  function say(text) { $('status').textContent = text; }
+  function add(parent, tag, text, cls) {
+    var el = document.createElement(tag);
+    if (text) el.textContent = text;
+    if (cls) el.className = cls;
+    parent.appendChild(el);
+    return el;
+  }
+
+  async function call(body) {
+    var res = await window._sb.functions.invoke('aloc-test', { body: body });
+    if (res.error) throw res.error;
+    if (res.data.error) throw new Error(res.data.error);
+    return res.data;
+  }
+
+  async function loadSubjects() {
+    $('go').disabled = true;
+    $('subject').textContent = '';
+    say('Loading subjects...');
+    try {
+      var list = (await call({ action: 'subjects', exam: $('exam').value })).data || [];
+      list.forEach(function (s) {
+        add($('subject'), 'option', s.displayName || s.name).value = s.name;
+      });
+      $('go').disabled = !list.length;
+      say(list.length ? 'Choose a subject.' : 'ALOC returned no subjects for this exam.');
+    } catch (e) { say(e.message); }
+  }
+
+  async function show() {
+    $('go').disabled = true;
+    $('out').textContent = '';
+    say('Fetching...');
+    try {
+      var res = await call({ exam: $('exam').value, subject: $('subject').value, year: $('year').value.trim() });
+      var list = res.data || [];
+      list.forEach(function (q, i) {
+        var card = add($('out'), 'article');
+        add(card, 'p', (i + 1) + '. ' + String(q.examType || '').toUpperCase() + ' ' + (q.year || ''));
+        if (q.section) add(card, 'p', q.section);
+        add(card, 'p', q.text);
+        if (q.imageUrl) add(card, 'img').src = q.imageUrl;
+        Object.keys(q.options || {}).forEach(function (k) {
+          if (!q.options[k]) return;
+          var right = k === q.correctAnswer;
+          add(card, 'p', k.toUpperCase() + '. ' + q.options[k] + (right ? ' (marked correct)' : ''), right ? 'right' : '');
+        });
+      });
+      var left = res.meta && res.meta.creditsRemaining;
+      say((list.length ? list.length + ' questions.' : 'No questions found.') + (left != null ? ' Credits left: ' + left + '.' : ''));
+    } catch (e) { say(e.message); }
+    $('go').disabled = false;
+  }
+
+  async function start() {
+    if (started) return;
+    started = true;
+    if (!await ebRequireAuth('/login/')) return;
+    $('exam').addEventListener('change', loadSubjects);
+    $('go').addEventListener('click', show);
+    loadSubjects();
+  }
+
+  window.addEventListener('eb:supabase-ready', start);
+  if (window._sbReady) start();
+})();
+</script>
+</body>
+</html>
