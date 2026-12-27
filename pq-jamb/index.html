@@ -790,582 +790,1998 @@ body.cbt-result .breadcrumb { display: none; }
 
 <script>
 const JAMB_DATA = {
-  "english": [
-    {
-      "year": 2014,
-      "q": "Figure of speech in 'stars danced':",
-      "opts": [
-        "Simile",
-        "Hyperbole",
-        "Personification",
-        "Alliteration"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Active voice:",
-      "opts": [
-        "Letter was written by Emeka",
-        "Emeka wrote the letter",
-        "Letter has been written",
-        "Letter is being written"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Correct spelling:",
-      "opts": [
-        "Neccessary",
-        "Neccesary",
-        "Necessary",
-        "Necessery"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "SYCOPHANT means:",
-      "opts": [
-        "A person who flatters for personal gain",
-        "A type of plant",
-        "Someone generous",
-        "Government official"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Which is a collective noun?",
-      "opts": [
-        "Beautiful",
-        "Quickly",
-        "Flock",
-        "Swim"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because definition matches."
-    }
-  ],
-  "mathematics": [
-    {
-      "year": 2014,
-      "q": "2\u03c0/3 radians to degrees?",
-      "opts": [
-        "60\u00b0",
-        "90\u00b0",
-        "120\u00b0",
-        "150\u00b0"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "|x-3| \u2264 5 solution?",
-      "opts": [
-        "-2\u2264x\u22648",
-        "x\u22648",
-        "-8\u2264x\u22642",
-        "-2\u2264x\u22645"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Mean of 6 numbers is 8, sum?",
-      "opts": [
-        "42",
-        "48",
-        "54",
-        "56"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Roots sum of 2x\u00b2-5x+3=0?",
-      "opts": [
-        "5/2",
-        "3/2",
-        "-5/2",
-        "5/3"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    }
-  ],
-  "biology": [
-    {
-      "year": 2014,
-      "q": "Chlorophyll absorbs?",
-      "opts": [
-        "Green",
-        "Red",
-        "Blue",
-        "Yellow"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Mitochondria function?",
-      "opts": [
-        "Energy",
-        "Protein",
-        "DNA",
-        "Waste"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because definition matches."
-    }
-  ],
-  "chemistry": [
-    {
-      "year": 2014,
-      "q": "Chlorophyll absorbs?",
-      "opts": [
-        "Green",
-        "Red",
-        "Blue",
-        "Yellow"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Mitochondria function?",
-      "opts": [
-        "Energy",
-        "Protein",
-        "DNA",
-        "Waste"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because mathematical proof."
-    }
-  ],
-  "physics": [
-    {
-      "year": 2014,
-      "q": "Roots sum of 2x\u00b2-5x+3=0?",
-      "opts": [
-        "5/2",
-        "3/2",
-        "-5/2",
-        "5/3"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "|x-3| \u2264 5 solution?",
-      "opts": [
-        "-2\u2264x\u22648",
-        "x\u22648",
-        "-8\u2264x\u22642",
-        "-2\u2264x\u22645"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "2\u03c0/3 radians to degrees?",
-      "opts": [
-        "60\u00b0",
-        "90\u00b0",
-        "120\u00b0",
-        "150\u00b0"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Mean of 6 numbers is 8, sum?",
-      "opts": [
-        "42",
-        "48",
-        "54",
-        "56"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because mathematical proof."
-    }
-  ],
-  "economics": [
-    {
-      "year": 2014,
-      "q": "|x-3| \u2264 5 solution?",
-      "opts": [
-        "-2\u2264x\u22648",
-        "x\u22648",
-        "-8\u2264x\u22642",
-        "-2\u2264x\u22645"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "2\u03c0/3 radians to degrees?",
-      "opts": [
-        "60\u00b0",
-        "90\u00b0",
-        "120\u00b0",
-        "150\u00b0"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Mean of 6 numbers is 8, sum?",
-      "opts": [
-        "42",
-        "48",
-        "54",
-        "56"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Roots sum of 2x\u00b2-5x+3=0?",
-      "opts": [
-        "5/2",
-        "3/2",
-        "-5/2",
-        "5/3"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    }
-  ],
-  "government": [
-    {
-      "year": 2014,
-      "q": "Correct spelling:",
-      "opts": [
-        "Neccessary",
-        "Neccesary",
-        "Necessary",
-        "Necessery"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Active voice:",
-      "opts": [
-        "Letter was written by Emeka",
-        "Emeka wrote the letter",
-        "Letter has been written",
-        "Letter is being written"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Which is a collective noun?",
-      "opts": [
-        "Beautiful",
-        "Quickly",
-        "Flock",
-        "Swim"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Figure of speech in 'stars danced':",
-      "opts": [
-        "Simile",
-        "Hyperbole",
-        "Personification",
-        "Alliteration"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "SYCOPHANT means:",
-      "opts": [
-        "A person who flatters for personal gain",
-        "A type of plant",
-        "Someone generous",
-        "Government official"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because scientific fact."
-    }
-  ],
-  "literature": [
-    {
-      "year": 2014,
-      "q": "SYCOPHANT means:",
-      "opts": [
-        "A person who flatters for personal gain",
-        "A type of plant",
-        "Someone generous",
-        "Government official"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Figure of speech in 'stars danced':",
-      "opts": [
-        "Simile",
-        "Hyperbole",
-        "Personification",
-        "Alliteration"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Correct spelling:",
-      "opts": [
-        "Neccessary",
-        "Neccesary",
-        "Necessary",
-        "Necessery"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because definition matches."
-    },
-    {
-      "year": 2014,
-      "q": "Which is a collective noun?",
-      "opts": [
-        "Beautiful",
-        "Quickly",
-        "Flock",
-        "Swim"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because definition matches."
-    },
-    {
-      "year": 2014,
-      "q": "Active voice:",
-      "opts": [
-        "Letter was written by Emeka",
-        "Emeka wrote the letter",
-        "Letter has been written",
-        "Letter is being written"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because grammatical rule."
-    }
-  ],
-  "geography": [
-    {
-      "year": 2014,
-      "q": "Mitochondria function?",
-      "opts": [
-        "Energy",
-        "Protein",
-        "DNA",
-        "Waste"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Chlorophyll absorbs?",
-      "opts": [
-        "Green",
-        "Red",
-        "Blue",
-        "Yellow"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because definition matches."
-    }
-  ],
-  "commerce": [
-    {
-      "year": 2014,
-      "q": "Mean of 6 numbers is 8, sum?",
-      "opts": [
-        "42",
-        "48",
-        "54",
-        "56"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "|x-3| \u2264 5 solution?",
-      "opts": [
-        "-2\u2264x\u22648",
-        "x\u22648",
-        "-8\u2264x\u22642",
-        "-2\u2264x\u22645"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Roots sum of 2x\u00b2-5x+3=0?",
-      "opts": [
-        "5/2",
-        "3/2",
-        "-5/2",
-        "5/3"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "2\u03c0/3 radians to degrees?",
-      "opts": [
-        "60\u00b0",
-        "90\u00b0",
-        "120\u00b0",
-        "150\u00b0"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because grammatical rule."
-    }
-  ],
-  "accounting": [
-    {
-      "year": 2014,
-      "q": "2\u03c0/3 radians to degrees?",
-      "opts": [
-        "60\u00b0",
-        "90\u00b0",
-        "120\u00b0",
-        "150\u00b0"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Roots sum of 2x\u00b2-5x+3=0?",
-      "opts": [
-        "5/2",
-        "3/2",
-        "-5/2",
-        "5/3"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Mean of 6 numbers is 8, sum?",
-      "opts": [
-        "42",
-        "48",
-        "54",
-        "56"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "|x-3| \u2264 5 solution?",
-      "opts": [
-        "-2\u2264x\u22648",
-        "x\u22648",
-        "-8\u2264x\u22642",
-        "-2\u2264x\u22645"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because scientific fact."
-    }
-  ],
-  "crs": [
-    {
-      "year": 2014,
-      "q": "SYCOPHANT means:",
-      "opts": [
-        "A person who flatters for personal gain",
-        "A type of plant",
-        "Someone generous",
-        "Government official"
-      ],
-      "ans": "A",
-      "exp": "JAMB 2014 - A correct because grammatical rule."
-    },
-    {
-      "year": 2014,
-      "q": "Which is a collective noun?",
-      "opts": [
-        "Beautiful",
-        "Quickly",
-        "Flock",
-        "Swim"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Active voice:",
-      "opts": [
-        "Letter was written by Emeka",
-        "Emeka wrote the letter",
-        "Letter has been written",
-        "Letter is being written"
-      ],
-      "ans": "B",
-      "exp": "JAMB 2014 - B correct because scientific fact."
-    },
-    {
-      "year": 2014,
-      "q": "Figure of speech in 'stars danced':",
-      "opts": [
-        "Simile",
-        "Hyperbole",
-        "Personification",
-        "Alliteration"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because mathematical proof."
-    },
-    {
-      "year": 2014,
-      "q": "Correct spelling:",
-      "opts": [
-        "Neccessary",
-        "Neccesary",
-        "Necessary",
-        "Necessery"
-      ],
-      "ans": "C",
-      "exp": "JAMB 2014 - C correct because scientific fact."
-    }
-  ]
+ "english": [
+  {
+   "year": "Practice",
+   "q": "Choose the word nearest in meaning to 'abundant'.",
+   "opts": [
+    "A. hidden",
+    "B. scarce",
+    "C. plentiful",
+    "D. costly"
+   ],
+   "ans": "C",
+   "exp": "Abundant means existing in large quantity."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the word opposite in meaning to 'expand'.",
+   "opts": [
+    "A. enlarge",
+    "B. extend",
+    "C. stretch",
+    "D. contract"
+   ],
+   "ans": "D",
+   "exp": "To contract is to become smaller."
+  },
+  {
+   "year": "Practice",
+   "q": "Neither of the boys ___ present yesterday.",
+   "opts": [
+    "A. were",
+    "B. was",
+    "C. have been",
+    "D. are"
+   ],
+   "ans": "B",
+   "exp": "'Neither of' takes a singular verb in formal English."
+  },
+  {
+   "year": "Practice",
+   "q": "She has been living here ___ 2019.",
+   "opts": [
+    "A. by",
+    "B. from",
+    "C. since",
+    "D. for"
+   ],
+   "ans": "C",
+   "exp": "'Since' marks the starting point; 'for' marks a length of time."
+  },
+  {
+   "year": "Practice",
+   "q": "The news ___ very surprising.",
+   "opts": [
+    "A. were",
+    "B. is",
+    "C. are",
+    "D. have been"
+   ],
+   "ans": "B",
+   "exp": "'News' is uncountable and takes a singular verb."
+  },
+  {
+   "year": "Practice",
+   "q": "If I ___ you, I would apologise.",
+   "opts": [
+    "A. was being",
+    "B. will be",
+    "C. were",
+    "D. am"
+   ],
+   "ans": "C",
+   "exp": "Unreal conditions use 'were'."
+  },
+  {
+   "year": "Practice",
+   "q": "He is good ___ Mathematics.",
+   "opts": [
+    "A. in to",
+    "B. with",
+    "C. on",
+    "D. at"
+   ],
+   "ans": "D",
+   "exp": "The fixed expression is 'good at'."
+  },
+  {
+   "year": "Practice",
+   "q": "By the time we arrived, the film ___.",
+   "opts": [
+    "A. was start",
+    "B. had started",
+    "C. starts",
+    "D. has started"
+   ],
+   "ans": "B",
+   "exp": "The earlier of two past actions takes the past perfect."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the correctly spelt word.",
+   "opts": [
+    "A. accomodation",
+    "B. acommodation",
+    "C. accommodation",
+    "D. accommodasion"
+   ],
+   "ans": "C",
+   "exp": "It has two c's and two m's."
+  },
+  {
+   "year": "Practice",
+   "q": "The plural of 'criterion' is ___.",
+   "opts": [
+    "A. criterions",
+    "B. criterion",
+    "C. criterias",
+    "D. criteria"
+   ],
+   "ans": "D",
+   "exp": "'Criteria' is the plural form."
+  },
+  {
+   "year": "Practice",
+   "q": "'To let the cat out of the bag' means to ___.",
+   "opts": [
+    "A. start a fight",
+    "B. reveal a secret",
+    "C. free an animal",
+    "D. lose money"
+   ],
+   "ans": "B",
+   "exp": "It is an idiom for giving away a secret."
+  },
+  {
+   "year": "Practice",
+   "q": "Each of the students ___ a textbook.",
+   "opts": [
+    "A. were having",
+    "B. have",
+    "C. are having",
+    "D. has"
+   ],
+   "ans": "D",
+   "exp": "'Each' is singular."
+  },
+  {
+   "year": "Practice",
+   "q": "The man, together with his sons, ___ arrived.",
+   "opts": [
+    "A. were",
+    "B. are",
+    "C. has",
+    "D. have"
+   ],
+   "ans": "C",
+   "exp": "The verb agrees with 'the man', not with the added phrase."
+  },
+  {
+   "year": "Practice",
+   "q": "You are coming, ___?",
+   "opts": [
+    "A. isn't it",
+    "B. are you",
+    "C. aren't you",
+    "D. don't you"
+   ],
+   "ans": "C",
+   "exp": "A positive statement takes a matching negative tag."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the word nearest in meaning to 'reluctant'.",
+   "opts": [
+    "A. eager",
+    "B. rapid",
+    "C. careless",
+    "D. unwilling"
+   ],
+   "ans": "D",
+   "exp": "Reluctant means not willing."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the word opposite in meaning to 'transparent'.",
+   "opts": [
+    "A. opaque",
+    "B. clear",
+    "C. obvious",
+    "D. bright"
+   ],
+   "ans": "A",
+   "exp": "Opaque things do not let light through."
+  },
+  {
+   "year": "Practice",
+   "q": "In 'The wind whispered', the figure of speech is ___.",
+   "opts": [
+    "A. personification",
+    "B. irony",
+    "C. simile",
+    "D. hyperbole"
+   ],
+   "ans": "A",
+   "exp": "A human action is given to the wind."
+  },
+  {
+   "year": "Practice",
+   "q": "I look forward to ___ from you.",
+   "opts": [
+    "A. be hearing",
+    "B. hearing",
+    "C. hear",
+    "D. heard"
+   ],
+   "ans": "B",
+   "exp": "'Look forward to' is followed by the -ing form."
+  },
+  {
+   "year": "Practice",
+   "q": "The committee ___ its decision.",
+   "opts": [
+    "A. are announce",
+    "B. has announced",
+    "C. announcing",
+    "D. have announce"
+   ],
+   "ans": "B",
+   "exp": "Here the committee acts as one body."
+  },
+  {
+   "year": "Practice",
+   "q": "Hardly had he left ___ it began to rain.",
+   "opts": [
+    "A. that",
+    "B. than",
+    "C. then",
+    "D. when"
+   ],
+   "ans": "D",
+   "exp": "The pattern is 'hardly ... when'."
+  }
+ ],
+ "biology": [
+  {
+   "year": "Practice",
+   "q": "The powerhouse of the cell is the ___.",
+   "opts": [
+    "A. mitochondrion",
+    "B. nucleus",
+    "C. ribosome",
+    "D. vacuole"
+   ],
+   "ans": "A",
+   "exp": "Mitochondria release energy by aerobic respiration."
+  },
+  {
+   "year": "Practice",
+   "q": "Which structure makes proteins?",
+   "opts": [
+    "A. Lysosome",
+    "B. Ribosome",
+    "C. Cell wall",
+    "D. Centriole"
+   ],
+   "ans": "B",
+   "exp": "Ribosomes join amino acids into proteins."
+  },
+  {
+   "year": "Practice",
+   "q": "Green plants make food by ___.",
+   "opts": [
+    "A. digestion",
+    "B. respiration",
+    "C. transpiration",
+    "D. photosynthesis"
+   ],
+   "ans": "D",
+   "exp": "They use light, water and carbon dioxide."
+  },
+  {
+   "year": "Practice",
+   "q": "The loss of water vapour from leaves is ___.",
+   "opts": [
+    "A. guttation",
+    "B. transpiration",
+    "C. translocation",
+    "D. osmosis"
+   ],
+   "ans": "B",
+   "exp": "Most of it passes out through stomata."
+  },
+  {
+   "year": "Practice",
+   "q": "Which blood cells carry oxygen?",
+   "opts": [
+    "A. Platelets",
+    "B. Red blood cells",
+    "C. White blood cells",
+    "D. Lymphocytes"
+   ],
+   "ans": "B",
+   "exp": "They contain haemoglobin."
+  },
+  {
+   "year": "Practice",
+   "q": "Insulin is produced by the ___.",
+   "opts": [
+    "A. thyroid",
+    "B. liver",
+    "C. kidney",
+    "D. pancreas"
+   ],
+   "ans": "D",
+   "exp": "Cells in the islets of Langerhans make it."
+  },
+  {
+   "year": "Practice",
+   "q": "Malaria parasites are spread by the female ___ mosquito.",
+   "opts": [
+    "A. Anopheles",
+    "B. Aedes",
+    "C. Mansonia",
+    "D. Culex"
+   ],
+   "ans": "A",
+   "exp": "Anopheles females carry Plasmodium."
+  },
+  {
+   "year": "Practice",
+   "q": "The basic unit of the kidney is the ___.",
+   "opts": [
+    "A. nephron",
+    "B. neuron",
+    "C. alveolus",
+    "D. villus"
+   ],
+   "ans": "A",
+   "exp": "Nephrons filter blood and form urine."
+  },
+  {
+   "year": "Practice",
+   "q": "Gas exchange in the lungs occurs in the ___.",
+   "opts": [
+    "A. trachea",
+    "B. bronchi",
+    "C. larynx",
+    "D. alveoli"
+   ],
+   "ans": "D",
+   "exp": "Alveoli have thin, moist walls and a rich blood supply."
+  },
+  {
+   "year": "Practice",
+   "q": "Xylem mainly transports ___.",
+   "opts": [
+    "A. manufactured food",
+    "B. water and mineral salts",
+    "C. hormones only",
+    "D. oxygen only"
+   ],
+   "ans": "B",
+   "exp": "Phloem carries manufactured food."
+  },
+  {
+   "year": "Practice",
+   "q": "A cross between Tt and Tt gives what fraction tt?",
+   "opts": [
+    "A. 1",
+    "B. 1/2",
+    "C. 3/4",
+    "D. 1/4"
+   ],
+   "ans": "D",
+   "exp": "The offspring are TT, Tt, Tt and tt."
+  },
+  {
+   "year": "Practice",
+   "q": "Which vitamin deficiency causes scurvy?",
+   "opts": [
+    "A. Vitamin C",
+    "B. Vitamin D",
+    "C. Vitamin A",
+    "D. Vitamin K"
+   ],
+   "ans": "A",
+   "exp": "Vitamin C is needed to make collagen."
+  }
+ ],
+ "chemistry": [
+  {
+   "year": "Practice",
+   "q": "The atomic number of an element is its number of ___.",
+   "opts": [
+    "A. shells",
+    "B. neutrons",
+    "C. protons",
+    "D. nucleons"
+   ],
+   "ans": "C",
+   "exp": "It identifies the element."
+  },
+  {
+   "year": "Practice",
+   "q": "A solution with pH 2 is ___.",
+   "opts": [
+    "A. weakly alkaline",
+    "B. strongly alkaline",
+    "C. strongly acidic",
+    "D. neutral"
+   ],
+   "ans": "C",
+   "exp": "pH below 7 is acidic."
+  },
+  {
+   "year": "Practice",
+   "q": "The chemical formula of common salt is ___.",
+   "opts": [
+    "A. KCl",
+    "B. Na2CO3",
+    "C. NaCl",
+    "D. CaCl2"
+   ],
+   "ans": "C",
+   "exp": "Common salt is sodium chloride."
+  },
+  {
+   "year": "Practice",
+   "q": "Isotopes of an element differ in number of ___.",
+   "opts": [
+    "A. protons",
+    "B. shells",
+    "C. neutrons",
+    "D. electrons in a neutral atom"
+   ],
+   "ans": "C",
+   "exp": "So their mass numbers differ."
+  },
+  {
+   "year": "Practice",
+   "q": "Which gas turns lime water milky?",
+   "opts": [
+    "A. Carbon dioxide",
+    "B. Hydrogen",
+    "C. Oxygen",
+    "D. Nitrogen"
+   ],
+   "ans": "A",
+   "exp": "It forms insoluble calcium carbonate."
+  },
+  {
+   "year": "Practice",
+   "q": "The bond formed by sharing electrons is ___.",
+   "opts": [
+    "A. metallic",
+    "B. ionic",
+    "C. hydrogen",
+    "D. covalent"
+   ],
+   "ans": "D",
+   "exp": "Ionic bonds involve transfer of electrons."
+  },
+  {
+   "year": "Practice",
+   "q": "Loss of electrons is called ___.",
+   "opts": [
+    "A. oxidation",
+    "B. reduction",
+    "C. neutralisation",
+    "D. hydrolysis"
+   ],
+   "ans": "A",
+   "exp": "Reduction is gain of electrons."
+  },
+  {
+   "year": "Practice",
+   "q": "The molar mass of water, H2O, in g/mol is ___.",
+   "opts": [
+    "A. 18",
+    "B. 17",
+    "C. 20",
+    "D. 16"
+   ],
+   "ans": "A",
+   "exp": "2(1) + 16 = 18."
+  },
+  {
+   "year": "Practice",
+   "q": "Which is a noble gas?",
+   "opts": [
+    "A. Argon",
+    "B. Nitrogen",
+    "C. Chlorine",
+    "D. Hydrogen"
+   ],
+   "ans": "A",
+   "exp": "Argon is in Group 18."
+  },
+  {
+   "year": "Practice",
+   "q": "The general formula of alkanes is ___.",
+   "opts": [
+    "A. CnHn",
+    "B. CnH2n-2",
+    "C. CnH2n+2",
+    "D. CnH2n"
+   ],
+   "ans": "C",
+   "exp": "Alkanes are saturated hydrocarbons."
+  },
+  {
+   "year": "Practice",
+   "q": "Separating salt from sea water is best done by ___.",
+   "opts": [
+    "A. magnetism",
+    "B. decantation",
+    "C. evaporation",
+    "D. filtration"
+   ],
+   "ans": "C",
+   "exp": "Water evaporates and leaves the salt."
+  },
+  {
+   "year": "Practice",
+   "q": "An acid reacts with a base to give ___.",
+   "opts": [
+    "A. water only",
+    "B. oxide and hydrogen",
+    "C. salt and water",
+    "D. salt and hydrogen"
+   ],
+   "ans": "C",
+   "exp": "This is neutralisation."
+  }
+ ],
+ "physics": [
+  {
+   "year": "Practice",
+   "q": "The SI unit of force is the ___.",
+   "opts": [
+    "A. newton",
+    "B. watt",
+    "C. pascal",
+    "D. joule"
+   ],
+   "ans": "A",
+   "exp": "1 N = 1 kg m/s2."
+  },
+  {
+   "year": "Practice",
+   "q": "A car covers 150 m in 10 s. Its average speed is ___.",
+   "opts": [
+    "A. 150 m/s",
+    "B. 1.5 m/s",
+    "C. 1500 m/s",
+    "D. 15 m/s"
+   ],
+   "ans": "D",
+   "exp": "Speed = distance / time."
+  },
+  {
+   "year": "Practice",
+   "q": "The force on a 5 kg mass accelerating at 3 m/s2 is ___.",
+   "opts": [
+    "A. 15 N",
+    "B. 8 N",
+    "C. 1.7 N",
+    "D. 2 N"
+   ],
+   "ans": "A",
+   "exp": "F = ma."
+  },
+  {
+   "year": "Practice",
+   "q": "Which is a vector quantity?",
+   "opts": [
+    "A. Temperature",
+    "B. Velocity",
+    "C. Mass",
+    "D. Speed"
+   ],
+   "ans": "B",
+   "exp": "Velocity has size and direction."
+  },
+  {
+   "year": "Practice",
+   "q": "A 12 V supply across 4 ohms gives a current of ___.",
+   "opts": [
+    "A. 3 A",
+    "B. 48 A",
+    "C. 8 A",
+    "D. 0.33 A"
+   ],
+   "ans": "A",
+   "exp": "I = V / R."
+  },
+  {
+   "year": "Practice",
+   "q": "The SI unit of power is the ___.",
+   "opts": [
+    "A. watt",
+    "B. volt",
+    "C. joule",
+    "D. coulomb"
+   ],
+   "ans": "A",
+   "exp": "One watt is one joule per second."
+  },
+  {
+   "year": "Practice",
+   "q": "Sound cannot travel through ___.",
+   "opts": [
+    "A. air",
+    "B. steel",
+    "C. water",
+    "D. a vacuum"
+   ],
+   "ans": "D",
+   "exp": "Sound needs a material medium."
+  },
+  {
+   "year": "Practice",
+   "q": "The bending of light passing into another medium is ___.",
+   "opts": [
+    "A. reflection",
+    "B. diffraction",
+    "C. dispersion",
+    "D. refraction"
+   ],
+   "ans": "D",
+   "exp": "Its speed changes at the boundary."
+  },
+  {
+   "year": "Practice",
+   "q": "The kinetic energy of a 2 kg body moving at 3 m/s is ___.",
+   "opts": [
+    "A. 18 J",
+    "B. 9 J",
+    "C. 3 J",
+    "D. 6 J"
+   ],
+   "ans": "B",
+   "exp": "KE = half of mv squared."
+  },
+  {
+   "year": "Practice",
+   "q": "Heat from the Sun reaches the Earth by ___.",
+   "opts": [
+    "A. convection",
+    "B. evaporation",
+    "C. conduction",
+    "D. radiation"
+   ],
+   "ans": "D",
+   "exp": "Radiation needs no medium."
+  },
+  {
+   "year": "Practice",
+   "q": "Two 6 ohm resistors in parallel give ___.",
+   "opts": [
+    "A. 12 ohms",
+    "B. 6 ohms",
+    "C. 36 ohms",
+    "D. 3 ohms"
+   ],
+   "ans": "D",
+   "exp": "Two equal resistors in parallel halve the value."
+  },
+  {
+   "year": "Practice",
+   "q": "The product of mass and velocity is ___.",
+   "opts": [
+    "A. work",
+    "B. power",
+    "C. impulse",
+    "D. momentum"
+   ],
+   "ans": "D",
+   "exp": "p = mv."
+  }
+ ],
+ "economics": [
+  {
+   "year": "Practice",
+   "q": "Economics is concerned mainly with ___.",
+   "opts": [
+    "A. running banks only",
+    "B. printing money",
+    "C. making laws",
+    "D. allocating scarce resources"
+   ],
+   "ans": "D",
+   "exp": "Wants exceed the resources available."
+  },
+  {
+   "year": "Practice",
+   "q": "The next best alternative forgone is the ___.",
+   "opts": [
+    "A. opportunity cost",
+    "B. sunk cost",
+    "C. variable cost",
+    "D. fixed cost"
+   ],
+   "ans": "A",
+   "exp": "It is what you give up to choose."
+  },
+  {
+   "year": "Practice",
+   "q": "When price rises, quantity demanded usually ___.",
+   "opts": [
+    "A. falls",
+    "B. rises",
+    "C. doubles",
+    "D. stays fixed"
+   ],
+   "ans": "A",
+   "exp": "This is the law of demand."
+  },
+  {
+   "year": "Practice",
+   "q": "A market with one seller is a ___.",
+   "opts": [
+    "A. duopoly",
+    "B. oligopoly",
+    "C. monopoly",
+    "D. monopsony"
+   ],
+   "ans": "C",
+   "exp": "A monopsony has one buyer."
+  },
+  {
+   "year": "Practice",
+   "q": "A general and persistent rise in prices is ___.",
+   "opts": [
+    "A. inflation",
+    "B. devaluation",
+    "C. deflation",
+    "D. depreciation"
+   ],
+   "ans": "A",
+   "exp": "It reduces what money can buy."
+  },
+  {
+   "year": "Practice",
+   "q": "Which is a factor of production?",
+   "opts": [
+    "A. Demand",
+    "B. Capital",
+    "C. Profit",
+    "D. Price"
+   ],
+   "ans": "B",
+   "exp": "The others are land, labour and enterprise."
+  },
+  {
+   "year": "Practice",
+   "q": "The reward for labour is ___.",
+   "opts": [
+    "A. interest",
+    "B. profit",
+    "C. wages",
+    "D. rent"
+   ],
+   "ans": "C",
+   "exp": "Land earns rent and capital earns interest."
+  },
+  {
+   "year": "Practice",
+   "q": "Nigeria's central bank is the ___.",
+   "opts": [
+    "A. Nigerian Exchange",
+    "B. Central Bank of Nigeria",
+    "C. First Bank",
+    "D. Bank of Industry"
+   ],
+   "ans": "B",
+   "exp": "It regulates money supply."
+  },
+  {
+   "year": "Practice",
+   "q": "Goods bought together, such as cars and petrol, are ___.",
+   "opts": [
+    "A. free goods",
+    "B. substitutes",
+    "C. inferior goods",
+    "D. complements"
+   ],
+   "ans": "D",
+   "exp": "Demand for one supports demand for the other."
+  },
+  {
+   "year": "Practice",
+   "q": "A tax that takes a higher share from higher incomes is ___.",
+   "opts": [
+    "A. indirect",
+    "B. progressive",
+    "C. proportional",
+    "D. regressive"
+   ],
+   "ans": "B",
+   "exp": "The rate rises with income."
+  },
+  {
+   "year": "Practice",
+   "q": "A budget deficit occurs when ___.",
+   "opts": [
+    "A. revenue exceeds spending",
+    "B. spending exceeds revenue",
+    "C. prices fall",
+    "D. exports exceed imports"
+   ],
+   "ans": "B",
+   "exp": "The government spends more than it receives."
+  },
+  {
+   "year": "Practice",
+   "q": "Total cost divided by output is ___.",
+   "opts": [
+    "A. average cost",
+    "B. marginal cost",
+    "C. total revenue",
+    "D. fixed cost"
+   ],
+   "ans": "A",
+   "exp": "AC = TC / Q."
+  }
+ ],
+ "government": [
+  {
+   "year": "Practice",
+   "q": "Democracy means government by ___.",
+   "opts": [
+    "A. a monarch",
+    "B. the people",
+    "C. a few nobles",
+    "D. the military"
+   ],
+   "ans": "B",
+   "exp": "Power comes from citizens."
+  },
+  {
+   "year": "Practice",
+   "q": "The arm that makes laws is the ___.",
+   "opts": [
+    "A. executive",
+    "B. legislature",
+    "C. civil service",
+    "D. judiciary"
+   ],
+   "ans": "B",
+   "exp": "The executive carries laws out."
+  },
+  {
+   "year": "Practice",
+   "q": "Who is credited with popularising separation of powers?",
+   "opts": [
+    "A. Thomas Hobbes",
+    "B. Niccolo Machiavelli",
+    "C. Montesquieu",
+    "D. Karl Marx"
+   ],
+   "ans": "C",
+   "exp": "He set it out in The Spirit of the Laws."
+  },
+  {
+   "year": "Practice",
+   "q": "Nigeria gained independence in ___.",
+   "opts": [
+    "A. 1957",
+    "B. 1966",
+    "C. 1960",
+    "D. 1963"
+   ],
+   "ans": "C",
+   "exp": "Independence was on 1 October 1960."
+  },
+  {
+   "year": "Practice",
+   "q": "Nigeria became a republic in ___.",
+   "opts": [
+    "A. 1960",
+    "B. 1963",
+    "C. 1999",
+    "D. 1979"
+   ],
+   "ans": "B",
+   "exp": "The 1963 constitution made it a republic."
+  },
+  {
+   "year": "Practice",
+   "q": "The upper house of Nigeria's National Assembly is the ___.",
+   "opts": [
+    "A. Council of State",
+    "B. House of Chiefs",
+    "C. House of Representatives",
+    "D. Senate"
+   ],
+   "ans": "D",
+   "exp": "The Assembly has two chambers."
+  },
+  {
+   "year": "Practice",
+   "q": "A system sharing power between central and state governments is ___.",
+   "opts": [
+    "A. oligarchy",
+    "B. unitarism",
+    "C. federalism",
+    "D. monarchy"
+   ],
+   "ans": "C",
+   "exp": "Nigeria is a federation."
+  },
+  {
+   "year": "Practice",
+   "q": "The right to vote is called ___.",
+   "opts": [
+    "A. franchise",
+    "B. sovereignty",
+    "C. immunity",
+    "D. sanction"
+   ],
+   "ans": "A",
+   "exp": "It is also called suffrage."
+  },
+  {
+   "year": "Practice",
+   "q": "ECOWAS was established in ___.",
+   "opts": [
+    "A. 1963",
+    "B. 1999",
+    "C. 1975",
+    "D. 1985"
+   ],
+   "ans": "C",
+   "exp": "It was founded in Lagos in May 1975."
+  },
+  {
+   "year": "Practice",
+   "q": "The body that conducts Nigeria's federal elections is ___.",
+   "opts": [
+    "A. NDLEA",
+    "B. EFCC",
+    "C. FIRS",
+    "D. INEC"
+   ],
+   "ans": "D",
+   "exp": "Independent National Electoral Commission."
+  },
+  {
+   "year": "Practice",
+   "q": "The supreme law of a state is its ___.",
+   "opts": [
+    "A. by-law",
+    "B. constitution",
+    "C. budget",
+    "D. decree"
+   ],
+   "ans": "B",
+   "exp": "Other laws must agree with it."
+  },
+  {
+   "year": "Practice",
+   "q": "Rule of law means ___.",
+   "opts": [
+    "A. leaders are above the law",
+    "B. everyone is subject to the law",
+    "C. only courts obey laws",
+    "D. laws never change"
+   ],
+   "ans": "B",
+   "exp": "No one is above the law."
+  }
+ ],
+ "literature": [
+  {
+   "year": "Practice",
+   "q": "A poem of fourteen lines is a ___.",
+   "opts": [
+    "A. sonnet",
+    "B. ballad",
+    "C. ode",
+    "D. elegy"
+   ],
+   "ans": "A",
+   "exp": "A sonnet has fourteen lines."
+  },
+  {
+   "year": "Practice",
+   "q": "A poem mourning the dead is an ___.",
+   "opts": [
+    "A. epic",
+    "B. epigram",
+    "C. ode",
+    "D. elegy"
+   ],
+   "ans": "D",
+   "exp": "An elegy laments loss."
+  },
+  {
+   "year": "Practice",
+   "q": "A comparison using 'like' or 'as' is a ___.",
+   "opts": [
+    "A. metaphor",
+    "B. simile",
+    "C. pun",
+    "D. oxymoron"
+   ],
+   "ans": "B",
+   "exp": "A metaphor compares without those words."
+  },
+  {
+   "year": "Practice",
+   "q": "'Deafening silence' is an example of ___.",
+   "opts": [
+    "A. alliteration",
+    "B. simile",
+    "C. oxymoron",
+    "D. apostrophe"
+   ],
+   "ans": "C",
+   "exp": "It joins opposite ideas."
+  },
+  {
+   "year": "Practice",
+   "q": "The main character in a story is the ___.",
+   "opts": [
+    "A. chorus",
+    "B. antagonist",
+    "C. protagonist",
+    "D. narrator"
+   ],
+   "ans": "C",
+   "exp": "The antagonist opposes the protagonist."
+  },
+  {
+   "year": "Practice",
+   "q": "Repetition of initial consonant sounds is ___.",
+   "opts": [
+    "A. rhyme",
+    "B. alliteration",
+    "C. assonance",
+    "D. enjambment"
+   ],
+   "ans": "B",
+   "exp": "Assonance repeats vowel sounds."
+  },
+  {
+   "year": "Practice",
+   "q": "A speech by a character alone on stage is a ___.",
+   "opts": [
+    "A. monologue to others",
+    "B. prologue",
+    "C. soliloquy",
+    "D. dialogue"
+   ],
+   "ans": "C",
+   "exp": "It reveals private thoughts."
+  },
+  {
+   "year": "Practice",
+   "q": "'I have told you a million times' is ___.",
+   "opts": [
+    "A. irony",
+    "B. litotes",
+    "C. euphemism",
+    "D. hyperbole"
+   ],
+   "ans": "D",
+   "exp": "It is deliberate exaggeration."
+  },
+  {
+   "year": "Practice",
+   "q": "A story in which things stand for moral ideas is an ___.",
+   "opts": [
+    "A. allegory",
+    "B. aside",
+    "C. epilogue",
+    "D. anecdote"
+   ],
+   "ans": "A",
+   "exp": "Characters and events carry a second meaning."
+  },
+  {
+   "year": "Practice",
+   "q": "The time and place of a story is its ___.",
+   "opts": [
+    "A. plot",
+    "B. tone",
+    "C. setting",
+    "D. theme"
+   ],
+   "ans": "C",
+   "exp": "Plot is the sequence of events."
+  },
+  {
+   "year": "Practice",
+   "q": "A mild expression replacing a harsh one is ___.",
+   "opts": [
+    "A. sarcasm",
+    "B. satire",
+    "C. paradox",
+    "D. euphemism"
+   ],
+   "ans": "D",
+   "exp": "For example, 'passed away'."
+  },
+  {
+   "year": "Practice",
+   "q": "A line that runs into the next without pause is ___.",
+   "opts": [
+    "A. refrain",
+    "B. enjambment",
+    "C. stanza",
+    "D. caesura"
+   ],
+   "ans": "B",
+   "exp": "A caesura is a pause within a line."
+  }
+ ],
+ "geography": [
+  {
+   "year": "Practice",
+   "q": "The imaginary line at 0 degrees latitude is the ___.",
+   "opts": [
+    "A. Tropic of Cancer",
+    "B. Arctic Circle",
+    "C. Equator",
+    "D. Prime Meridian"
+   ],
+   "ans": "C",
+   "exp": "The Prime Meridian is 0 degrees longitude."
+  },
+  {
+   "year": "Practice",
+   "q": "The Earth rotates once in about ___.",
+   "opts": [
+    "A. 12 hours",
+    "B. 24 hours",
+    "C. 30 days",
+    "D. 365 days"
+   ],
+   "ans": "B",
+   "exp": "Rotation causes day and night."
+  },
+  {
+   "year": "Practice",
+   "q": "Nigeria's two largest rivers meet at ___.",
+   "opts": [
+    "A. Lokoja",
+    "B. Jebba",
+    "C. Onitsha",
+    "D. Makurdi"
+   ],
+   "ans": "A",
+   "exp": "The Niger and Benue meet there."
+  },
+  {
+   "year": "Practice",
+   "q": "Rocks formed from cooled magma are ___.",
+   "opts": [
+    "A. metamorphic",
+    "B. organic",
+    "C. igneous",
+    "D. sedimentary"
+   ],
+   "ans": "C",
+   "exp": "Granite and basalt are examples."
+  },
+  {
+   "year": "Practice",
+   "q": "The instrument that measures rainfall is the ___.",
+   "opts": [
+    "A. rain gauge",
+    "B. barometer",
+    "C. anemometer",
+    "D. hygrometer"
+   ],
+   "ans": "A",
+   "exp": "A barometer measures pressure."
+  },
+  {
+   "year": "Practice",
+   "q": "Lines joining places of equal height are ___.",
+   "opts": [
+    "A. isohyets",
+    "B. contours",
+    "C. isotherms",
+    "D. isobars"
+   ],
+   "ans": "B",
+   "exp": "Isobars join equal pressure."
+  },
+  {
+   "year": "Practice",
+   "q": "The dry dusty wind over West Africa in December is the ___.",
+   "opts": [
+    "A. Sirocco",
+    "B. Chinook",
+    "C. Monsoon",
+    "D. Harmattan"
+   ],
+   "ans": "D",
+   "exp": "It blows from the Sahara."
+  },
+  {
+   "year": "Practice",
+   "q": "On a 1:50,000 map, 2 cm represents ___.",
+   "opts": [
+    "A. 100 km",
+    "B. 500 m",
+    "C. 10 km",
+    "D. 1 km"
+   ],
+   "ans": "D",
+   "exp": "2 x 50,000 cm = 1 km."
+  },
+  {
+   "year": "Practice",
+   "q": "The layer of the atmosphere where weather occurs is the ___.",
+   "opts": [
+    "A. mesosphere",
+    "B. troposphere",
+    "C. thermosphere",
+    "D. stratosphere"
+   ],
+   "ans": "B",
+   "exp": "It is nearest the ground."
+  },
+  {
+   "year": "Practice",
+   "q": "The largest ocean is the ___.",
+   "opts": [
+    "A. Arctic",
+    "B. Indian",
+    "C. Atlantic",
+    "D. Pacific"
+   ],
+   "ans": "D",
+   "exp": "It covers more area than any other."
+  },
+  {
+   "year": "Practice",
+   "q": "The breaking of rocks in place is ___.",
+   "opts": [
+    "A. erosion",
+    "B. transportation",
+    "C. deposition",
+    "D. weathering"
+   ],
+   "ans": "D",
+   "exp": "Erosion involves removal."
+  },
+  {
+   "year": "Practice",
+   "q": "The vegetation of far northern Nigeria is mainly ___.",
+   "opts": [
+    "A. mangrove",
+    "B. tundra",
+    "C. savanna",
+    "D. rainforest"
+   ],
+   "ans": "C",
+   "exp": "Rainfall there is low and seasonal."
+  }
+ ],
+ "commerce": [
+  {
+   "year": "Practice",
+   "q": "Commerce includes trade and ___.",
+   "opts": [
+    "A. mining",
+    "B. farming",
+    "C. manufacturing",
+    "D. aids to trade"
+   ],
+   "ans": "D",
+   "exp": "Aids include banking, transport and insurance."
+  },
+  {
+   "year": "Practice",
+   "q": "Buying in bulk and selling to retailers is done by the ___.",
+   "opts": [
+    "A. manufacturer",
+    "B. consumer",
+    "C. hawker",
+    "D. wholesaler"
+   ],
+   "ans": "D",
+   "exp": "The wholesaler breaks bulk."
+  },
+  {
+   "year": "Practice",
+   "q": "Insurance mainly helps businesses to ___.",
+   "opts": [
+    "A. advertise",
+    "B. manage risk",
+    "C. set prices",
+    "D. store goods"
+   ],
+   "ans": "B",
+   "exp": "Losses are shared through premiums."
+  },
+  {
+   "year": "Practice",
+   "q": "A business owned by one person is a ___.",
+   "opts": [
+    "A. sole proprietorship",
+    "B. cooperative",
+    "C. partnership",
+    "D. public company"
+   ],
+   "ans": "A",
+   "exp": "One owner takes the profit and risk."
+  },
+  {
+   "year": "Practice",
+   "q": "Goods bought from another country are ___.",
+   "opts": [
+    "A. imports",
+    "B. tariffs",
+    "C. re-exports",
+    "D. exports"
+   ],
+   "ans": "A",
+   "exp": "Exports are sold abroad."
+  },
+  {
+   "year": "Practice",
+   "q": "A tax on imported goods is a ___.",
+   "opts": [
+    "A. premium",
+    "B. tariff",
+    "C. discount",
+    "D. dividend"
+   ],
+   "ans": "B",
+   "exp": "It is also called import duty."
+  },
+  {
+   "year": "Practice",
+   "q": "The reward to shareholders from profit is a ___.",
+   "opts": [
+    "A. rent",
+    "B. wage",
+    "C. dividend",
+    "D. commission"
+   ],
+   "ans": "C",
+   "exp": "Companies pay dividends."
+  },
+  {
+   "year": "Practice",
+   "q": "A document listing goods sold and amounts due is an ___.",
+   "opts": [
+    "A. agenda",
+    "B. invoice",
+    "C. indent",
+    "D. affidavit"
+   ],
+   "ans": "B",
+   "exp": "The seller sends it to the buyer."
+  },
+  {
+   "year": "Practice",
+   "q": "Keeping goods until needed is ___.",
+   "opts": [
+    "A. advertising",
+    "B. warehousing",
+    "C. banking",
+    "D. transport"
+   ],
+   "ans": "B",
+   "exp": "It creates time utility."
+  },
+  {
+   "year": "Practice",
+   "q": "Making products known to the public is ___.",
+   "opts": [
+    "A. advertising",
+    "B. warehousing",
+    "C. accounting",
+    "D. insurance"
+   ],
+   "ans": "A",
+   "exp": "It informs and persuades buyers."
+  },
+  {
+   "year": "Practice",
+   "q": "A reduction for buying in large quantity is a ___.",
+   "opts": [
+    "A. premium",
+    "B. interest",
+    "C. levy",
+    "D. trade discount"
+   ],
+   "ans": "D",
+   "exp": "It lowers the list price."
+  },
+  {
+   "year": "Practice",
+   "q": "Members who own and control a society for mutual benefit form a ___.",
+   "opts": [
+    "A. franchise",
+    "B. cooperative",
+    "C. holding company",
+    "D. monopoly"
+   ],
+   "ans": "B",
+   "exp": "Members share control."
+  }
+ ],
+ "accounting": [
+  {
+   "year": "Practice",
+   "q": "The accounting equation is Assets = ___.",
+   "opts": [
+    "A. Liabilities - Capital",
+    "B. Capital - Liabilities",
+    "C. Liabilities + Capital",
+    "D. Income + Expenses"
+   ],
+   "ans": "C",
+   "exp": "Resources equal the claims on them."
+  },
+  {
+   "year": "Practice",
+   "q": "An increase in an asset is recorded as a ___.",
+   "opts": [
+    "A. liability",
+    "B. debit",
+    "C. credit",
+    "D. reserve"
+   ],
+   "ans": "B",
+   "exp": "Assets have debit balances."
+  },
+  {
+   "year": "Practice",
+   "q": "The book of first entry for credit sales is the ___.",
+   "opts": [
+    "A. purchases day book",
+    "B. ledger",
+    "C. sales day book",
+    "D. cash book"
+   ],
+   "ans": "C",
+   "exp": "Cash sales go in the cash book."
+  },
+  {
+   "year": "Practice",
+   "q": "A trial balance tests the ___.",
+   "opts": [
+    "A. equality of debits and credits",
+    "B. value of stock only",
+    "C. amount of profit",
+    "D. bank balance only"
+   ],
+   "ans": "A",
+   "exp": "It cannot detect every error."
+  },
+  {
+   "year": "Practice",
+   "q": "Sales less cost of goods sold is ___.",
+   "opts": [
+    "A. gross profit",
+    "B. capital",
+    "C. turnover",
+    "D. net profit"
+   ],
+   "ans": "A",
+   "exp": "Expenses are deducted afterwards."
+  },
+  {
+   "year": "Practice",
+   "q": "Gross profit less expenses is ___.",
+   "opts": [
+    "A. working capital",
+    "B. cost of sales",
+    "C. drawings",
+    "D. net profit"
+   ],
+   "ans": "D",
+   "exp": "Also add any other income."
+  },
+  {
+   "year": "Practice",
+   "q": "Cash taken by the owner for private use is ___.",
+   "opts": [
+    "A. discount",
+    "B. dividend",
+    "C. wages",
+    "D. drawings"
+   ],
+   "ans": "D",
+   "exp": "It reduces capital."
+  },
+  {
+   "year": "Practice",
+   "q": "Current assets less current liabilities is ___.",
+   "opts": [
+    "A. fixed capital",
+    "B. working capital",
+    "C. net profit",
+    "D. loan capital"
+   ],
+   "ans": "B",
+   "exp": "It funds daily operations."
+  },
+  {
+   "year": "Practice",
+   "q": "The fall in value of a fixed asset over time is ___.",
+   "opts": [
+    "A. depreciation",
+    "B. accrual",
+    "C. appreciation",
+    "D. provision for tax"
+   ],
+   "ans": "A",
+   "exp": "Wear, age and use cause it."
+  },
+  {
+   "year": "Practice",
+   "q": "People who owe the business are its ___.",
+   "opts": [
+    "A. creditors",
+    "B. owners",
+    "C. auditors",
+    "D. debtors"
+   ],
+   "ans": "D",
+   "exp": "The business owes creditors."
+  },
+  {
+   "year": "Practice",
+   "q": "Assets 500,000 and liabilities 200,000 give capital of ___.",
+   "opts": [
+    "A. 200,000",
+    "B. 700,000",
+    "C. 500,000",
+    "D. 300,000"
+   ],
+   "ans": "D",
+   "exp": "500,000 - 200,000."
+  },
+  {
+   "year": "Practice",
+   "q": "A bank reconciliation compares the cash book with the ___.",
+   "opts": [
+    "A. trial balance",
+    "B. journal",
+    "C. bank statement",
+    "D. sales ledger"
+   ],
+   "ans": "C",
+   "exp": "It explains the differences."
+  }
+ ],
+ "crs": [
+  {
+   "year": "Practice",
+   "q": "God created the world in how many days before resting?",
+   "opts": [
+    "A. Ten",
+    "B. Five",
+    "C. Six",
+    "D. Seven"
+   ],
+   "ans": "C",
+   "exp": "Genesis records rest on the seventh day."
+  },
+  {
+   "year": "Practice",
+   "q": "Who built the ark?",
+   "opts": [
+    "A. Lot",
+    "B. Noah",
+    "C. Moses",
+    "D. Abraham"
+   ],
+   "ans": "B",
+   "exp": "Genesis 6."
+  },
+  {
+   "year": "Practice",
+   "q": "Who led the Israelites out of Egypt?",
+   "opts": [
+    "A. Moses",
+    "B. Joshua",
+    "C. Joseph",
+    "D. David"
+   ],
+   "ans": "A",
+   "exp": "The book of Exodus."
+  },
+  {
+   "year": "Practice",
+   "q": "The Ten Commandments were given on Mount ___.",
+   "opts": [
+    "A. Zion",
+    "B. Nebo",
+    "C. Carmel",
+    "D. Sinai"
+   ],
+   "ans": "D",
+   "exp": "Exodus 19 and 20."
+  },
+  {
+   "year": "Practice",
+   "q": "Who killed Goliath?",
+   "opts": [
+    "A. Samson",
+    "B. David",
+    "C. Jonathan",
+    "D. Saul"
+   ],
+   "ans": "B",
+   "exp": "1 Samuel 17."
+  },
+  {
+   "year": "Practice",
+   "q": "Who was thrown into the lions' den?",
+   "opts": [
+    "A. Jeremiah",
+    "B. Jonah",
+    "C. Daniel",
+    "D. Elijah"
+   ],
+   "ans": "C",
+   "exp": "Daniel 6."
+  },
+  {
+   "year": "Practice",
+   "q": "Jesus was born in ___.",
+   "opts": [
+    "A. Nazareth",
+    "B. Capernaum",
+    "C. Bethlehem",
+    "D. Jerusalem"
+   ],
+   "ans": "C",
+   "exp": "Matthew 2 and Luke 2."
+  },
+  {
+   "year": "Practice",
+   "q": "Who baptised Jesus?",
+   "opts": [
+    "A. Andrew",
+    "B. Paul",
+    "C. Peter",
+    "D. John the Baptist"
+   ],
+   "ans": "D",
+   "exp": "Matthew 3."
+  },
+  {
+   "year": "Practice",
+   "q": "Who denied Jesus three times?",
+   "opts": [
+    "A. Thomas",
+    "B. Judas",
+    "C. Peter",
+    "D. John"
+   ],
+   "ans": "C",
+   "exp": "Luke 22."
+  },
+  {
+   "year": "Practice",
+   "q": "The Holy Spirit came on the disciples at ___.",
+   "opts": [
+    "A. Tabernacles",
+    "B. Pentecost",
+    "C. Passover",
+    "D. Purim"
+   ],
+   "ans": "B",
+   "exp": "Acts 2."
+  },
+  {
+   "year": "Practice",
+   "q": "Saul was converted on the road to ___.",
+   "opts": [
+    "A. Emmaus",
+    "B. Antioch",
+    "C. Jericho",
+    "D. Damascus"
+   ],
+   "ans": "D",
+   "exp": "Acts 9."
+  },
+  {
+   "year": "Practice",
+   "q": "The first Christian martyr in Acts was ___.",
+   "opts": [
+    "A. Philip",
+    "B. James",
+    "C. Barnabas",
+    "D. Stephen"
+   ],
+   "ans": "D",
+   "exp": "Acts 7."
+  }
+ ],
+ "mathematics": [
+  {
+   "year": "Practice",
+   "q": "Solve 3x + 5 = 20.",
+   "opts": [
+    "A. 6",
+    "B. 4",
+    "C. 8",
+    "D. 5"
+   ],
+   "ans": "D",
+   "exp": "3x = 15, so x = 5."
+  },
+  {
+   "year": "Practice",
+   "q": "Solve 4x + 7 = 35.",
+   "opts": [
+    "A. 7",
+    "B. 8",
+    "C. 10",
+    "D. 6"
+   ],
+   "ans": "A",
+   "exp": "4x = 28, so x = 7."
+  },
+  {
+   "year": "Practice",
+   "q": "Solve 5x + 8 = 48.",
+   "opts": [
+    "A. 8",
+    "B. 7",
+    "C. 11",
+    "D. 9"
+   ],
+   "ans": "A",
+   "exp": "5x = 40, so x = 8."
+  },
+  {
+   "year": "Practice",
+   "q": "What is 15% of 200?",
+   "opts": [
+    "A. 30",
+    "B. 60",
+    "C. 27",
+    "D. 35"
+   ],
+   "ans": "A",
+   "exp": "15/100 x 200 = 30."
+  },
+  {
+   "year": "Practice",
+   "q": "What is 35% of 60?",
+   "opts": [
+    "A. 42",
+    "B. 18",
+    "C. 26",
+    "D. 21"
+   ],
+   "ans": "D",
+   "exp": "35/100 x 60 = 21."
+  },
+  {
+   "year": "Practice",
+   "q": "What is 12% of 250?",
+   "opts": [
+    "A. 35",
+    "B. 60",
+    "C. 27",
+    "D. 30"
+   ],
+   "ans": "D",
+   "exp": "12/100 x 250 = 30."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the mean of 4, 8, 9, 11.",
+   "opts": [
+    "A. 7",
+    "B. 9",
+    "C. 8",
+    "D. 10"
+   ],
+   "ans": "C",
+   "exp": "The sum is 32; divide by 4."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the mean of 12, 15, 18, 23.",
+   "opts": [
+    "A. 19",
+    "B. 18",
+    "C. 16",
+    "D. 17"
+   ],
+   "ans": "D",
+   "exp": "The sum is 68; divide by 4."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the mean of 7, 7, 10, 16.",
+   "opts": [
+    "A. 10",
+    "B. 11",
+    "C. 9",
+    "D. 12"
+   ],
+   "ans": "A",
+   "exp": "The sum is 40; divide by 4."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the roots of x^2 - 5x + 6 = 0.",
+   "opts": [
+    "A. -2 and -3",
+    "B. 2 and 3",
+    "C. 3 and 4",
+    "D. 2 and -3"
+   ],
+   "ans": "B",
+   "exp": "It factorises as (x - 2)(x - 3) = 0."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the roots of x^2 - 9x + 20 = 0.",
+   "opts": [
+    "A. 4 and -5",
+    "B. 4 and 5",
+    "C. 5 and 6",
+    "D. -4 and -5"
+   ],
+   "ans": "B",
+   "exp": "It factorises as (x - 4)(x - 5) = 0."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the roots of x^2 - 7x + 6 = 0.",
+   "opts": [
+    "A. 1 and 6",
+    "B. 1 and -6",
+    "C. 2 and 7",
+    "D. -1 and -6"
+   ],
+   "ans": "A",
+   "exp": "It factorises as (x - 1)(x - 6) = 0."
+  },
+  {
+   "year": "Practice",
+   "q": "A right-angled triangle has shorter sides 3 cm and 4 cm. Find the hypotenuse.",
+   "opts": [
+    "A. 7 cm",
+    "B. 8 cm",
+    "C. 4 cm",
+    "D. 5 cm"
+   ],
+   "ans": "D",
+   "exp": "The square root of 9 + 16 is 5."
+  },
+  {
+   "year": "Practice",
+   "q": "A right-angled triangle has shorter sides 5 cm and 12 cm. Find the hypotenuse.",
+   "opts": [
+    "A. 12 cm",
+    "B. 17 cm",
+    "C. 16 cm",
+    "D. 13 cm"
+   ],
+   "ans": "D",
+   "exp": "The square root of 25 + 144 is 13."
+  },
+  {
+   "year": "Practice",
+   "q": "A right-angled triangle has shorter sides 8 cm and 15 cm. Find the hypotenuse.",
+   "opts": [
+    "A. 23 cm",
+    "B. 20 cm",
+    "C. 17 cm",
+    "D. 16 cm"
+   ],
+   "ans": "C",
+   "exp": "The square root of 64 + 225 is 17."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the simple interest on N5,000 at 4% a year for 3 years.",
+   "opts": [
+    "A. N300",
+    "B. N1,200",
+    "C. N5,600",
+    "D. N600"
+   ],
+   "ans": "D",
+   "exp": "I = PRT/100 = N600."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the simple interest on N20,000 at 5% a year for 2 years.",
+   "opts": [
+    "A. N4,000",
+    "B. N2,000",
+    "C. N1,000",
+    "D. N22,000"
+   ],
+   "ans": "B",
+   "exp": "I = PRT/100 = N2,000."
+  },
+  {
+   "year": "Practice",
+   "q": "Convert 60 degrees to radians.",
+   "opts": [
+    "A. π/9",
+    "B. π/6",
+    "C. π/3",
+    "D. 2π/3"
+   ],
+   "ans": "C",
+   "exp": "Multiply by π/180."
+  },
+  {
+   "year": "Practice",
+   "q": "Convert 120 degrees to radians.",
+   "opts": [
+    "A. 4π/3",
+    "B. 2π/9",
+    "C. 2π/3",
+    "D. π/3"
+   ],
+   "ans": "C",
+   "exp": "Multiply by π/180."
+  },
+  {
+   "year": "Practice",
+   "q": "Convert 150 degrees to radians.",
+   "opts": [
+    "A. 5π/3",
+    "B. 5π/12",
+    "C. 5π/6",
+    "D. 5π/18"
+   ],
+   "ans": "C",
+   "exp": "Multiply by π/180."
+  },
+  {
+   "year": "Practice",
+   "q": "Simplify 2^3 x 2^4.",
+   "opts": [
+    "A. 2^7",
+    "B. 2^1",
+    "C. 2^12",
+    "D. 4^7"
+   ],
+   "ans": "A",
+   "exp": "Add the powers when the bases are the same."
+  },
+  {
+   "year": "Practice",
+   "q": "Simplify 3^2 x 3^3.",
+   "opts": [
+    "A. 9^5",
+    "B. 3^1",
+    "C. 3^5",
+    "D. 3^6"
+   ],
+   "ans": "C",
+   "exp": "Add the powers when the bases are the same."
+  },
+  {
+   "year": "Practice",
+   "q": "A bag has 3 red and 5 blue balls. Find the probability of picking red.",
+   "opts": [
+    "A. 3/5",
+    "B. 3/8",
+    "C. 1/3",
+    "D. 5/8"
+   ],
+   "ans": "B",
+   "exp": "3 of the 8 balls are red."
+  },
+  {
+   "year": "Practice",
+   "q": "A bag has 4 red and 6 blue balls. Find the probability of picking red.",
+   "opts": [
+    "A. 1/4",
+    "B. 2/3",
+    "C. 3/5",
+    "D. 2/5"
+   ],
+   "ans": "D",
+   "exp": "4 of the 10 balls are red."
+  }
+ ]
 };;
 
 
@@ -1925,7 +3341,7 @@ function clearCBTState() {
    LEGACY PRACTICE MODE (non-CBT)
    Preserved from original code
 ────────────────────────────────────────── */
-const YEARS = [2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014];
+const YEARS = []; // original practice questions, not dated past papers
 let currentSubject = 'english';
 let currentYear    = 'all';
 let score          = 0;
