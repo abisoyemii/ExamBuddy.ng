@@ -101,7 +101,7 @@
         <div class="footer__col">
           <h5>Resources</h5>
           <ul>
-            <li><a href="/study-resources/">Free Downloads</a></li>
+            <li><a href="/study-resources/">Study Resources</a></li>
             <li><a href="/past-questions/">Past Questions</a></li>
             <li><a href="/pq-waec/">WAEC Past Questions</a></li>
             <li><a href="/pq-jamb/">JAMB Past Questions</a></li>
