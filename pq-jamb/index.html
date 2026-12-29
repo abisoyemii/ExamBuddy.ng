@@ -123,6 +123,15 @@ body.cbt-result .quiz-shell { display: none !important; }
 body.cbt-result .cbt-exam-wrap { display: none !important; }
 body.cbt-result .cbt-result-wrap { display: block !important; }
 body.cbt-result .breadcrumb { display: none; }
+body.cbt-active #nav-root, body.cbt-active #footer-root, body.cbt-active .page-hero { display: none; }
+body.cbt-result .page-hero { display: none; }
+body.cbt-active #quizSection, body.cbt-result #quizSection { display: none; }
+body.cbt-active { padding-top: 0 !important; }
+@media (max-width: 600px) {
+  body .cbt-exam-header { padding: 0 12px; gap: 8px; }
+  body .cbt-exam-header .eh-logo { display: none; }
+  body .cbt-submit-btn { white-space: nowrap; }
+}
 
 /* ── PRE-EXAM SETUP CARD (sits inside the normal section layout) ── */
 .cbt-setup-card {
@@ -530,7 +539,7 @@ body.cbt-result .breadcrumb { display: none; }
 }
 </style>
 
-<section class="section">
+<section class="section" id="quizSection">
   <div class="container">
     <div class="quiz-shell">
       <div class="quiz-sidebar">
@@ -548,10 +557,6 @@ body.cbt-result .breadcrumb { display: none; }
           <button class="filter-btn" data-subject="commerce">Commerce</button>
           <button class="filter-btn" data-subject="accounting">Accounting</button>
           <button class="filter-btn" data-subject="crs">CRS / IRS</button>
-        </div>
-        <div class="sidebar-section">
-          <h4>Year</h4>
-          <div class="year-grid" id="yearGrid"></div>
         </div>
         <!-- ══ EXAMINER CONTROLS ══ -->
         <div class="sidebar-section" style="background:#F0FDF4;border-radius:12px;margin:8px;">
@@ -572,24 +577,6 @@ body.cbt-result .breadcrumb { display: none; }
               <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" value="accounting"> Accounting</label>
               <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" value="crs"> CRS / IRS</label>
             </div>
-          </div>
-          <div style="margin-bottom:10px;">
-            <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Year Filter for CBT</label>
-            <select id="cbtYearFilter" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
-              <option value="all">All Years (2014–2025)</option>
-              <option value="2025">2025 Only</option>
-              <option value="2024">2024 Only</option>
-              <option value="2023">2023 Only</option>
-              <option value="2022">2022 Only</option>
-              <option value="2021">2021 Only</option>
-              <option value="2020">2020 Only</option>
-              <option value="2019">2019 Only</option>
-              <option value="2018">2018 Only</option>
-              <option value="2017">2017 Only</option>
-              <option value="2016">2016 Only</option>
-              <option value="2015">2015 Only</option>
-              <option value="2014">2014 Only</option>
-            </select>
           </div>
           <div style="margin-bottom:10px;">
             <label style="font-size:.78rem;font-weight:700;color:#334155;display:block;margin-bottom:4px;">Questions per Subject</label>
@@ -616,7 +603,7 @@ body.cbt-result .breadcrumb { display: none; }
             <select id="cbtOrder" style="width:100%;padding:7px 10px;border:2px solid #E2E8F0;border-radius:8px;font-family:inherit;font-size:.85rem;font-weight:600;color:#0A2463;background:#fff;">
               <option value="random" selected>Random (Shuffle)</option>
               <option value="bysubject">By Subject</option>
-              <option value="byyear">By Year</option>
+              
             </select>
           </div>
         </div>
@@ -641,13 +628,12 @@ body.cbt-result .breadcrumb { display: none; }
         <div class="cbt-setup-card">
           <div style="font-size:3rem;margin-bottom:12px;"></div>
           <h2>JAMB CBT Exam Mode</h2>
-          <p>Select subjects in the <strong>Examiner Controls</strong> panel, configure year, duration, and question order — then click <strong>Start CBT Exam</strong>.</p>
+          <p>Select subjects in the <strong>Examiner Controls</strong> panel, set the duration and question order — then click <strong>Start CBT Exam</strong>.</p>
           <div class="cbt-setup-info">
             <div class="cbt-info-badge"><strong>Configurable</strong> Timer</div>
             <div class="cbt-info-badge"><strong>12</strong> Subjects</div>
             <div class="cbt-info-badge">Auto-saved answers</div>
             <div class="cbt-info-badge">Instant results</div>
-            <div class="cbt-info-badge"><strong>2014–2025</strong></div>
             <div class="cbt-info-badge">Examiner Controls</div>
           </div>
           <p style="font-size:.88rem;color:#94A3B8;">Use the green examiner panel on the left to customise your exam before starting.</p>
@@ -692,11 +678,12 @@ body.cbt-result .breadcrumb { display: none; }
       </div>
 
       <div class="cbt-q-nav-row">
-        <button class="cbt-nav-btn" id="cbtPrevBtn" onclick="window.CBTEngine.prevQuestion()">&#8592; Prev</button>
-        <button class="cbt-nav-btn" id="cbtNextBtn" onclick="window.CBTEngine.nextQuestion()">Next &#8594;</button>
+        <button class="cbt-nav-btn" id="cbtPrevBtn" onclick="cbtNavigate(-1)">&#8592; Prev</button>
+        <button class="cbt-nav-btn" id="cbtNextBtn" onclick="cbtNavigate(1)">Next &#8594;</button>
+        <button class="cbt-nav-btn review-btn" id="cbtMarkBtn" onclick="cbtToggleReview()">Mark for Review</button>
         <span class="cbt-q-info" id="cbtQInfo">Question 1 of 40</span>
       </div>
-      <div id="cbtQuestionContainer"></div>
+      <div id="cbtQuestionArea"></div>
     </div>
 
     <!-- Sidebar panel -->
@@ -718,7 +705,7 @@ body.cbt-result .breadcrumb { display: none; }
         <div class="cbt-palette-title">Jump to Question</div>
         <div class="cbt-jump-row">
           <input class="cbt-jump-input" type="number" id="cbtJumpInput" min="1" placeholder="e.g. 15" />
-          <button class="cbt-jump-go" onclick="const val=parseInt(document.getElementById('cbtJumpInput').value)-1; window.CBTEngine.goToQuestion(val); document.getElementById('cbtJumpInput').value='';">Go</button>
+          <button class="cbt-jump-go" onclick="cbtJump()">Go</button>
         </div>
       </div>
 
@@ -5148,49 +5135,48 @@ const CBT = {
    LAUNCH CBT
    Called when user clicks "Start CBT Exam"
 ────────────────────────────────────────── */
-async function launchCBT() {
-  try {
-    // ── Read examiner controls ──
-    const checkedBoxes = document.querySelectorAll('#cbtSubjectChecks input[type=checkbox]:checked');
-    const selectedSubjects = [...checkedBoxes].map(cb => cb.value);
-    const yearFilter = document.getElementById('cbtYearFilter').value;
-    const qPerSub   = parseInt(document.getElementById('cbtQperSub').value, 10) || 10;
-    const durationMins = parseInt(document.getElementById('cbtDuration').value, 10) || 120;
-    const order     = document.getElementById('cbtOrder').value;
-
-    if (!selectedSubjects.length) {
-      alert('Please select at least one subject in the Examiner Controls panel.');
-      return;
-    }
-
-    // Initialize CBT engine
-    await window.CBTEngine.init('JAMB');
-
-    // Launch exam with configuration
-    const questions = await window.CBTEngine.launch({
-      exam: 'JAMB',
-      subjects: selectedSubjects,
-      count: selectedSubjects.length * qPerSub,
-      year: yearFilter !== 'all' ? parseInt(yearFilter, 10) : undefined,
-      duration: durationMins
-    });
-
-    // Enter exam mode
-    document.body.classList.add('cbt-active');
-    document.body.classList.remove('cbt-result');
-
-    document.getElementById('cbtStatTot').textContent = questions.length;
-    document.getElementById('cbtModalTot').textContent = questions.length;
-
-    window.CBTEngine.updatePalette();
-    window.CBTEngine.renderQuestion(0);
-    window.CBTEngine.startTimer();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-
-  } catch (error) {
-    alert('Failed to start exam: ' + error.message);
-    console.error('CBT launch error:', error);
+function shuffle(list) {
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
   }
+  return list;
+}
+
+function launchCBT() {
+  const subjects = [...document.querySelectorAll('#cbtSubjectChecks input:checked')].map(cb => cb.value);
+  if (!subjects.length) {
+    alert('Please select at least one subject in the Examiner Controls panel.');
+    return;
+  }
+  const perSubject = parseInt(document.getElementById('cbtQperSub').value, 10) || 10;
+  let questions = [];
+  subjects.forEach(key => {
+    shuffle([...(JAMB_DATA[key] || [])]).slice(0, perSubject).forEach(q => {
+      questions.push(Object.assign({ subjectKey: key, subjectName: CBT.SUBJECT_NAMES[key] }, q));
+    });
+  });
+  if (document.getElementById('cbtOrder').value === 'random') shuffle(questions);
+
+  CBT.questions = questions;
+  CBT.DURATION_SECS = (parseInt(document.getElementById('cbtDuration').value, 10) || 120) * 60;
+  beginExam({}, {}, 0, CBT.DURATION_SECS);
+}
+
+function beginExam(answers, reviewed, current, seconds) {
+  CBT.answers = answers;
+  CBT.reviewed = reviewed;
+  CBT.current = current;
+  CBT.timerSecs = seconds;
+  CBT.submitted = false;
+  document.getElementById('cbtStatTot').textContent = CBT.questions.length;
+  document.body.classList.remove('cbt-result');
+  document.body.classList.add('cbt-active');
+  buildPalette();
+  renderCBTQuestion();
+  saveCBTState();
+  startTimer();
+  window.scrollTo({ top: 0 });
 }
 
 /* ──────────────────────────────────────────
@@ -5343,7 +5329,6 @@ function updateStats() {
   document.getElementById('cbtStatAns').textContent = answered;
   document.getElementById('cbtStatUns').textContent = tot - answered;
   document.getElementById('cbtStatRev').textContent = reviewed;
-  document.getElementById('cbtModalAnsCount').textContent = answered;
 }
 
 /* ──────────────────────────────────────────
@@ -5377,11 +5362,8 @@ function renderTimer() {
 }
 
 function autoSubmit() {
-  // Show time-out modal instead of confirm modal
-  document.getElementById('cbtModalTitle').textContent = 'Time is Up!';
-  document.getElementById('cbtModalMsg').innerHTML = 'Your 45-minute exam time has ended. Your answers have been saved and will now be submitted automatically.';
-  document.getElementById('cbtModalConfirm').textContent = 'See Results';
-  document.getElementById('cbtModal').classList.add('open');
+  finalSubmit();
+  alert('Time is up. Your answers have been submitted.');
 }
 
 /* ──────────────────────────────────────────
@@ -5412,74 +5394,41 @@ function finalSubmit() {
     submitBtn.textContent = 'Submitting...';
   }
 
-  window.CBTEngine.submitExam().then(function(results) {
-    clearCBTState();
-    if (submitBtn) {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit Now';
-    }
-    showResults(results);
-  }).catch(function(error) {
-    if (submitBtn) {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit Now';
-    }
-    alert('Submission failed: ' + (error?.message || 'Please try again.'));
-    console.error(error);
-  });
+  CBT.submitted = true;
+  clearCBTState();
+  if (submitBtn) {
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit Now';
+  }
+  showResults();
 }
 
 /* ──────────────────────────────────────────
    RESULTS
 ────────────────────────────────────────── */
-function showResults(results) {
+function showResults() {
   document.body.classList.remove('cbt-active');
   document.body.classList.add('cbt-result');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 
-  const outcome = results || {};
-  let pct, correct, wrong, skipped, total, subjectMap, timeTaken;
-
-  if (results) {
-    pct = outcome.pct;
-    correct = outcome.correct;
-    wrong = outcome.wrong;
-    skipped = outcome.skipped;
-    total = outcome.total;
-    timeTaken = outcome.timeTaken || `${Math.floor((CBT.DURATION_SECS - CBT.timerSecs) / 60)}m ${String((CBT.DURATION_SECS - CBT.timerSecs) % 60).padStart(2, '0')}s`;
-    subjectMap = outcome.subjects || {};
-  } else {
-    const qs      = CBT.questions;
-    const answers = CBT.answers;
-    correct   = 0;
-    wrong     = 0;
-    skipped   = 0;
-
-    subjectMap = {};
-    qs.forEach((q, i) => {
-      if (!subjectMap[q.subjectKey]) {
-        subjectMap[q.subjectKey] = { name: q.subjectName, total: 0, correct: 0 };
-      }
-      subjectMap[q.subjectKey].total++;
-      const given = answers[q.id] || answers[i];
-      const correctAnswer = q.ans || q.answer;
-      if (!given) { skipped++; }
-      else if (given === correctAnswer) { correct++; subjectMap[q.subjectKey].correct++; }
-      else { wrong++; }
-    });
-
-    total  = qs.length;
-    pct    = Math.round((correct / total) * 100);
-    timeTaken = `${Math.floor((CBT.DURATION_SECS - CBT.timerSecs) / 60)}m ${String((CBT.DURATION_SECS - CBT.timerSecs) % 60).padStart(2, '0')}s`;
-
-    const _resultObj = { pct, correct, wrong, skipped, total, timeTaken, subjects: subjectMap };
-    if (typeof ebSaveResult === 'function') {
-      ebSaveResult('JAMB', _resultObj);
-    }
+  const qs = CBT.questions;
+  const answers = CBT.answers;
+  const subjectMap = {};
+  let correct = 0, wrong = 0, skipped = 0;
+  qs.forEach((q, i) => {
+    if (!subjectMap[q.subjectKey]) subjectMap[q.subjectKey] = { name: q.subjectName, total: 0, correct: 0 };
+    subjectMap[q.subjectKey].total++;
+    if (!answers[i]) skipped++;
+    else if (answers[i] === q.ans) { correct++; subjectMap[q.subjectKey].correct++; }
+    else wrong++;
+  });
+  const total = qs.length;
+  const pct = Math.round((correct / total) * 100);
+  const used = CBT.DURATION_SECS - Math.max(0, CBT.timerSecs);
+  const timeTaken = `${Math.floor(used / 60)}m ${String(used % 60).padStart(2, '0')}s`;
+  if (typeof ebSaveResult === 'function') {
+    ebSaveResult('JAMB', { pct, correct, wrong, skipped, total, timeTaken, subjects: subjectMap });
   }
-
-  const score  = correct * 2; // JAMB marks: 2 per correct (max 100 for 50 qs, scaled here)
-
 
   // Score ring colour
   const ring = document.getElementById('resultRing');
@@ -5501,7 +5450,6 @@ function showResults(results) {
     <div class="cbt-rs-box rsb-red"><div class="rsb-val">${wrong}</div><div class="rsb-lbl">Wrong Answers</div></div>
     <div class="cbt-rs-box rsb-gold"><div class="rsb-val">${skipped}</div><div class="rsb-lbl">Unanswered</div></div>
     <div class="cbt-rs-box rsb-blue"><div class="rsb-val">${pct}%</div><div class="rsb-lbl">Percentage</div></div>
-    <div class="cbt-rs-box rsb-green"><div class="rsb-val">${score}</div><div class="rsb-lbl">JAMB Score (scaled)</div></div>
   `;
 
   // Per-subject breakdown
@@ -5565,19 +5513,7 @@ function showResults(results) {
    RETAKE / NEW EXAM
 ────────────────────────────────────────── */
 function cbtRetake() {
-  document.body.classList.remove('cbt-result');
-  // Re-launch with same questions but reset answers
-  CBT.answers  = {};
-  CBT.reviewed = {};
-  CBT.current  = 0;
-  CBT.timerSecs = CBT.DURATION_SECS;
-  CBT.submitted = false;
-  document.body.classList.add('cbt-active');
-  buildPalette();
-  updateStats();
-  renderCBTQuestion();
-  startTimer();
-  window.scrollTo({ top: 0 });
+  beginExam({}, {}, 0, CBT.DURATION_SECS);
 }
 
 function cbtNewExam() {
@@ -5597,6 +5533,7 @@ function saveCBTState() {
       reviewed  : CBT.reviewed,
       current   : CBT.current,
       timerSecs : CBT.timerSecs,
+      duration  : CBT.DURATION_SECS,
     }));
   } catch(e) { /* storage full or blocked */ }
 }
@@ -5638,14 +5575,6 @@ let currentSubject = 'english';
 let currentYear    = 'all';
 let score          = 0;
 let total          = 0;
-
-function buildYearGrid() {
-  const grid = document.getElementById('yearGrid');
-  grid.innerHTML = `<button class="year-btn active" data-year="all" onclick="setYear('all',this)">All</button>`;
-  YEARS.forEach(y => {
-    grid.innerHTML += `<button class="year-btn" data-year="${y}" onclick="setYear(${y},this)">${y}</button>`;
-  });
-}
 
 function setSubject(sub, el) {
   currentSubject = sub;
@@ -5723,7 +5652,6 @@ function resetScore() {
    INIT
 ────────────────────────────────────────── */
 (function init() {
-  buildYearGrid();
   renderQuestions();
   document.querySelectorAll('.filter-btn').forEach(btn => {
     btn.addEventListener('click', function() {
@@ -5762,31 +5690,15 @@ function resetScore() {
           `You have an exam in progress (${Math.floor(state.timerSecs/60)} minutes remaining). Resume it?`
         );
         if (resume) {
-          CBT.questions  = state.questions;
-          CBT.answers    = state.answers  || {};
-          CBT.reviewed   = state.reviewed || {};
-          CBT.current    = state.current  || 0;
-          CBT.timerSecs  = state.timerSecs;
-          CBT.submitted  = false;
-          document.getElementById('cbtStatTot').textContent    = CBT.questions.length;
-          document.getElementById('cbtModalTot').textContent   = CBT.questions.length;
-          document.body.classList.add('cbt-active');
-          buildPalette();
-          renderCBTQuestion();
-          startTimer();
+          CBT.questions = state.questions;
+          CBT.DURATION_SECS = state.duration || state.timerSecs;
+          beginExam(state.answers || {}, state.reviewed || {}, state.current || 0, state.timerSecs);
         } else {
           localStorage.removeItem(CBT.LS_KEY);
         }
       }
     }
   } catch(e) { /* ignore */ }
-
-  // Listen for backend-connected exam completion events
-  window.addEventListener('cbt:exam-completed', function(event) {
-    if (event && event.detail) {
-      showResults(event.detail);
-    }
-  });
 })();
 
 </script>
@@ -5794,7 +5706,6 @@ function resetScore() {
 <script src="/js/supabase-client.js"></script>
 <script src="/js/supabase-service.js"></script>
 <script src="/js/supabase.js"></script>
-<script src="/js/cbt-engine.js"></script>
 <script src="/js/shared-layout.js"></script>
 <script src="/js/main.js"></script>
 <script src="/js/exam-redirect.js"></script>
