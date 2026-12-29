@@ -72,7 +72,7 @@
         return;
       }
       help.textContent = isIOS
-        ? 'In Safari, tap the Share button (a square with an arrow pointing up). Scroll down, tap "Add to Home Screen", then tap "Add".'
+        ? 'In Safari, tap the Share button (a square with an arrow pointing up). If you do not see it, tap the three dots first. Scroll down, tap "Add to Home Screen", then tap "Add".'
         : 'In Chrome, tap the three dots at the top right, then tap "Add to Home screen" or "Install app".';
       help.style.display = 'block';
       install.style.display = 'none';
