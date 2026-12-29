@@ -31,7 +31,9 @@
   <select id="subject"></select>
   <label for="year">Year (leave empty for any)</label>
   <input id="year" inputmode="numeric" maxlength="4">
-  <button class="btn btn--primary" id="go" type="button" disabled>Show 5 questions</button>
+  <label for="count">How many questions</label>
+  <select id="count"><option>20</option><option>40</option><option>5</option></select>
+  <button class="btn btn--primary" id="go" type="button" disabled>Show questions</button>
   <p id="status" aria-live="polite">Checking your account...</p>
   <div id="out"></div>
   <p><small><a href="https://aloc.com.ng">Powered by ALOC API</a></small></p>
@@ -81,7 +83,7 @@
     $('out').textContent = '';
     say('Fetching...');
     try {
-      var res = await call({ exam: $('exam').value, subject: $('subject').value, year: $('year').value.trim() });
+      var res = await call({ exam: $('exam').value, subject: $('subject').value, year: $('year').value.trim(), count: Number($('count').value) });
       var list = res.data || [];
       list.forEach(function (q, i) {
         var card = add($('out'), 'article');

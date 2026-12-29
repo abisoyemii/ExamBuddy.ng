@@ -37,7 +37,7 @@ Deno.serve(async (req) => {
     const params: Record<string, string> = {
       examType: exam,
       subject: String(body.subject ?? "").slice(0, 60),
-      limit: "5",
+      limit: String(Math.min(Math.max(Number(body.count) || 20, 1), 40)),
       random: "true",
       contentSource: "historical",
     };
