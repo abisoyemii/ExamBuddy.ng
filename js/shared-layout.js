@@ -95,7 +95,7 @@
             <li><a href="/nysc/">NYSC Guide</a></li>
             <li><a href="/neco/">NECO Guide</a></li>
             <li><a href="/ielts/">IELTS Guide</a></li>
-            <li><a href="/cutoff-marks/">Cut off Marks 2026</a></li>
+            <li><a href="/cutoff-marks/">Cut off Marks</a></li>
             <li><a href="/exam-portals/">Exam Portals</a></li>
           </ul>
         </div>
@@ -106,7 +106,7 @@
             <li><a href="/past-questions/">Practice Questions</a></li>
             <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
             <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
-            <li><a href="/cutoff-marks/">Cut off Marks 2026</a></li>
+            <li><a href="/cutoff-marks/">Cut off Marks</a></li>
             <li><a href="/news/">Exam News</a></li>
             <li><a href="/blog/">Blog &amp; Articles</a></li>
             <li><a href="/jamb-past-questions/">JAMB Past Questions</a></li>
@@ -125,7 +125,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <span>© 2026 ExamBuddy Nigeria · Not affiliated with WAEC, JAMB, NYSC, or NECO</span>
+        <span>© 2027 ExamBuddy Nigeria · Not affiliated with WAEC, JAMB, NYSC, or NECO</span>
         <div class="footer__bottom-links">
           <a href="/privacy/">Privacy Policy</a>
           <a href="/disclaimer/">Disclaimer</a>
