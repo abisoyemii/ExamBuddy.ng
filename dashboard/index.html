@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Dashboard – ExamBuddy Nigeria</title>
+  <title>My Dashboard: ExamBuddy Nigeria</title>
   <meta name="description" content="Track your JAMB, WAEC, and NECO CBT practice scores, subject performance, and improvement over time." />
   <link rel="canonical" href="https://www.exambuddy.com.ng/dashboard/" />
   <link rel="icon" href="/images/favicon image.png" />
@@ -306,11 +306,11 @@
         <div class="stat-box__lbl">Exams Taken</div>
       </div>
       <div class="stat-box">
-        <div class="stat-box__num green" id="statBest">—</div>
+        <div class="stat-box__num green" id="statBest"></div>
         <div class="stat-box__lbl">Best Score</div>
       </div>
       <div class="stat-box">
-        <div class="stat-box__num gold" id="statAvg">—</div>
+        <div class="stat-box__num gold" id="statAvg"></div>
         <div class="stat-box__lbl">Average Score</div>
       </div>
       <div class="stat-box">
@@ -464,10 +464,10 @@ async function fetchDashboardHistory(filter = 'all') {
 
 function showDashboardLoading() {
   dashboardLoading = true;
-  document.getElementById('statTotal').textContent = '—';
-  document.getElementById('statBest').textContent = '—';
-  document.getElementById('statAvg').textContent = '—';
-  document.getElementById('statStreak').textContent = '—';
+  document.getElementById('statTotal').textContent = 'N/A';
+  document.getElementById('statBest').textContent = 'N/A';
+  document.getElementById('statAvg').textContent = 'N/A';
+  document.getElementById('statStreak').textContent = 'N/A';
   document.getElementById('subjectPerf').innerHTML = DASHBOARD_LOADING_HTML;
   document.getElementById('streakRow').innerHTML = '';
   document.getElementById('trendChart').innerHTML = '<p style="color:#94A3B8;font-size:.8rem;align-self:center;width:100%;text-align:center;">Loading trend...</p>';
@@ -480,10 +480,10 @@ function hideDashboardLoading() {
 
 function showDashboardError(message) {
   dashboardLoading = false;
-  document.getElementById('statTotal').textContent = '—';
-  document.getElementById('statBest').textContent = '—';
-  document.getElementById('statAvg').textContent = '—';
-  document.getElementById('statStreak').textContent = '—';
+  document.getElementById('statTotal').textContent = 'N/A';
+  document.getElementById('statBest').textContent = 'N/A';
+  document.getElementById('statAvg').textContent = 'N/A';
+  document.getElementById('statStreak').textContent = 'N/A';
   document.getElementById('subjectPerf').innerHTML = `<div class="empty-state" style="padding:20px;grid-column:1/-1;text-align:center;color:#64748B;"><div class="icon"></div><h3>Error Loading Data</h3><p>${message}</p></div>`;
   document.getElementById('streakRow').innerHTML = '';
   document.getElementById('trendChart').innerHTML = '<p style="color:#94A3B8;font-size:.8rem;align-self:center;width:100%;text-align:center;">Unable to load trend data.</p>';
@@ -511,8 +511,8 @@ function renderStats(history) {
   document.getElementById('statTotal').textContent = total;
 
   if (!total) {
-    document.getElementById('statBest').textContent = '—';
-    document.getElementById('statAvg').textContent = '—';
+    document.getElementById('statBest').textContent = 'N/A';
+    document.getElementById('statAvg').textContent = 'N/A';
     document.getElementById('statStreak').textContent = '0';
     return;
   }
@@ -653,7 +653,7 @@ function renderHistory(filtered) {
         <td>${r.wrong}</td>
         <td>${r.skipped}</td>
         <td><span class="score-pill ${cls}">${r.pct}%</span></td>
-        <td>${r.timeTaken || '—'}</td>
+        <td>${r.timeTaken || 'N/A'}</td>
       </tr>
     `;
   }).join('');
@@ -700,7 +700,7 @@ function clearAllHistory() {
   window.showToast && showToast('History cleared.');
 }
 
-// Init — wait for Supabase, then render
+// Init, wait for Supabase, then render
 async function initDashboard() {
   const user = await ebRequireAuth('/login/');
   if (!user) return;

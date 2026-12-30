@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy — Supabase API service layer
+   ExamBuddy, Supabase API service layer
    Routes all backend requests through Supabase functions and tables.
    ============================================================ */
 (function () {

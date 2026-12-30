@@ -84,6 +84,7 @@
   <meta name="apple-mobile-web-app-title" content="ExamBuddy">
   <meta name="theme-color" content="#0A2463">
   <script src="/js/install.js" defer></script>
+  <script src="/js/no-emoji.js" defer></script>
 </head>
 <body>
 <div id="nav-root"></div>
@@ -100,7 +101,7 @@
   <div class="container page-hero__inner">
     <span class="label label--white">JAMB CBT Practice</span>
     <h1>JAMB Practice Questions</h1>
-    <p>Simulate JAMB CBT conditions. Click your answer — get instant feedback with explanation. Aim for 40 seconds per question.</p>
+    <p>Simulate JAMB CBT conditions. Click your answer, get instant feedback with explanation. Aim for 40 seconds per question.</p>
     <div class="badge-row">
       <span class="badge">12 Subjects</span>
       
@@ -632,11 +633,11 @@ body.cbt-active { padding-top: 0 !important; }
         <div class="cbt-setup-card">
           <div style="font-size:3rem;margin-bottom:12px;"></div>
           <h2>JAMB CBT Exam Mode</h2>
-          <p>Select subjects in the <strong>Examiner Controls</strong> panel, set the duration and question order — then click <strong>Start CBT Exam</strong>.</p>
+          <p>Select subjects in the <strong>Examiner Controls</strong> panel, set the duration and question order, then click <strong>Start CBT Exam</strong>.</p>
           <div class="cbt-setup-info">
             <div class="cbt-info-badge"><strong>Configurable</strong> Timer</div>
             <div class="cbt-info-badge"><strong>12</strong> Subjects</div>
-            <div class="cbt-info-badge">Auto-saved answers</div>
+            <div class="cbt-info-badge">Auto saved answers</div>
             <div class="cbt-info-badge">Instant results</div>
             <div class="cbt-info-badge">Examiner Controls</div>
           </div>
@@ -1554,7 +1555,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "The movement of water across a semi-permeable membrane is ___.",
+   "q": "The movement of water across a semi permeable membrane is ___.",
    "opts": [
     "A. active transport",
     "B. plasmolysis",
@@ -2582,7 +2583,7 @@ const JAMB_DATA = {
    "year": "Practice",
    "q": "Division of labour leads to ___.",
    "opts": [
-    "A. self-sufficiency",
+    "A. self sufficiency",
     "B. scarcity of skill",
     "C. specialisation",
     "D. barter"
@@ -2716,7 +2717,7 @@ const JAMB_DATA = {
    "year": "Practice",
    "q": "The supreme law of a state is its ___.",
    "opts": [
-    "A. by-law",
+    "A. by law",
     "B. constitution",
     "C. budget",
     "D. decree"
@@ -2885,7 +2886,7 @@ const JAMB_DATA = {
    "q": "A vote of the people on a specific issue is a ___.",
    "opts": [
     "A. referendum",
-    "B. by-election",
+    "B. by election",
     "C. census",
     "D. primary"
    ],
@@ -3064,7 +3065,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "Giving human qualities to non-human things is ___.",
+   "q": "Giving human qualities to non human things is ___.",
    "opts": [
     "A. personification",
     "B. metonymy",
@@ -3112,7 +3113,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "A reference to a well-known person, event or text is an ___.",
+   "q": "A reference to a well known person, event or text is an ___.",
    "opts": [
     "A. elision",
     "B. aside",
@@ -3458,7 +3459,7 @@ const JAMB_DATA = {
     "D. Niger"
    ],
    "ans": "D",
-   "exp": "It generates hydro-electric power."
+   "exp": "It generates hydro electric power."
   },
   {
    "year": "Practice",
@@ -3491,7 +3492,7 @@ const JAMB_DATA = {
     "A. recyclable",
     "B. human",
     "C. renewable",
-    "D. non-renewable"
+    "D. non renewable"
    ],
    "ans": "D",
    "exp": "It takes millions of years to form."
@@ -3552,7 +3553,7 @@ const JAMB_DATA = {
    "opts": [
     "A. imports",
     "B. tariffs",
-    "C. re-exports",
+    "C. re exports",
     "D. exports"
    ],
    "ans": "A",
@@ -3664,7 +3665,7 @@ const JAMB_DATA = {
     "D. entrepot"
    ],
    "ans": "D",
-   "exp": "It is also called re-export trade."
+   "exp": "It is also called re export trade."
   },
   {
    "year": "Practice",
@@ -4038,7 +4039,7 @@ const JAMB_DATA = {
     "D. Debtors"
    ],
    "ans": "A",
-   "exp": "It is held for long-term use."
+   "exp": "It is held for long term use."
   },
   {
    "year": "Practice",
@@ -4550,7 +4551,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "A right-angled triangle has shorter sides 3 cm and 4 cm. Find the hypotenuse.",
+   "q": "A right angled triangle has shorter sides 3 cm and 4 cm. Find the hypotenuse.",
    "opts": [
     "A. 7 cm",
     "B. 8 cm",
@@ -4562,7 +4563,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "A right-angled triangle has shorter sides 5 cm and 12 cm. Find the hypotenuse.",
+   "q": "A right angled triangle has shorter sides 5 cm and 12 cm. Find the hypotenuse.",
    "opts": [
     "A. 12 cm",
     "B. 17 cm",
@@ -4574,7 +4575,7 @@ const JAMB_DATA = {
   },
   {
    "year": "Practice",
-   "q": "A right-angled triangle has shorter sides 8 cm and 15 cm. Find the hypotenuse.",
+   "q": "A right angled triangle has shorter sides 8 cm and 15 cm. Find the hypotenuse.",
    "opts": [
     "A. 23 cm",
     "B. 20 cm",
@@ -5093,8 +5094,8 @@ function saveToHistory(examName, total, correct, wrong, skipped, pct, subjectMap
 }
 
 /* ================================================================
-   JAMB CBT ENGINE — ExamBuddy Nigeria
-   Full JAMB-style Computer Based Test simulation
+   JAMB CBT ENGINE, ExamBuddy Nigeria
+   Full JAMB style Computer Based Test simulation
    localStorage persistence  countdown timer  question palette
    mark for review  navigation  auto-submit  results
    
@@ -5443,7 +5444,7 @@ function showResults() {
   let headline, subline;
   if (pct >= 70)      { headline = 'Excellent Performance!'; subline = 'Outstanding! You are well prepared for JAMB.'; }
   else if (pct >= 50) { headline = 'Good Effort!'; subline = 'You passed! Keep studying to improve your score further.'; }
-  else                { headline = 'Keep Practising!'; subline = 'Don\'t give up — review the explanations and try again!'; }
+  else                { headline = 'Keep Practising!'; subline = 'Don\'t give up, review the explanations and try again!'; }
   document.getElementById('resultHeadline').textContent = headline;
   document.getElementById('resultSubline').textContent  = subline;
 
@@ -5559,7 +5560,7 @@ function restoreCBTState() {
         return;
       }
     }
-    // Stale save — discard
+    // Stale save, discard
     localStorage.removeItem(CBT.LS_KEY);
   } catch(e) {
     localStorage.removeItem(CBT.LS_KEY);
@@ -5639,7 +5640,7 @@ function checkAnswer(btn, selected, correct, idx, exp) {
   } else {
     btn.classList.add('wrong'); total++;
     buttons.forEach(b => { if (b.querySelector('.opt-letter').textContent.trim() === correct) b.classList.add('correct'); });
-    window.showToast && showToast('Incorrect — see explanation.');
+    window.showToast && showToast('Incorrect, see explanation.');
   }
   document.getElementById(`exp-${idx}`).innerHTML = `<strong>Explanation:</strong> ${exp}`;
   document.getElementById(`exp-${idx}`).classList.add('show');
