@@ -243,7 +243,7 @@ Status: 100% Ready for monetization!
 ### Step 7: Apply for AdSense
 - [ ] Go to https://adsense.google.com
 - [ ] Click "Sign up for AdSense"
-- [ ] Enter: exambuddy.ng
+- [ ] Enter: exambuddy.com.ng
 - [ ] Complete application
 - [ ] Wait 3-5 business days
 - [ ] Result: AdSense approval! 🎉
