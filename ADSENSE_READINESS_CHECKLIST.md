@@ -11,7 +11,7 @@
 - [ ] **ACTION**: Add AdSense policy notice in footer
 
 ### Site Requirements
-- [x] Custom domain (exambuddy.ng)
+- [x] Custom domain (exambuddy.com.ng)
 - [x] SSL/HTTPS enabled
 - [x] Clean, professional design
 - [x] Fast loading times

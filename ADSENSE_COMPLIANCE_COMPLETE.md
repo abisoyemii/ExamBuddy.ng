@@ -169,7 +169,7 @@
 
 **Check:**
 ```
-Domain: exambuddy.ng
+Domain: exambuddy.com.ng
 Registrant: [?]
 Age: [?] years
 History: [?]
@@ -192,7 +192,7 @@ History: [?]
 ## ✅ ADSENSE TECHNICAL REQUIREMENTS
 
 ### Domain & Hosting
-- [x] Custom domain (exambuddy.ng) ✅
+- [x] Custom domain (exambuddy.com.ng) ✅
 - [x] HTTPS/SSL enabled ✅
 - [x] Good hosting performance ✅
 - [x] No suspicious hosting ✅
@@ -339,7 +339,7 @@ History: [?]
 1. Go to: https://adsense.google.com
 2. Sign in or create account
 3. Click "Sign up for AdSense"
-4. Enter your website: exambuddy.ng
+4. Enter your website: exambuddy.com.ng
 5. Choose content language: English
 6. Select content category: Education
 7. Accept policies

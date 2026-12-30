@@ -326,7 +326,7 @@ Status: ⚠️ NEEDS WORK
 ### DNS & Domain
 ```
 Status: ✅ GOOD
-- Domain: exambuddy.ng
+- Domain: exambuddy.com.ng
 - SSL: ✅ Enabled (HTTPS)
 - DNS Records: ✅ Proper (CNAME)
 - Domain Age: Unknown (check WHOIS)
