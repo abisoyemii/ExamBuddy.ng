@@ -61,7 +61,7 @@
     <a href="/ielts/">IELTS</a>
     <a href="/sat/">SAT</a>
     <a href="/cutoff-marks/">Cut-off Marks 2026</a>
-    <a href="/past-questions/">Past Questions</a>
+    <a href="/past-questions/">Practice Questions</a>
     <a href="/blog/">Blog</a>
     <a href="/exam-portals/">Portals</a>
     <a href="/about/">About</a>
@@ -102,9 +102,9 @@
           <h5>Resources</h5>
           <ul>
             <li><a href="/study-resources/">Study Resources</a></li>
-            <li><a href="/past-questions/">Past Questions</a></li>
-            <li><a href="/pq-waec/">WAEC Past Questions</a></li>
-            <li><a href="/pq-jamb/">JAMB Past Questions</a></li>
+            <li><a href="/past-questions/">Practice Questions</a></li>
+            <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
+            <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
             <li><a href="/cutoff-marks/">Cut-off Marks 2026</a></li>
             <li><a href="/blog/">Blog &amp; Articles</a></li>
           </ul>
