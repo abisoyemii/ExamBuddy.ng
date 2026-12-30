@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy — reusable Supabase client
+   ExamBuddy, reusable Supabase client
    Loads configuration from environment-style globals or meta tags.
    ============================================================ */
 (function () {

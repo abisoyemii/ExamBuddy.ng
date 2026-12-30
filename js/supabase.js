@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy Nigeria — supabase.js
+   ExamBuddy Nigeria, supabase.js
    Auth bootstrap and UI state for Supabase.
    ============================================================ */
 
@@ -175,7 +175,7 @@ window.ebAuth.getUser = ebGetUser;
 window.ebAuth.requireAuth = ebRequireAuth;
 
 /* ════════════════════════════════════════════
-   EXAM RESULTS — save & fetch
+   EXAM RESULTS, save & fetch
 ════════════════════════════════════════════ */
 
 // Exam results operations are handled by js/supabase-service.js

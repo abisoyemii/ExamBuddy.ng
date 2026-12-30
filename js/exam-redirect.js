@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy Nigeria — exam-redirect.js
+   ExamBuddy Nigeria, exam-redirect.js
    Portal click tracking + Google Analytics / Facebook Pixel hooks
    ============================================================ */
 

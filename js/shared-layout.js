@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy Nigeria — shared-layout.js
+   ExamBuddy Nigeria, shared-layout.js
    Injects topbar, navbar, newsletter & footer into every page
    ============================================================ */
 
@@ -21,13 +21,13 @@
       <a href="/nysc/"           data-page="nysc">NYSC</a>
       <a href="/neco/"           data-page="neco">NECO</a>
       <a href="/ielts/"          data-page="ielts">IELTS</a>
-      <a href="/cutoff-marks/"   data-page="cutoff-marks">Cut-off Marks</a>
+      <a href="/cutoff-marks/"   data-page="cutoff-marks">Cut off Marks</a>
       <a href="/news/"           data-page="news">News</a>
       <a href="/blog/"           data-page="blog">Blog</a>
       <a href="/about/"          data-page="about">About</a>
     </div>
 
-    <!-- Auth buttons — always rendered, supabase.js controls visibility -->
+    <!-- Auth buttons, always rendered, supabase.js controls visibility -->
     <div class="navbar__cta">
 
       <!-- Always visible -->
@@ -60,7 +60,7 @@
     <a href="/neco/">NECO</a>
     <a href="/ielts/">IELTS</a>
     <a href="/sat/">SAT</a>
-    <a href="/cutoff-marks/">Cut-off Marks 2026</a>
+    <a href="/cutoff-marks/">Cut off Marks 2026</a>
     <a href="/past-questions/">Practice Questions</a>
     <a href="/news/">Exam News</a>
     <a href="/blog/">Blog</a>
@@ -95,7 +95,7 @@
             <li><a href="/nysc/">NYSC Guide</a></li>
             <li><a href="/neco/">NECO Guide</a></li>
             <li><a href="/ielts/">IELTS Guide</a></li>
-            <li><a href="/cutoff-marks/">Cut-off Marks 2026</a></li>
+            <li><a href="/cutoff-marks/">Cut off Marks 2026</a></li>
             <li><a href="/exam-portals/">Exam Portals</a></li>
           </ul>
         </div>
@@ -106,7 +106,7 @@
             <li><a href="/past-questions/">Practice Questions</a></li>
             <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
             <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
-            <li><a href="/cutoff-marks/">Cut-off Marks 2026</a></li>
+            <li><a href="/cutoff-marks/">Cut off Marks 2026</a></li>
             <li><a href="/news/">Exam News</a></li>
             <li><a href="/blog/">Blog &amp; Articles</a></li>
             <li><a href="/jamb-past-questions/">JAMB Past Questions</a></li>
@@ -139,7 +139,7 @@
   const toastHTML = `<div class="toast" id="toast"></div>`;
 
   /* ======================================================
-     INIT — inject HTML then wire up interactions
+     INIT, inject HTML then wire up interactions
   ====================================================== */
   function initLayout() {
     const navRoot    = document.getElementById('nav-root');
@@ -203,7 +203,7 @@
       });
     }
 
-    /* ── Navbar scroll shadow — throttled with rAF ── */
+    /* ── Navbar scroll shadow, throttled with rAF ── */
     var navbar  = document.getElementById('navbar');
     var ticking = false;
     if (navbar) {

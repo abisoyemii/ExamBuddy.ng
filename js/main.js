@@ -1,5 +1,5 @@
 /* ============================================================
-   ExamBuddy Nigeria — main.js
+   ExamBuddy Nigeria, main.js
    Scripts are loaded at bottom of <body> so DOM is ready.
    No DOMContentLoaded wrapper needed.
    ============================================================ */
