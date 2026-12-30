@@ -27,3 +27,5 @@
 .footer .container{padding-inline:18px}
 /* boxes that only held an icon */
 .card-icon:empty,.exam-card__icon:empty,.ic-icon:empty,.icon:empty,.card-img:empty,.portal-emblem:empty,.auth-logo-mark:empty{display:none!important}
+
+.navbar__logo{flex-shrink:0}
