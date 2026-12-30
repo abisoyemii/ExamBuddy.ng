@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="/css/style.css">
 <link rel="stylesheet" href="/css/responsive.css">
 <link rel="stylesheet" href="/css/polish.css">
-<style>.pay{max-width:440px;margin:48px auto;padding:28px;border:1px solid #e2e8f0;border-radius:16px;text-align:center}.pay .btn{width:100%;justify-content:center}.pay p{margin:12px 0}</style>
+<style>.pay{max-width:440px;margin:48px auto;padding:28px;border:1px solid #e2e8f0;border-radius:16px;text-align:center}.pay .btn{width:100%;justify-content:center}.pay p{margin:12px 0}[hidden]{display:none!important}</style>
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/images/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="ExamBuddy">
@@ -27,6 +27,7 @@
     <p>All practice questions and timed mock exams.</p>
     <p id="pay-status" aria-live="polite">Checking your account...</p>
     <button class="btn btn--primary" id="pay-btn" type="button" disabled>Pay &#8358;2,000</button>
+    <a class="btn btn--primary" id="practise-btn" href="/past-questions/" hidden>Start practising</a>
     <p><small>ExamBuddy by Careernova Technologies Ltd. Payments are handled by Paystack.</small></p>
   </div>
 </main>
@@ -54,6 +55,7 @@
     if (until && until > new Date()) {
       say('You have full access until ' + until.toLocaleDateString('en-NG', { dateStyle: 'long' }) + '.');
       btn.hidden = true;
+      document.getElementById('practise-btn').hidden = false;
     } else {
       say('You are on the free plan.');
       btn.disabled = false;
