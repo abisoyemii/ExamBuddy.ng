@@ -22,8 +22,8 @@
       <a href="/neco/"           data-page="neco">NECO</a>
       <a href="/ielts/"          data-page="ielts">IELTS</a>
       <a href="/cutoff-marks/"   data-page="cutoff-marks">Cut-off Marks</a>
+      <a href="/news/"           data-page="news">News</a>
       <a href="/blog/"           data-page="blog">Blog</a>
-      <a href="/exam-portals/"   data-page="exam-portals">Portals</a>
       <a href="/about/"          data-page="about">About</a>
     </div>
 
@@ -61,7 +61,8 @@
     <a href="/ielts/">IELTS</a>
     <a href="/sat/">SAT</a>
     <a href="/cutoff-marks/">Cut-off Marks 2026</a>
-    <a href="/past-questions/">Past Questions</a>
+    <a href="/past-questions/">Practice Questions</a>
+    <a href="/news/">Exam News</a>
     <a href="/blog/">Blog</a>
     <a href="/exam-portals/">Portals</a>
     <a href="/about/">About</a>
@@ -102,11 +103,15 @@
           <h5>Resources</h5>
           <ul>
             <li><a href="/study-resources/">Study Resources</a></li>
-            <li><a href="/past-questions/">Past Questions</a></li>
-            <li><a href="/pq-waec/">WAEC Past Questions</a></li>
-            <li><a href="/pq-jamb/">JAMB Past Questions</a></li>
+            <li><a href="/past-questions/">Practice Questions</a></li>
+            <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
+            <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
             <li><a href="/cutoff-marks/">Cut-off Marks 2026</a></li>
+            <li><a href="/news/">Exam News</a></li>
             <li><a href="/blog/">Blog &amp; Articles</a></li>
+            <li><a href="/jamb-past-questions/">JAMB Past Questions</a></li>
+            <li><a href="/waec-past-questions/">WAEC Past Questions</a></li>
+            <li><a href="/neco-past-questions/">NECO Past Questions</a></li>
           </ul>
         </div>
         <div class="footer__col">
