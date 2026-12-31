@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>My Mistakes | ExamBuddy</title>
+<meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
+<meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
+<link rel="icon" href="/images/favicon image.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/polish.css">
+<style>.mist{max-width:720px;margin:40px auto}.mist p{margin:10px 0}.mist article{border:1px solid #e2e8f0;border-radius:14px;padding:18px;margin:16px 0}.mist .tag{color:#475569;font-size:.85rem;margin-top:0}.mist .q{font-weight:600;margin-bottom:8px}.mist .choice{display:block;width:100%;text-align:left;background:#fff;color:#0f172a;border:1px solid #cbd5e1;border-radius:10px;padding:12px;margin:8px 0;font:inherit;cursor:pointer}.mist .choice.right{background:#dcfce7;border-color:#15803d}.mist .choice.wrong{background:#fee2e2;border-color:#b91c1c}</style>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/images/app/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="ExamBuddy">
+  <meta name="theme-color" content="#0A2463">
+  <script src="/js/install.js" defer></script>
+</head>
+<body>
+<div id="nav-root"></div>
+<main class="container">
+  <div class="mist">
+    <h1>My Mistakes</h1>
+    <p>Questions you got wrong stay here until you answer them correctly. They are saved on this phone or computer.</p>
+    <p id="count" aria-live="polite"></p>
+    <div id="list"></div>
+    <p><a class="btn btn--primary" href="/past-questions/">Practise more questions</a></p>
+  </div>
+</main>
+<div id="footer-root"></div>
+<script src="/js/shared-layout.js?v=2027c"></script>
+<script src="/js/main.js"></script>
+<script src="/js/mistakes.js"></script>
+<script>
+(function () {
+  var list = document.getElementById('list');
+  function count() {
+    var n = ebMistakes.read().length;
+    document.getElementById('count').textContent = n
+      ? n + (n === 1 ? ' question to fix' : ' questions to fix')
+      : 'Your list is empty. Practise some questions and any you miss will appear here.';
+  }
+  ebMistakes.read().reverse().forEach(function (m) {
+    var card = document.createElement('article');
+    card.innerHTML = '<p class="tag">' + m.exam + ' practice</p><div class="q">' + m.q + '</div>';
+    var note = document.createElement('div');
+    note.setAttribute('aria-live', 'polite');
+    function draw() {
+      card.querySelectorAll('button').forEach(function (b) { b.remove(); });
+      note.innerHTML = '';
+      m.opts.forEach(function (text, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'choice';
+        b.innerHTML = '<strong>' + 'ABCD'[i] + '.</strong> ' + text;
+        b.onclick = function () {
+          var right = i === m.ans;
+          card.querySelectorAll('.choice').forEach(function (c, j) {
+            c.disabled = true;
+            if (j === m.ans) c.classList.add('right');
+          });
+          if (!right) b.classList.add('wrong');
+          note.innerHTML = '<p><strong>' + (right ? 'Correct. Removed from your list.' : 'Not yet. It stays on your list.') + '</strong></p><p>' + m.exp + '</p>';
+          ebMistakes.record(m, right);
+          count();
+          if (!right) {
+            var again = document.createElement('button');
+            again.type = 'button';
+            again.className = 'btn btn--primary';
+            again.textContent = 'Try again';
+            again.onclick = draw;
+            note.appendChild(again);
+          }
+        };
+        card.insertBefore(b, note);
+      });
+    }
+    card.appendChild(note);
+    draw();
+    list.appendChild(card);
+  });
+  count();
+})();
+</script>
+</body>
+</html>

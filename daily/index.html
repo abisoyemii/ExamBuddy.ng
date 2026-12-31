@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily 10 Practice Questions for JAMB, WAEC and NECO | ExamBuddy</title>
+<meta name="description" content="Answer 10 practice questions a day, count down to your exam and keep your daily streak.">
+<link rel="canonical" href="https://www.exambuddy.com.ng/daily/">
+<meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
+<meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
+<link rel="icon" href="/images/favicon image.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/polish.css">
+<style>.mist{max-width:720px;margin:40px auto}.mist p{margin:10px 0}.mist article{border:1px solid #e2e8f0;border-radius:14px;padding:18px;margin:16px 0}.mist .tag{color:#475569;font-size:.85rem;margin-top:0}.mist .q{font-weight:600;margin-bottom:8px}.mist .choice{display:block;width:100%;text-align:left;background:#fff;color:#0f172a;border:1px solid #cbd5e1;border-radius:10px;padding:12px;margin:8px 0;font:inherit;cursor:pointer}.mist .choice.right{background:#dcfce7;border-color:#15803d}.mist .choice.wrong{background:#fee2e2;border-color:#b91c1c}.mist select,.mist input{display:block;width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;margin:6px 0 14px;background:#fff;color:#0f172a}[hidden]{display:none!important}.mist label{font-weight:600}.mist .stats{font-weight:700;color:#0a2463}</style>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/images/app/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="ExamBuddy">
+  <meta name="theme-color" content="#0A2463">
+  <script src="/js/install.js" defer></script>
+</head>
+<body>
+<div id="nav-root"></div>
+<main class="container">
+  <div class="mist">
+    <h1>Daily 10</h1>
+    <p>Ten practice questions a day. Come back tomorrow to keep your streak.</p>
+    <p class="stats" id="streak"></p>
+    <label for="exam">Exam</label>
+    <select id="exam"><option value="jamb">JAMB</option><option value="waec">WAEC</option><option value="neco">NECO</option><option value="nabteb">NABTEB</option></select>
+    <label for="date">Your exam date</label>
+    <input type="date" id="date">
+    <p><small>NECO SSCE starts on 1 April 2027 and the JAMB mock is on 20 February 2027. <a href="/news/">See sources</a>. Enter the date on your own timetable or slip.</small></p>
+    <p class="stats" id="countdown" aria-live="polite"></p>
+    <button class="btn btn--primary" type="button" id="start">Start today's 10</button>
+    <div id="quiz" aria-live="polite"></div>
+    <p><a href="/mistakes/">My Mistakes</a></p>
+  </div>
+</main>
+<div id="footer-root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="/js/supabase-client.js"></script>
+<script src="/js/supabase.js"></script>
+<script src="/js/shared-layout.js?v=2027c"></script>
+<script src="/js/main.js"></script>
+<script src="/js/mistakes.js"></script>
+<script src="/js/share.js"></script>
+<script src="/js/daily.js"></script>
+</body>
+</html>
