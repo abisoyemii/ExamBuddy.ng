@@ -591,63 +591,7 @@ body.cbt-result .breadcrumb { display: none; }
 }
 </style>
 
-<section class="section">
-  <div class="container">
-    <div class="quiz-shell">
-      <div class="quiz-sidebar">
-        <div class="sidebar-section">
-          <h4>Subject</h4>
-          <button class="filter-btn active" data-subject="english">Use of English</button>
-          <button class="filter-btn" data-subject="mathematics">Mathematics</button>
-          <button class="filter-btn" data-subject="biology">Biology</button>
-          <button class="filter-btn" data-subject="chemistry">Chemistry</button>
-          <button class="filter-btn" data-subject="physics">Physics</button>
-          <button class="filter-btn" data-subject="economics">Economics</button>
-          <button class="filter-btn" data-subject="government">Government</button>
-          <button class="filter-btn" data-subject="literature">Literature</button>
-          <button class="filter-btn" data-subject="crs">CRS</button>
-          <button class="filter-btn" data-subject="agric">Agricultural Science</button>
-          <button class="filter-btn" data-subject="financialAccounting">Financial Accounting</button>
-          <button class="filter-btn" data-subject="yoruba">Yoruba</button>
-          <button class="filter-btn" data-subject="commerce">Commerce</button>
-          <button class="filter-btn" data-subject="history">History</button>
-          <button class="filter-btn" data-subject="computer">Computer</button>
-        </div>
-        <div class="sidebar-section">
-          <div class="score-box">
-            <div class="s-num" id="scoreNum">0/0</div>
-            <div class="s-lbl">Score this session</div>
-          </div>
-          <button class="btn btn--outline btn--sm btn--full" style="margin-top:12px;" onclick="resetScore()">Reset Score</button>
-        </div>
-        <div class="sidebar-section">
-          <button class="btn btn--green btn--sm btn--full" onclick="launchCBT()">Start CBT Exam</button>
-        </div>
-      </div>
 
-      <div>
-        <div class="q-header">
-          <h2 id="qTitle">Use of English</h2>
-          <span class="q-count" id="qCount">Loading...</span>
-        </div>
-        <div class="cbt-setup-card">
-          <div style="font-size:3rem;margin-bottom:12px;"></div>
-          <h2>WAEC CBT Exam Mode</h2>
-          <p>Choose your subjects below, then click <strong>Start CBT Exam</strong> to begin a real timed JAMB exam simulation.</p>
-          <div class="cbt-setup-info">
-            <div class="cbt-info-badge"><strong>45 Min</strong> Timer</div>
-            <div class="cbt-info-badge"><strong>40</strong> Questions</div>
-            <div class="cbt-info-badge">Auto saved answers</div>
-            <div class="cbt-info-badge">Instant results</div>
-          </div>
-          <p style="font-size:.88rem;color:#94A3B8;">Select subjects on the left sidebar, then click the green <strong>Start CBT Exam</strong> button.</p>
-        </div>
-        <div class="cbt-tip"><strong>CBT Tip:</strong> In the real JAMB exam, you have ~40 seconds per question. Time yourself as you practise!</div>
-        <div id="questionsContainer"></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════════════════════════════════════
      FULLSCREEN CBT EXAM INTERFACE
