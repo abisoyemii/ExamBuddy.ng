@@ -5,7 +5,8 @@
   [typeof JAMB_DATA !== 'undefined' && JAMB_DATA, typeof WAEC_DATA !== 'undefined' && WAEC_DATA,
    typeof NECO_DATA !== 'undefined' && NECO_DATA, typeof NABTEB_DATA !== 'undefined' && NABTEB_DATA,
    typeof UI_DATA !== 'undefined' && UI_DATA, typeof UNILAG_DATA !== 'undefined' && UNILAG_DATA,
-   typeof UNN_DATA !== 'undefined' && UNN_DATA, typeof OAU_DATA !== 'undefined' && OAU_DATA]
+   typeof UNN_DATA !== 'undefined' && UNN_DATA, typeof OAU_DATA !== 'undefined' && OAU_DATA,
+   typeof OTHER_DATA !== 'undefined' && OTHER_DATA]
     .forEach(function (data) {
       if (!data) return;
       var full = Object.assign({}, data);
