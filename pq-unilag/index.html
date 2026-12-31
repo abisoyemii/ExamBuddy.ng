@@ -194,138 +194,1458 @@
 
 <script>
 const UNILAG_DATA = {
-  english: [
-    {year:"Practice",q:"Choose the word nearest in meaning to FASTIDIOUS.",opts:["A. Lazy","B. Fussy and hard to please","C. Generous","D. Talkative"],ans:"B",exp:"FASTIDIOUS means very attentive to detail and difficult to please. 'Fussy and hard to please' is the correct meaning."},
-    {year:"Practice",q:"Select the option that correctly fills the gap: 'The committee ___ yet to submit its report.'",opts:["A. is","B. are","C. were","D. have"],ans:"A",exp:"'Committee' is a collective noun acting as a single unit here, so it takes the singular verb 'is'."},
-    {year:"Practice",q:"Identify the figure of speech in: 'The classroom was a zoo.'",opts:["A. Simile","B. Personification","C. Metaphor","D. Hyperbole"],ans:"C",exp:"A metaphor makes a direct comparison without 'like' or 'as'. 'The classroom WAS a zoo' not 'like a zoo' (which would be a simile)."},
-    {year:"Practice",q:"Choose the correctly punctuated sentence.",opts:["A. She asked, where are you going.","B. She asked, \"Where are you going?\"","C. She asked where are you going?","D. She asked: where are you going."],ans:"B",exp:"Direct speech requires a comma after the reporting verb, opening quotation marks, a capital letter, and a question mark inside the closing quotes."},
-    {year:"Practice",q:"The word VERBOSE is antonymous to:",opts:["A. Wordy","B. Talkative","C. Concise","D. Eloquent"],ans:"C",exp:"VERBOSE means using too many words. Its antonym is CONCISE, brief and to the point."},
-    {year:"Practice",q:"Which sentence contains a split infinitive?",opts:["A. She decided to go home early.","B. He wants to quickly finish his work.","C. They agreed to leave together.","D. We need to study harder."],ans:"B",exp:"A split infinitive has an adverb inserted between 'to' and the verb. 'To quickly finish' splits the infinitive 'to finish'."},
-    {year:"Practice",q:"'To have a card up one's sleeve' means:",opts:["A. To cheat at cards","B. To have a secret advantage","C. To be well dressed","D. To be a good card player"],ans:"B",exp:"This idiom means to have a secret plan or advantage held in reserve for use when needed."},
-    {year:"Practice",q:"Choose the option with correct subject verb agreement: '___ of the students has submitted the assignment.'",opts:["A. All","B. Most","C. Each","D. Several"],ans:"C",exp:"'Each' is singular and takes a singular verb. 'Each of the students HAS submitted' is grammatically correct."},
-    {year:"Practice",q:"The grammatical name for 'Running is good exercise' is:",opts:["A. Infinitive phrase","B. Gerund as subject","C. Present participle","D. Verbal adjective"],ans:"B",exp:"'Running' is a gerund (verb used as noun) functioning as the subject of the sentence."},
-    {year:"Practice",q:"Which word is a homophone of BARE?",opts:["A. Bear","B. Beer","C. Bore","D. Bale"],ans:"A",exp:"BARE (uncovered) and BEAR (animal/to carry) are homophones, they sound identical but have different spellings and meanings."},
-    {year:"Practice",q:"The plural of CRITERION is:",opts:["A. Criterions","B. Criterias","C. Criteria","D. Criteriae"],ans:"C",exp:"CRITERION comes from Greek and forms its plural as CRITERIA. Other Greek plurals: phenomenon/phenomena, datum/data."},
-    {year:"Practice",q:"Identify the type of clause: 'Although it rained heavily, the match continued.'",opts:["A. Relative clause","B. Noun clause","C. Adverbial clause of concession","D. Conditional clause"],ans:"C",exp:"'Although it rained heavily' is an adverbial clause of concession, it concedes a point while the main clause contradicts it."},
-    {year:"Practice",q:"Choose the word that best completes: 'The government has taken ___ measures to curb inflation.'",opts:["A. Drastic","B. Dramatic","C. Draconian","D. All of the above"],ans:"D",exp:"All three words, drastic (extreme), dramatic (striking), and draconian (harsh), can describe severe measures against inflation."},
-    {year:"Practice",q:"The literary device in 'The stars winked at us' is:",opts:["A. Simile","B. Metaphor","C. Personification","D. Alliteration"],ans:"C",exp:"Personification gives human characteristics to non human things. Stars cannot 'wink' that is a human action attributed to stars."},
-    {year:"Practice",q:"Choose the sentence in the passive voice.",opts:["A. The boy kicked the ball.","B. The ball was kicked by the boy.","C. The boy is kicking the ball.","D. The boy had kicked the ball."],ans:"B",exp:"In the passive voice, the subject receives the action. 'The ball was kicked by the boy' the ball (subject) receives the action."},
-    {year:"Practice",q:"LOQUACIOUS means:",opts:["A. Very quiet","B. Very talkative","C. Very rude","D. Very intelligent"],ans:"B",exp:"LOQUACIOUS means talking a great deal, talkative. From Latin 'loqui' (to speak). Synonym: garrulous, verbose."},
-    {year:"Practice",q:"Which sentence uses the apostrophe correctly?",opts:["A. The students books are here.","B. The student's books are here.","C. The students' books are here.","D. Both B and C"],ans:"D",exp:"B is correct for one student's books. C is correct for multiple students' books. Both use the apostrophe correctly for their respective meanings."},
-    {year:"Practice",q:"The word INDIGENT means:",opts:["A. Native to a place","B. Very poor","C. Angry","D. Intelligent"],ans:"B",exp:"INDIGENT means poor and needy. Do not confuse with INDIGENOUS (native to a place), a common exam trick."},
-    {year:"Practice",q:"'She burns the candle at both ends' means:",opts:["A. She is wasteful","B. She overworks herself","C. She is very intelligent","D. She is good at multitasking"],ans:"B",exp:"To 'burn the candle at both ends' means to exhaust oneself by working excessively, staying up too late and waking too early."},
-    {year:"Practice",q:"Choose the correct form: 'By this time tomorrow, we ___ the exam.'",opts:["A. will finish","B. will have finished","C. would finish","D. finish"],ans:"B",exp:"'By this time tomorrow' signals a future perfect tense, an action that will be completed before a specific future time. 'Will have finished' is correct."}
-  ],
-  mathematics: [
-    {year:"Practice",q:"If 3x + 2 = 14, find x.",opts:["A. 3","B. 4","C. 5","D. 6"],ans:"B",exp:"3x = 14 − 2 = 12 → x = 12 ÷ 3 = 4."},
-    {year:"Practice",q:"Find the gradient of the line 4y − 8x = 12.",opts:["A. 2","B. −2","C. 3","D. 4"],ans:"A",exp:"Rearrange: 4y = 8x + 12 → y = 2x + 3. Gradient (coefficient of x) = 2."},
-    {year:"Practice",q:"The simple interest on ₦80,000 at 5% per annum for 2 years is:",opts:["A. ₦4,000","B. ₦8,000","C. ₦10,000","D. ₦16,000"],ans:"B",exp:"SI = (P × R × T) ÷ 100 = (80,000 × 5 × 2) ÷ 100 = 800,000 ÷ 100 = ₦8,000."},
-    {year:"Practice",q:"Simplify: log₁₀ 100 + log₁₀ 10",opts:["A. 2","B. 3","C. 10","D. 20"],ans:"B",exp:"log₁₀ 100 = 2 (since 10² = 100). log₁₀ 10 = 1. Sum = 2 + 1 = 3."},
-    {year:"Practice",q:"A circle has a radius of 7cm. Find its area. (π = 22/7)",opts:["A. 44cm²","B. 77cm²","C. 154cm²","D. 176cm²"],ans:"C",exp:"Area = πr² = (22/7) × 7² = (22/7) × 49 = 22 × 7 = 154cm²."},
-    {year:"Practice",q:"Factorise: x² + 7x + 12",opts:["A. (x+3)(x+4)","B. (x+2)(x+6)","C. (x+1)(x+12)","D. (x−3)(x−4)"],ans:"A",exp:"Find two numbers that multiply to 12 and add to 7: 3 and 4. So (x+3)(x+4). Check: x²+4x+3x+12 = x²+7x+12. ✓"},
-    {year:"Practice",q:"If the mean of 4, 7, x, 10, 9 is 8, find x.",opts:["A. 8","B. 9","C. 10","D. 11"],ans:"C",exp:"Mean = sum ÷ count → 8 = (4+7+x+10+9) ÷ 5 → 40 = 30+x → x = 10."},
-    {year:"Practice",q:"Solve: 2^(x+1) = 16",opts:["A. 2","B. 3","C. 4","D. 5"],ans:"B",exp:"16 = 2⁴. So 2^(x+1) = 2⁴ → x+1 = 4 → x = 3."},
-    {year:"Practice",q:"The sum of interior angles of a pentagon is:",opts:["A. 360°","B. 540°","C. 720°","D. 900°"],ans:"B",exp:"Sum of interior angles = (n−2) × 180°. Pentagon: (5−2) × 180° = 3 × 180° = 540°."},
-    {year:"Practice",q:"Convert 1011₂ to base 10.",opts:["A. 9","B. 10","C. 11","D. 13"],ans:"C",exp:"1011₂ = (1×2³)+(0×2²)+(1×2¹)+(1×2⁰) = 8+0+2+1 = 11₁₀."},
-    {year:"Practice",q:"If P = {2,4,6,8} and Q = {4,8,12}, find P∩Q.",opts:["A. {4,8}","B. {2,4,6,8,12}","C. {4,6,8}","D. {2,6}"],ans:"A",exp:"Intersection contains elements in BOTH sets. Common elements: 4 and 8. P∩Q = {4,8}."},
-    {year:"Practice",q:"Find the value of x if: (x/3) + 4 = 7",opts:["A. 6","B. 9","C. 12","D. 3"],ans:"B",exp:"x/3 = 7−4 = 3 → x = 3 × 3 = 9."},
-    {year:"Practice",q:"A rectangle has area 48cm² and width 6cm. Find its perimeter.",opts:["A. 28cm","B. 24cm","C. 32cm","D. 18cm"],ans:"A",exp:"Length = 48 ÷ 6 = 8cm. Perimeter = 2(l+w) = 2(8+6) = 2×14 = 28cm."},
-    {year:"Practice",q:"Evaluate: 5! ÷ 3!",opts:["A. 20","B. 10","C. 15","D. 60"],ans:"A",exp:"5! = 120. 3! = 6. 120 ÷ 6 = 20. Alternatively: 5!/3! = 5×4 = 20."},
-    {year:"Practice",q:"The probability that an event occurs is 0.35. What is the probability it does NOT occur?",opts:["A. 0.35","B. 0.65","C. 0.45","D. 0.55"],ans:"B",exp:"P(not A) = 1 − P(A) = 1 − 0.35 = 0.65."},
-    {year:"Practice",q:"Simplify: (3²)³",opts:["A. 3⁵","B. 3⁶","C. 3⁹","D. 3⁸"],ans:"B",exp:"(3²)³ = 3^(2×3) = 3⁶. Power of a power: multiply the indices."},
-    {year:"Practice",q:"Find the volume of a cube with side 5cm.",opts:["A. 25cm³","B. 75cm³","C. 125cm³","D. 150cm³"],ans:"C",exp:"Volume of cube = s³ = 5³ = 5×5×5 = 125cm³."},
-    {year:"Practice",q:"Solve for x: 4x − 3 > 2x + 5",opts:["A. x > 4","B. x < 4","C. x > −4","D. x < −4"],ans:"A",exp:"4x − 2x > 5 + 3 → 2x > 8 → x > 4."},
-    {year:"Practice",q:"The HCF of 36 and 48 is:",opts:["A. 6","B. 12","C. 18","D. 24"],ans:"B",exp:"Factors of 36: 1,2,3,4,6,9,12,18,36. Factors of 48: 1,2,3,4,6,8,12,16,24,48. HCF = 12."},
-    {year:"Practice",q:"A man's salary is ₦120,000. He saves 25%. How much does he save?",opts:["A. ₦25,000","B. ₦30,000","C. ₦35,000","D. ₦40,000"],ans:"B",exp:"25% of ₦120,000 = 0.25 × 120,000 = ₦30,000."}
-  ],
-  biology: [
-    {year:"Practice",q:"Which organelle is called the powerhouse of the cell?",opts:["A. Nucleus","B. Ribosome","C. Mitochondria","D. Golgi apparatus"],ans:"C",exp:"The mitochondria produces ATP (energy) through cellular respiration. It is called the 'powerhouse of the cell'."},
-    {year:"Practice",q:"The process by which plants make food is called:",opts:["A. Respiration","B. Transpiration","C. Photosynthesis","D. Osmosis"],ans:"C",exp:"Photosynthesis: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂. Occurs in chloroplasts."},
-    {year:"Practice",q:"DNA is found mainly in the:",opts:["A. Cytoplasm","B. Cell membrane","C. Nucleus","D. Ribosome"],ans:"C",exp:"DNA (genetic material) is stored in the nucleus of eukaryotic cells, within chromosomes."},
-    {year:"Practice",q:"Which blood type is the universal donor?",opts:["A. AB","B. A","C. B","D. O"],ans:"D",exp:"Blood group O (specifically O negative) lacks A and B antigens, making it safe to donate to all blood types."},
-    {year:"Practice",q:"Osmosis is the movement of water from:",opts:["A. Low to high concentration","B. High water potential to low water potential","C. High concentration to low concentration","D. Low water potential to high water potential"],ans:"B",exp:"Osmosis: water moves from HIGH water potential (dilute solution) to LOW water potential (concentrated solution) through a semi permeable membrane."},
-    {year:"Practice",q:"The structural unit of the kidney is the:",opts:["A. Neuron","B. Nephron","C. Alveolus","D. Villus"],ans:"B",exp:"The nephron is the functional unit of the kidney. Each kidney has about 1 million nephrons that filter blood and form urine."},
-    {year:"Practice",q:"Which of the following carries oxygen from the lungs to body tissues?",opts:["A. White blood cells","B. Platelets","C. Red blood cells","D. Plasma"],ans:"C",exp:"Red blood cells contain haemoglobin, which binds oxygen and transports it from the lungs to body tissues."},
-    {year:"Practice",q:"The male reproductive organ in a flower is the:",opts:["A. Pistil","B. Stigma","C. Sepal","D. Stamen"],ans:"D",exp:"The stamen is the male reproductive organ, consisting of the filament and anther (which produces pollen)."},
-    {year:"Practice",q:"Malaria is caused by:",opts:["A. A virus","B. A bacterium","C. Plasmodium (a protozoan)","D. A fungus"],ans:"C",exp:"Malaria is caused by Plasmodium, a protozoan parasite. It is transmitted by the female Anopheles mosquito."},
-    {year:"Practice",q:"The process of breaking down food in the body is called:",opts:["A. Absorption","B. Assimilation","C. Digestion","D. Excretion"],ans:"C",exp:"Digestion is the mechanical and chemical breakdown of food into smaller molecules that can be absorbed into the bloodstream."},
-    {year:"Practice",q:"Which vitamin is produced when skin is exposed to sunlight?",opts:["A. Vitamin A","B. Vitamin B","C. Vitamin C","D. Vitamin D"],ans:"D",exp:"Vitamin D is synthesised in the skin when exposed to UV rays from sunlight. Essential for calcium absorption and bone health."},
-    {year:"Practice",q:"Aerobic respiration requires:",opts:["A. Carbon dioxide","B. Oxygen","C. No gas","D. Nitrogen"],ans:"B",exp:"Aerobic respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP. Requires oxygen, produces much more energy than anaerobic."},
-    {year:"Practice",q:"The basic unit of classification is the:",opts:["A. Family","B. Genus","C. Order","D. Species"],ans:"D",exp:"Species is the most basic unit of biological classification. Members of a species can interbreed to produce fertile offspring."},
-    {year:"Practice",q:"Which gland produces insulin?",opts:["A. Thyroid","B. Adrenal","C. Pituitary","D. Pancreas"],ans:"D",exp:"Insulin is produced by the beta cells (Islets of Langerhans) of the pancreas. It lowers blood glucose levels."},
-    {year:"Practice",q:"Transpiration in plants occurs mainly through the:",opts:["A. Roots","B. Stomata","C. Stem","D. Flowers"],ans:"B",exp:"Transpiration (loss of water vapour) occurs mainly through stomata, tiny pores found mainly on the underside of leaves."},
-    {year:"Practice",q:"Which part of the brain controls balance?",opts:["A. Cerebrum","B. Medulla oblongata","C. Cerebellum","D. Hypothalamus"],ans:"C",exp:"The cerebellum controls balance, coordination, and fine motor movements."},
-    {year:"Practice",q:"The human immune system fights infections by producing:",opts:["A. Antigens","B. Antibodies","C. Hormones","D. Enzymes"],ans:"B",exp:"Antibodies are proteins produced by B-lymphocytes (white blood cells) in response to antigens (foreign substances)."},
-    {year:"Practice",q:"Photosynthesis takes place in the:",opts:["A. Mitochondria","B. Nucleus","C. Chloroplast","D. Vacuole"],ans:"C",exp:"Photosynthesis occurs in chloroplasts, which contain the green pigment chlorophyll that absorbs light energy."},
-    {year:"Practice",q:"In a food chain, the organisms that make their own food are called:",opts:["A. Consumers","B. Decomposers","C. Producers","D. Omnivores"],ans:"C",exp:"Producers (autotrophs, mainly plants) make their own food through photosynthesis and form the base of every food chain."},
-    {year:"Practice",q:"DNA replication occurs during which phase?",opts:["A. G1 phase","B. S phase","C. G2 phase","D. M phase"],ans:"B",exp:"DNA replication occurs during the S (Synthesis) phase of interphase in the cell cycle, before cell division."}
-  ],
-  chemistry: [
-    {year:"Practice",q:"What is the chemical formula of water?",opts:["A. H₂O₂","B. HO","C. H₂O","D. H₃O"],ans:"C",exp:"Water is H₂O, two hydrogen atoms bonded to one oxygen atom by covalent bonds."},
-    {year:"Practice",q:"The atomic number of sodium (Na) is:",opts:["A. 11","B. 12","C. 23","D. 22"],ans:"A",exp:"Sodium has atomic number 11 (11 protons). Its mass number is 23. Electron configuration: 2,8,1."},
-    {year:"Practice",q:"Which type of bond is in NaCl?",opts:["A. Covalent","B. Metallic","C. Ionic","D. Hydrogen"],ans:"C",exp:"NaCl forms when Na donates one electron to Cl. The electrostatic attraction between Na⁺ and Cl⁻ is an ionic bond."},
-    {year:"Practice",q:"pH 7 is:",opts:["A. Acidic","B. Neutral","C. Basic","D. Strongly acidic"],ans:"B",exp:"pH 7 is neutral (pure water at 25°C). pH < 7 = acidic. pH > 7 = basic/alkaline."},
-    {year:"Practice",q:"Avogadro's number is approximately:",opts:["A. 6.02 × 10²¹","B. 6.02 × 10²³","C. 6.02 × 10²⁵","D. 6.02 × 10²²"],ans:"B",exp:"Avogadro's number (Nₐ) = 6.02 × 10²³ particles per mole. Used to relate atomic mass to macroscopic quantities."},
-    {year:"Practice",q:"The lightest element in the periodic table is:",opts:["A. Helium","B. Lithium","C. Hydrogen","D. Carbon"],ans:"C",exp:"Hydrogen (H, atomic number 1) is the lightest and most abundant element in the universe."},
-    {year:"Practice",q:"Metal + Acid →",opts:["A. Salt + Water","B. Salt + Hydrogen gas","C. Oxide + Water","D. Base + Salt"],ans:"B",exp:"Metal + Acid → Salt + Hydrogen gas. Example: Zn + 2HCl → ZnCl₂ + H₂↑."},
-    {year:"Practice",q:"The process of converting gas directly to solid is called:",opts:["A. Evaporation","B. Condensation","C. Sublimation","D. Deposition"],ans:"D",exp:"Deposition (or reverse sublimation) is the direct gas to solid transition. Example: frost forming on surfaces."},
-    {year:"Practice",q:"Rusting of iron requires:",opts:["A. Oxygen only","B. Water only","C. Both oxygen and water","D. Carbon dioxide"],ans:"C",exp:"Rusting: Fe + O₂ + H₂O → Fe₂O₃·H₂O. Both oxygen AND water are needed. Remove either and rusting stops."},
-    {year:"Practice",q:"The general formula for alkanes is:",opts:["A. CₙH₂ₙ","B. CₙH₂ₙ₋₂","C. CₙH₂ₙ₊₂","D. CₙHₙ"],ans:"C",exp:"Alkanes (saturated hydrocarbons) have formula CₙH₂ₙ₊₂. Methane = CH₄ (n=1), Ethane = C₂H₆ (n=2)."},
-    {year:"Practice",q:"Which is a strong acid?",opts:["A. Acetic acid","B. Citric acid","C. Hydrochloric acid","D. Carbonic acid"],ans:"C",exp:"Hydrochloric acid (HCl) fully ionises in water, it is a strong acid. Acetic, citric, and carbonic acids are weak acids."},
-    {year:"Practice",q:"Carbon has atomic number 6. Its outermost shell has:",opts:["A. 2 electrons","B. 4 electrons","C. 6 electrons","D. 8 electrons"],ans:"B",exp:"Carbon's electron configuration: 2,4. Shell 1 has 2, shell 2 (outermost) has 4 electrons."},
-    {year:"Practice",q:"The chemical symbol for gold is:",opts:["A. Go","B. Au","C. Ag","D. Gd"],ans:"B",exp:"Gold symbol is Au, from Latin 'Aurum'. Other Latin derived symbols: Fe (iron/ferrum), Cu (copper/cuprum)."},
-    {year:"Practice",q:"Neutralisation reaction: Acid + Base produces:",opts:["A. More acid","B. More base","C. Salt and water","D. An oxide"],ans:"C",exp:"Neutralisation: Acid + Base → Salt + Water. Example: HCl + NaOH → NaCl + H₂O."},
-    {year:"Practice",q:"Isotopes have the same number of ___ but different number of ___.",opts:["A. Neutrons; protons","B. Protons; neutrons","C. Electrons; protons","D. Mass numbers; protons"],ans:"B",exp:"Isotopes: same atomic number (protons), different mass numbers (different neutrons). Example: C-12 and C-14."},
-    {year:"Practice",q:"The process of obtaining pure solid crystals from a solution is:",opts:["A. Distillation","B. Filtration","C. Crystallisation","D. Evaporation"],ans:"C",exp:"Crystallisation: dissolve solid at high temperature, then cool slowly, pure crystals form."},
-    {year:"Practice",q:"Potassium gives which colour flame in a flame test?",opts:["A. Yellow","B. Red","C. Lilac/Purple","D. Green"],ans:"C",exp:"Potassium = lilac/purple flame. Sodium = yellow. Lithium = red. Barium = green. Copper = blue green."},
-    {year:"Practice",q:"A mixture of iron filings and sand can be separated by:",opts:["A. Filtration","B. Distillation","C. Using a magnet","D. Crystallisation"],ans:"C",exp:"Iron is magnetic; sand is not. A magnet separates the iron filings from the sand, physical separation."},
-    {year:"Practice",q:"OIL RIG stands for: Oxidation Is ___, Reduction Is ___.",opts:["A. Loss; Gain","B. Gain; Loss","C. Large; Good","D. Low; Right"],ans:"A",exp:"OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain of electrons. A key memory aid for redox reactions."},
-    {year:"Practice",q:"Which metal is liquid at room temperature?",opts:["A. Sodium","B. Aluminium","C. Mercury","D. Lead"],ans:"C",exp:"Mercury (Hg) is the only pure metal that is liquid at room temperature (melting point −38.8°C). Used in thermometers."}
-  ],
-  physics: [
-    {year:"Practice",q:"The SI unit of force is:",opts:["A. Joule","B. Watt","C. Newton","D. Pascal"],ans:"C",exp:"The Newton (N) is the SI unit of force. 1 N = 1 kg⋅m/s². Named after Sir Isaac Newton."},
-    {year:"Practice",q:"Newton's First Law states that:",opts:["A. F = ma","B. Every action has an equal and opposite reaction","C. A body remains at rest or in uniform motion unless acted upon by a force","D. Force equals rate of change of momentum"],ans:"C",exp:"Newton's First Law (Law of Inertia): a body at rest stays at rest, and a body in motion continues in motion, unless acted upon by an external force."},
-    {year:"Practice",q:"The speed of light in vacuum is approximately:",opts:["A. 3×10⁶ m/s","B. 3×10⁸ m/s","C. 3×10⁵ m/s","D. 3×10¹⁰ m/s"],ans:"B",exp:"The speed of light in vacuum (c) ≈ 3×10⁸ m/s = 300,000 km/s. This is the maximum speed in the universe."},
-    {year:"Practice",q:"Ohm's Law: V =",opts:["A. I/R","B. IR","C. I+R","D. IR²"],ans:"B",exp:"Ohm's Law: V = IR. Voltage (V) equals current (I) multiplied by resistance (R). Named after Georg Simon Ohm."},
-    {year:"Practice",q:"Which type of mirror is used in car rear view mirrors?",opts:["A. Concave","B. Plane","C. Convex","D. Parabolic"],ans:"C",exp:"Convex mirrors give a wider field of view and produce upright, diminished virtual images, ideal for rear view mirrors."},
-    {year:"Practice",q:"Sound cannot travel through:",opts:["A. Water","B. Steel","C. Air","D. Vacuum"],ans:"D",exp:"Sound is a mechanical wave, it requires a medium (matter) to travel. It cannot travel through vacuum because there are no particles to vibrate."},
-    {year:"Practice",q:"Kinetic energy = ",opts:["A. mgh","B. ½mv²","C. mv","D. Fd"],ans:"B",exp:"Kinetic energy KE = ½mv², where m = mass (kg) and v = velocity (m/s). Units: Joules (J)."},
-    {year:"Practice",q:"The unit of electrical power is:",opts:["A. Volt","B. Ampere","C. Ohm","D. Watt"],ans:"D",exp:"The Watt (W) is the SI unit of power. P = IV = I²R = V²/R."},
-    {year:"Practice",q:"A transformer steps up voltage. The secondary coil has:",opts:["A. Fewer turns than the primary","B. More turns than the primary","C. Same turns as the primary","D. No turns"],ans:"B",exp:"Vs/Vp = Ns/Np. For voltage to increase (step up), secondary coil must have more turns than the primary."},
-    {year:"Practice",q:"Refraction of light occurs because of a change in:",opts:["A. Colour","B. Frequency","C. Speed","D. Amplitude"],ans:"C",exp:"Refraction occurs when light changes speed as it moves from one medium to another, causing it to bend."},
-    {year:"Practice",q:"Which is a scalar quantity?",opts:["A. Velocity","B. Force","C. Speed","D. Displacement"],ans:"C",exp:"Speed is scalar (magnitude only). Velocity, force, and displacement are vectors (magnitude AND direction)."},
-    {year:"Practice",q:"The half life of a radioactive substance is the time for:",opts:["A. All atoms to decay","B. 25% to decay","C. Half the atoms to decay","D. 75% to decay"],ans:"C",exp:"Half life: time for exactly half the radioactive atoms to decay. After 2 half lives, 25% remains. After 3, 12.5%."},
-    {year:"Practice",q:"Weight of an object on earth (mass=4kg, g=10m/s²):",opts:["A. 4N","B. 40N","C. 400N","D. 0.4N"],ans:"B",exp:"Weight = mass × g = 4 × 10 = 40N. Weight is a force; mass is a scalar quantity."},
-    {year:"Practice",q:"The phenomenon of light bending around an obstacle is:",opts:["A. Reflection","B. Refraction","C. Diffraction","D. Dispersion"],ans:"C",exp:"Diffraction is the bending of waves (including light) around obstacles or through small openings."},
-    {year:"Practice",q:"The principle of conservation of energy states that energy:",opts:["A. Can be created","B. Can be destroyed","C. Cannot be created or destroyed","D. Increases over time"],ans:"C",exp:"The Law of Conservation of Energy: energy cannot be created or destroyed, only converted from one form to another."},
-    {year:"Practice",q:"The SI unit of temperature is:",opts:["A. Celsius","B. Fahrenheit","C. Kelvin","D. Rankine"],ans:"C",exp:"The SI unit of temperature is the Kelvin (K). Absolute zero = 0 K = −273.15°C. K = °C + 273."},
-    {year:"Practice",q:"Two resistors of 6Ω each are connected in parallel. Total resistance =",opts:["A. 12Ω","B. 6Ω","C. 3Ω","D. 1Ω"],ans:"C",exp:"Parallel: 1/R = 1/R₁ + 1/R₂ = 1/6 + 1/6 = 2/6 → R = 3Ω."},
-    {year:"Practice",q:"Electromagnetic waves include all EXCEPT:",opts:["A. X-rays","B. Radio waves","C. Sound waves","D. Gamma rays"],ans:"C",exp:"Sound waves are mechanical, they need a medium. X-rays, radio waves, and gamma rays are all electromagnetic waves."},
-    {year:"Practice",q:"Pressure = Force ÷",opts:["A. Mass","B. Volume","C. Area","D. Distance"],ans:"C",exp:"Pressure P = F/A. SI unit: Pascal (Pa) = N/m². A smaller area means higher pressure for the same force."},
-    {year:"Practice",q:"An echo is caused by ___ of sound.",opts:["A. Refraction","B. Reflection","C. Diffraction","D. Absorption"],ans:"B",exp:"An echo is the reflection of sound off a hard surface back to the listener. Requires the surface to be at least 17m away."}
-  ],
-  economics: [
-    {year:"Practice",q:"The Law of Demand states that, all things being equal, as price rises:",opts:["A. Demand rises","B. Demand falls","C. Supply falls","D. Demand stays constant"],ans:"B",exp:"Law of Demand: inverse relationship between price and quantity demanded. Higher price → lower quantity demanded."},
-    {year:"Practice",q:"GDP stands for:",opts:["A. Gross Domestic Product","B. General Development Plan","C. Gross Development Programme","D. General Domestic Product"],ans:"A",exp:"GDP (Gross Domestic Product) is the total monetary value of all goods and services produced within a country in a given period."},
-    {year:"Practice",q:"Which of the following is NOT a factor of production?",opts:["A. Land","B. Labour","C. Money","D. Capital"],ans:"C",exp:"The four factors of production are: Land, Labour, Capital, and Entrepreneurship. Money is a medium of exchange, not a factor of production."},
-    {year:"Practice",q:"Inflation means a sustained ___ in the general price level.",opts:["A. Fall","B. Rise","C. Stabilisation","D. Decrease"],ans:"B",exp:"Inflation is a sustained increase in the general price level, reducing the purchasing power of money."},
-    {year:"Practice",q:"Opportunity cost refers to:",opts:["A. The price paid for a good","B. The next best alternative forgone","C. Total production cost","D. Profit from a sale"],ans:"B",exp:"Opportunity cost is the value of the next best alternative given up when making a choice, reflecting trade offs in every decision."},
-    {year:"Practice",q:"A monopoly is a market with:",opts:["A. Many sellers","B. Two sellers","C. A few large sellers","D. A single seller"],ans:"D",exp:"A monopoly has a single seller with no close substitutes, giving the seller significant price control."},
-    {year:"Practice",q:"The barter system failed mainly because of:",opts:["A. Lack of goods","B. Too many goods","C. Double coincidence of wants","D. Low prices"],ans:"C",exp:"Barter required both parties to want exactly what the other has (double coincidence of wants), very difficult to achieve."},
-    {year:"Practice",q:"When supply exceeds demand, there is a market:",opts:["A. Shortage","B. Surplus","C. Equilibrium","D. Deficit"],ans:"B",exp:"Supply > Demand → surplus (excess supply). Prices typically fall to clear the surplus until equilibrium is restored."},
-    {year:"Practice",q:"The Central Bank of Nigeria (CBN) controls:",opts:["A. Road construction","B. Monetary policy","C. Tax collection","D. Civil service pay"],ans:"B",exp:"The CBN controls Nigeria's monetary policy, managing money supply, interest rates, and banking system stability."},
-    {year:"Practice",q:"VAT is a(n) ___ tax.",opts:["A. Direct","B. Corporate","C. Income","D. Indirect"],ans:"D",exp:"VAT (Value Added Tax) is an indirect tax levied on goods and services, collected by businesses on behalf of the government."},
-    {year:"Practice",q:"Division of labour means:",opts:["A. Splitting workers by gender","B. Breaking work into specialised tasks","C. Equal profit sharing","D. Part time employment"],ans:"B",exp:"Division of labour: production broken into specialised tasks performed by different workers, increasing efficiency and output."},
-    {year:"Practice",q:"Elasticity of demand for necessities is typically:",opts:["A. Highly elastic","B. Perfectly elastic","C. Inelastic","D. Unit elastic"],ans:"C",exp:"Necessities (food, medicine) have inelastic demand, quantity demanded changes little even when prices change significantly."},
-    {year:"Practice",q:"A budget deficit occurs when:",opts:["A. Revenue equals expenditure","B. Revenue exceeds expenditure","C. Expenditure exceeds revenue","D. Expenditure equals zero"],ans:"C",exp:"Budget deficit: government expenditure > government revenue. The government must borrow to cover the difference."},
-    {year:"Practice",q:"The primary sector involves:",opts:["A. Manufacturing","B. Services","C. Extraction of natural resources","D. Finance"],ans:"C",exp:"Primary sector: extraction and harvesting of natural resources, agriculture, mining, fishing, forestry."},
-    {year:"Practice",q:"Microeconomics studies:",opts:["A. National income","B. International trade","C. Individual firms and consumers","D. The entire economy"],ans:"C",exp:"Microeconomics: individual economic units (consumers, firms, markets). Macroeconomics: economy as a whole."},
-    {year:"Practice",q:"Laissez faire economic policy means:",opts:["A. Government controls all production","B. Market forces determine economic activity freely","C. Equal income distribution","D. Planned economy"],ans:"B",exp:"Laissez faire (French: 'let do') = minimum government intervention, allowing market forces to determine outcomes."},
-    {year:"Practice",q:"An increase in money supply (ceteris paribus) tends to cause:",opts:["A. Deflation","B. No change","C. Inflation","D. Reduced GDP"],ans:"C",exp:"More money chasing the same goods = inflation. Quantity theory: MV = PQ, more M → higher P."},
-    {year:"Practice",q:"Consumer surplus is the difference between:",opts:["A. Price paid and cost of production","B. Maximum willingness to pay and actual price paid","C. Revenue and profit","D. Supply and demand"],ans:"B",exp:"Consumer surplus: the benefit consumers gain when they pay less than the maximum they were willing to pay."},
-    {year:"Practice",q:"Diminishing marginal utility means each additional unit consumed gives:",opts:["A. More satisfaction","B. The same satisfaction","C. No satisfaction","D. Less satisfaction"],ans:"D",exp:"Law of diminishing marginal utility: additional satisfaction decreases with each successive unit consumed."},
-    {year:"Practice",q:"A price ceiling set BELOW the equilibrium price causes:",opts:["A. A surplus","B. No change","C. A shortage","D. Higher prices"],ans:"C",exp:"Price ceiling below equilibrium: Qd > Qs → shortage. Example: rent control leads to housing shortages."}
-  ]
+ "english": [
+  {
+   "year": "Practice",
+   "q": "Choose the word nearest in meaning to FASTIDIOUS.",
+   "opts": [
+    "A. Lazy",
+    "B. Generous",
+    "C. Fussy and hard to please",
+    "D. Talkative"
+   ],
+   "ans": "C",
+   "exp": "FASTIDIOUS means very attentive to detail and difficult to please. 'Fussy and hard to please' is the correct meaning."
+  },
+  {
+   "year": "Practice",
+   "q": "Select the option that correctly fills the gap: 'The committee ___ yet to submit its report.'",
+   "opts": [
+    "A. is",
+    "B. are",
+    "C. were",
+    "D. have"
+   ],
+   "ans": "A",
+   "exp": "'Committee' is a collective noun acting as a single unit here, so it takes the singular verb 'is'."
+  },
+  {
+   "year": "Practice",
+   "q": "Identify the figure of speech in: 'The classroom was a zoo.'",
+   "opts": [
+    "A. Simile",
+    "B. Metaphor",
+    "C. Personification",
+    "D. Hyperbole"
+   ],
+   "ans": "B",
+   "exp": "A metaphor makes a direct comparison without 'like' or 'as'. 'The classroom WAS a zoo' not 'like a zoo' (which would be a simile)."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the correctly punctuated sentence.",
+   "opts": [
+    "A. She asked, where are you going.",
+    "B. She asked where are you going?",
+    "C. She asked: where are you going.",
+    "D. She asked, \"Where are you going?\""
+   ],
+   "ans": "D",
+   "exp": "Direct speech requires a comma after the reporting verb, opening quotation marks, a capital letter, and a question mark inside the closing quotes."
+  },
+  {
+   "year": "Practice",
+   "q": "The word VERBOSE is antonymous to:",
+   "opts": [
+    "A. Concise",
+    "B. Wordy",
+    "C. Talkative",
+    "D. Eloquent"
+   ],
+   "ans": "A",
+   "exp": "VERBOSE means using too many words. Its antonym is CONCISE, brief and to the point."
+  },
+  {
+   "year": "Practice",
+   "q": "Which sentence contains a split infinitive?",
+   "opts": [
+    "A. She decided to go home early.",
+    "B. He wants to quickly finish his work.",
+    "C. They agreed to leave together.",
+    "D. We need to study harder."
+   ],
+   "ans": "B",
+   "exp": "A split infinitive has an adverb inserted between 'to' and the verb. 'To quickly finish' splits the infinitive 'to finish'."
+  },
+  {
+   "year": "Practice",
+   "q": "'To have a card up one's sleeve' means:",
+   "opts": [
+    "A. To cheat at cards",
+    "B. To be well dressed",
+    "C. To have a secret advantage",
+    "D. To be a good card player"
+   ],
+   "ans": "C",
+   "exp": "This idiom means to have a secret plan or advantage held in reserve for use when needed."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the option with correct subject verb agreement: '___ of the students has submitted the assignment.'",
+   "opts": [
+    "A. All",
+    "B. Most",
+    "C. Each",
+    "D. Several"
+   ],
+   "ans": "C",
+   "exp": "'Each' is singular and takes a singular verb. 'Each of the students HAS submitted' is grammatically correct."
+  },
+  {
+   "year": "Practice",
+   "q": "The grammatical name for 'Running is good exercise' is:",
+   "opts": [
+    "A. Infinitive phrase",
+    "B. Present participle",
+    "C. Verbal adjective",
+    "D. Gerund as subject"
+   ],
+   "ans": "D",
+   "exp": "'Running' is a gerund (verb used as noun) functioning as the subject of the sentence."
+  },
+  {
+   "year": "Practice",
+   "q": "Which word is a homophone of BARE?",
+   "opts": [
+    "A. Bear",
+    "B. Beer",
+    "C. Bore",
+    "D. Bale"
+   ],
+   "ans": "A",
+   "exp": "BARE (uncovered) and BEAR (animal/to carry) are homophones, they sound identical but have different spellings and meanings."
+  },
+  {
+   "year": "Practice",
+   "q": "The plural of CRITERION is:",
+   "opts": [
+    "A. Criterions",
+    "B. Criterias",
+    "C. Criteriae",
+    "D. Criteria"
+   ],
+   "ans": "D",
+   "exp": "CRITERION comes from Greek and forms its plural as CRITERIA. Other Greek plurals: phenomenon/phenomena, datum/data."
+  },
+  {
+   "year": "Practice",
+   "q": "Identify the type of clause: 'Although it rained heavily, the match continued.'",
+   "opts": [
+    "A. Adverbial clause of concession",
+    "B. Relative clause",
+    "C. Noun clause",
+    "D. Conditional clause"
+   ],
+   "ans": "A",
+   "exp": "'Although it rained heavily' is an adverbial clause of concession, it concedes a point while the main clause contradicts it."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the word that best completes: 'The government has taken ___ measures to curb inflation.'",
+   "opts": [
+    "A. Drastic",
+    "B. Dramatic",
+    "C. Draconian",
+    "D. All of the above"
+   ],
+   "ans": "D",
+   "exp": "All three words, drastic (extreme), dramatic (striking), and draconian (harsh), can describe severe measures against inflation."
+  },
+  {
+   "year": "Practice",
+   "q": "The literary device in 'The stars winked at us' is:",
+   "opts": [
+    "A. Simile",
+    "B. Metaphor",
+    "C. Personification",
+    "D. Alliteration"
+   ],
+   "ans": "C",
+   "exp": "Personification gives human characteristics to non human things. Stars cannot 'wink' that is a human action attributed to stars."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the sentence in the passive voice.",
+   "opts": [
+    "A. The boy kicked the ball.",
+    "B. The ball was kicked by the boy.",
+    "C. The boy is kicking the ball.",
+    "D. The boy had kicked the ball."
+   ],
+   "ans": "B",
+   "exp": "In the passive voice, the subject receives the action. 'The ball was kicked by the boy' the ball (subject) receives the action."
+  },
+  {
+   "year": "Practice",
+   "q": "LOQUACIOUS means:",
+   "opts": [
+    "A. Very quiet",
+    "B. Very rude",
+    "C. Very intelligent",
+    "D. Very talkative"
+   ],
+   "ans": "D",
+   "exp": "LOQUACIOUS means talking a great deal, talkative. From Latin 'loqui' (to speak). Synonym: garrulous, verbose."
+  },
+  {
+   "year": "Practice",
+   "q": "Which sentence uses the apostrophe correctly?",
+   "opts": [
+    "A. The students books are here.",
+    "B. The student's books are here.",
+    "C. The students' books are here.",
+    "D. Both B and C"
+   ],
+   "ans": "D",
+   "exp": "B is correct for one student's books. C is correct for multiple students' books. Both use the apostrophe correctly for their respective meanings."
+  },
+  {
+   "year": "Practice",
+   "q": "The word INDIGENT means:",
+   "opts": [
+    "A. Native to a place",
+    "B. Angry",
+    "C. Very poor",
+    "D. Intelligent"
+   ],
+   "ans": "C",
+   "exp": "INDIGENT means poor and needy. Do not confuse with INDIGENOUS (native to a place), a common exam trick."
+  },
+  {
+   "year": "Practice",
+   "q": "'She burns the candle at both ends' means:",
+   "opts": [
+    "A. She overworks herself",
+    "B. She is wasteful",
+    "C. She is very intelligent",
+    "D. She is good at multitasking"
+   ],
+   "ans": "A",
+   "exp": "To 'burn the candle at both ends' means to exhaust oneself by working excessively, staying up too late and waking too early."
+  },
+  {
+   "year": "Practice",
+   "q": "Choose the correct form: 'By this time tomorrow, we ___ the exam.'",
+   "opts": [
+    "A. will finish",
+    "B. will have finished",
+    "C. would finish",
+    "D. finish"
+   ],
+   "ans": "B",
+   "exp": "'By this time tomorrow' signals a future perfect tense, an action that will be completed before a specific future time. 'Will have finished' is correct."
+  }
+ ],
+ "mathematics": [
+  {
+   "year": "Practice",
+   "q": "If 3x + 2 = 14, find x.",
+   "opts": [
+    "A. 3",
+    "B. 4",
+    "C. 5",
+    "D. 6"
+   ],
+   "ans": "B",
+   "exp": "3x = 14 − 2 = 12 → x = 12 ÷ 3 = 4."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the gradient of the line 4y − 8x = 12.",
+   "opts": [
+    "A. −2",
+    "B. 3",
+    "C. 2",
+    "D. 4"
+   ],
+   "ans": "C",
+   "exp": "Rearrange: 4y = 8x + 12 → y = 2x + 3. Gradient (coefficient of x) = 2."
+  },
+  {
+   "year": "Practice",
+   "q": "The simple interest on ₦80,000 at 5% per annum for 2 years is:",
+   "opts": [
+    "A. ₦8,000",
+    "B. ₦4,000",
+    "C. ₦10,000",
+    "D. ₦16,000"
+   ],
+   "ans": "A",
+   "exp": "SI = (P × R × T) ÷ 100 = (80,000 × 5 × 2) ÷ 100 = 800,000 ÷ 100 = ₦8,000."
+  },
+  {
+   "year": "Practice",
+   "q": "Simplify: log₁₀ 100 + log₁₀ 10",
+   "opts": [
+    "A. 2",
+    "B. 10",
+    "C. 20",
+    "D. 3"
+   ],
+   "ans": "D",
+   "exp": "log₁₀ 100 = 2 (since 10² = 100). log₁₀ 10 = 1. Sum = 2 + 1 = 3."
+  },
+  {
+   "year": "Practice",
+   "q": "A circle has a radius of 7cm. Find its area. (π = 22/7)",
+   "opts": [
+    "A. 44cm²",
+    "B. 77cm²",
+    "C. 154cm²",
+    "D. 176cm²"
+   ],
+   "ans": "C",
+   "exp": "Area = πr² = (22/7) × 7² = (22/7) × 49 = 22 × 7 = 154cm²."
+  },
+  {
+   "year": "Practice",
+   "q": "Factorise: x² + 7x + 12",
+   "opts": [
+    "A. (x+2)(x+6)",
+    "B. (x+3)(x+4)",
+    "C. (x+1)(x+12)",
+    "D. (x−3)(x−4)"
+   ],
+   "ans": "B",
+   "exp": "Find two numbers that multiply to 12 and add to 7: 3 and 4. So (x+3)(x+4). Check: x²+4x+3x+12 = x²+7x+12. ✓"
+  },
+  {
+   "year": "Practice",
+   "q": "If the mean of 4, 7, x, 10, 9 is 8, find x.",
+   "opts": [
+    "A. 10",
+    "B. 8",
+    "C. 9",
+    "D. 11"
+   ],
+   "ans": "A",
+   "exp": "Mean = sum ÷ count → 8 = (4+7+x+10+9) ÷ 5 → 40 = 30+x → x = 10."
+  },
+  {
+   "year": "Practice",
+   "q": "Solve: 2^(x+1) = 16",
+   "opts": [
+    "A. 2",
+    "B. 4",
+    "C. 5",
+    "D. 3"
+   ],
+   "ans": "D",
+   "exp": "16 = 2⁴. So 2^(x+1) = 2⁴ → x+1 = 4 → x = 3."
+  },
+  {
+   "year": "Practice",
+   "q": "The sum of interior angles of a pentagon is:",
+   "opts": [
+    "A. 360°",
+    "B. 720°",
+    "C. 900°",
+    "D. 540°"
+   ],
+   "ans": "D",
+   "exp": "Sum of interior angles = (n−2) × 180°. Pentagon: (5−2) × 180° = 3 × 180° = 540°."
+  },
+  {
+   "year": "Practice",
+   "q": "Convert 1011₂ to base 10.",
+   "opts": [
+    "A. 9",
+    "B. 11",
+    "C. 10",
+    "D. 13"
+   ],
+   "ans": "B",
+   "exp": "1011₂ = (1×2³)+(0×2²)+(1×2¹)+(1×2⁰) = 8+0+2+1 = 11₁₀."
+  },
+  {
+   "year": "Practice",
+   "q": "If P = {2,4,6,8} and Q = {4,8,12}, find P∩Q.",
+   "opts": [
+    "A. {2,4,6,8,12}",
+    "B. {4,6,8}",
+    "C. {4,8}",
+    "D. {2,6}"
+   ],
+   "ans": "C",
+   "exp": "Intersection contains elements in BOTH sets. Common elements: 4 and 8. P∩Q = {4,8}."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the value of x if: (x/3) + 4 = 7",
+   "opts": [
+    "A. 9",
+    "B. 6",
+    "C. 12",
+    "D. 3"
+   ],
+   "ans": "A",
+   "exp": "x/3 = 7−4 = 3 → x = 3 × 3 = 9."
+  },
+  {
+   "year": "Practice",
+   "q": "A rectangle has area 48cm² and width 6cm. Find its perimeter.",
+   "opts": [
+    "A. 28cm",
+    "B. 24cm",
+    "C. 32cm",
+    "D. 18cm"
+   ],
+   "ans": "A",
+   "exp": "Length = 48 ÷ 6 = 8cm. Perimeter = 2(l+w) = 2(8+6) = 2×14 = 28cm."
+  },
+  {
+   "year": "Practice",
+   "q": "Evaluate: 5! ÷ 3!",
+   "opts": [
+    "A. 10",
+    "B. 20",
+    "C. 15",
+    "D. 60"
+   ],
+   "ans": "B",
+   "exp": "5! = 120. 3! = 6. 120 ÷ 6 = 20. Alternatively: 5!/3! = 5×4 = 20."
+  },
+  {
+   "year": "Practice",
+   "q": "The probability that an event occurs is 0.35. What is the probability it does NOT occur?",
+   "opts": [
+    "A. 0.35",
+    "B. 0.65",
+    "C. 0.45",
+    "D. 0.55"
+   ],
+   "ans": "B",
+   "exp": "P(not A) = 1 − P(A) = 1 − 0.35 = 0.65."
+  },
+  {
+   "year": "Practice",
+   "q": "Simplify: (3²)³",
+   "opts": [
+    "A. 3⁵",
+    "B. 3⁹",
+    "C. 3⁸",
+    "D. 3⁶"
+   ],
+   "ans": "D",
+   "exp": "(3²)³ = 3^(2×3) = 3⁶. Power of a power: multiply the indices."
+  },
+  {
+   "year": "Practice",
+   "q": "Find the volume of a cube with side 5cm.",
+   "opts": [
+    "A. 25cm³",
+    "B. 75cm³",
+    "C. 125cm³",
+    "D. 150cm³"
+   ],
+   "ans": "C",
+   "exp": "Volume of cube = s³ = 5³ = 5×5×5 = 125cm³."
+  },
+  {
+   "year": "Practice",
+   "q": "Solve for x: 4x − 3 > 2x + 5",
+   "opts": [
+    "A. x > 4",
+    "B. x < 4",
+    "C. x > −4",
+    "D. x < −4"
+   ],
+   "ans": "A",
+   "exp": "4x − 2x > 5 + 3 → 2x > 8 → x > 4."
+  },
+  {
+   "year": "Practice",
+   "q": "The HCF of 36 and 48 is:",
+   "opts": [
+    "A. 6",
+    "B. 12",
+    "C. 18",
+    "D. 24"
+   ],
+   "ans": "B",
+   "exp": "Factors of 36: 1,2,3,4,6,9,12,18,36. Factors of 48: 1,2,3,4,6,8,12,16,24,48. HCF = 12."
+  },
+  {
+   "year": "Practice",
+   "q": "A man's salary is ₦120,000. He saves 25%. How much does he save?",
+   "opts": [
+    "A. ₦25,000",
+    "B. ₦35,000",
+    "C. ₦40,000",
+    "D. ₦30,000"
+   ],
+   "ans": "D",
+   "exp": "25% of ₦120,000 = 0.25 × 120,000 = ₦30,000."
+  }
+ ],
+ "biology": [
+  {
+   "year": "Practice",
+   "q": "Which organelle is called the powerhouse of the cell?",
+   "opts": [
+    "A. Mitochondria",
+    "B. Nucleus",
+    "C. Ribosome",
+    "D. Golgi apparatus"
+   ],
+   "ans": "A",
+   "exp": "The mitochondria produces ATP (energy) through cellular respiration. It is called the 'powerhouse of the cell'."
+  },
+  {
+   "year": "Practice",
+   "q": "The process by which plants make food is called:",
+   "opts": [
+    "A. Respiration",
+    "B. Transpiration",
+    "C. Osmosis",
+    "D. Photosynthesis"
+   ],
+   "ans": "D",
+   "exp": "Photosynthesis: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂. Occurs in chloroplasts."
+  },
+  {
+   "year": "Practice",
+   "q": "DNA is found mainly in the:",
+   "opts": [
+    "A. Cytoplasm",
+    "B. Cell membrane",
+    "C. Nucleus",
+    "D. Ribosome"
+   ],
+   "ans": "C",
+   "exp": "DNA (genetic material) is stored in the nucleus of eukaryotic cells, within chromosomes."
+  },
+  {
+   "year": "Practice",
+   "q": "Which blood type is the universal donor?",
+   "opts": [
+    "A. AB",
+    "B. O",
+    "C. A",
+    "D. B"
+   ],
+   "ans": "B",
+   "exp": "Blood group O (specifically O negative) lacks A and B antigens, making it safe to donate to all blood types."
+  },
+  {
+   "year": "Practice",
+   "q": "Osmosis is the movement of water from:",
+   "opts": [
+    "A. Low to high concentration",
+    "B. High water potential to low water potential",
+    "C. High concentration to low concentration",
+    "D. Low water potential to high water potential"
+   ],
+   "ans": "B",
+   "exp": "Osmosis: water moves from HIGH water potential (dilute solution) to LOW water potential (concentrated solution) through a semi permeable membrane."
+  },
+  {
+   "year": "Practice",
+   "q": "The structural unit of the kidney is the:",
+   "opts": [
+    "A. Neuron",
+    "B. Alveolus",
+    "C. Nephron",
+    "D. Villus"
+   ],
+   "ans": "C",
+   "exp": "The nephron is the functional unit of the kidney. Each kidney has about 1 million nephrons that filter blood and form urine."
+  },
+  {
+   "year": "Practice",
+   "q": "Which of the following carries oxygen from the lungs to body tissues?",
+   "opts": [
+    "A. Red blood cells",
+    "B. White blood cells",
+    "C. Platelets",
+    "D. Plasma"
+   ],
+   "ans": "A",
+   "exp": "Red blood cells contain haemoglobin, which binds oxygen and transports it from the lungs to body tissues."
+  },
+  {
+   "year": "Practice",
+   "q": "The male reproductive organ in a flower is the:",
+   "opts": [
+    "A. Pistil",
+    "B. Stigma",
+    "C. Sepal",
+    "D. Stamen"
+   ],
+   "ans": "D",
+   "exp": "The stamen is the male reproductive organ, consisting of the filament and anther (which produces pollen)."
+  },
+  {
+   "year": "Practice",
+   "q": "Malaria is caused by:",
+   "opts": [
+    "A. Plasmodium (a protozoan)",
+    "B. A virus",
+    "C. A bacterium",
+    "D. A fungus"
+   ],
+   "ans": "A",
+   "exp": "Malaria is caused by Plasmodium, a protozoan parasite. It is transmitted by the female Anopheles mosquito."
+  },
+  {
+   "year": "Practice",
+   "q": "The process of breaking down food in the body is called:",
+   "opts": [
+    "A. Absorption",
+    "B. Digestion",
+    "C. Assimilation",
+    "D. Excretion"
+   ],
+   "ans": "B",
+   "exp": "Digestion is the mechanical and chemical breakdown of food into smaller molecules that can be absorbed into the bloodstream."
+  },
+  {
+   "year": "Practice",
+   "q": "Which vitamin is produced when skin is exposed to sunlight?",
+   "opts": [
+    "A. Vitamin A",
+    "B. Vitamin B",
+    "C. Vitamin C",
+    "D. Vitamin D"
+   ],
+   "ans": "D",
+   "exp": "Vitamin D is synthesised in the skin when exposed to UV rays from sunlight. Essential for calcium absorption and bone health."
+  },
+  {
+   "year": "Practice",
+   "q": "Aerobic respiration requires:",
+   "opts": [
+    "A. Carbon dioxide",
+    "B. No gas",
+    "C. Nitrogen",
+    "D. Oxygen"
+   ],
+   "ans": "D",
+   "exp": "Aerobic respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP. Requires oxygen, produces much more energy than anaerobic."
+  },
+  {
+   "year": "Practice",
+   "q": "The basic unit of classification is the:",
+   "opts": [
+    "A. Family",
+    "B. Genus",
+    "C. Species",
+    "D. Order"
+   ],
+   "ans": "C",
+   "exp": "Species is the most basic unit of biological classification. Members of a species can interbreed to produce fertile offspring."
+  },
+  {
+   "year": "Practice",
+   "q": "Which gland produces insulin?",
+   "opts": [
+    "A. Thyroid",
+    "B. Adrenal",
+    "C. Pituitary",
+    "D. Pancreas"
+   ],
+   "ans": "D",
+   "exp": "Insulin is produced by the beta cells (Islets of Langerhans) of the pancreas. It lowers blood glucose levels."
+  },
+  {
+   "year": "Practice",
+   "q": "Transpiration in plants occurs mainly through the:",
+   "opts": [
+    "A. Stomata",
+    "B. Roots",
+    "C. Stem",
+    "D. Flowers"
+   ],
+   "ans": "A",
+   "exp": "Transpiration (loss of water vapour) occurs mainly through stomata, tiny pores found mainly on the underside of leaves."
+  },
+  {
+   "year": "Practice",
+   "q": "Which part of the brain controls balance?",
+   "opts": [
+    "A. Cerebrum",
+    "B. Medulla oblongata",
+    "C. Cerebellum",
+    "D. Hypothalamus"
+   ],
+   "ans": "C",
+   "exp": "The cerebellum controls balance, coordination, and fine motor movements."
+  },
+  {
+   "year": "Practice",
+   "q": "The human immune system fights infections by producing:",
+   "opts": [
+    "A. Antigens",
+    "B. Antibodies",
+    "C. Hormones",
+    "D. Enzymes"
+   ],
+   "ans": "B",
+   "exp": "Antibodies are proteins produced by B-lymphocytes (white blood cells) in response to antigens (foreign substances)."
+  },
+  {
+   "year": "Practice",
+   "q": "Photosynthesis takes place in the:",
+   "opts": [
+    "A. Mitochondria",
+    "B. Nucleus",
+    "C. Chloroplast",
+    "D. Vacuole"
+   ],
+   "ans": "C",
+   "exp": "Photosynthesis occurs in chloroplasts, which contain the green pigment chlorophyll that absorbs light energy."
+  },
+  {
+   "year": "Practice",
+   "q": "In a food chain, the organisms that make their own food are called:",
+   "opts": [
+    "A. Consumers",
+    "B. Producers",
+    "C. Decomposers",
+    "D. Omnivores"
+   ],
+   "ans": "B",
+   "exp": "Producers (autotrophs, mainly plants) make their own food through photosynthesis and form the base of every food chain."
+  },
+  {
+   "year": "Practice",
+   "q": "DNA replication occurs during which phase?",
+   "opts": [
+    "A. G1 phase",
+    "B. G2 phase",
+    "C. M phase",
+    "D. S phase"
+   ],
+   "ans": "D",
+   "exp": "DNA replication occurs during the S (Synthesis) phase of interphase in the cell cycle, before cell division."
+  }
+ ],
+ "chemistry": [
+  {
+   "year": "Practice",
+   "q": "What is the chemical formula of water?",
+   "opts": [
+    "A. H₂O₂",
+    "B. HO",
+    "C. H₂O",
+    "D. H₃O"
+   ],
+   "ans": "C",
+   "exp": "Water is H₂O, two hydrogen atoms bonded to one oxygen atom by covalent bonds."
+  },
+  {
+   "year": "Practice",
+   "q": "The atomic number of sodium (Na) is:",
+   "opts": [
+    "A. 12",
+    "B. 11",
+    "C. 23",
+    "D. 22"
+   ],
+   "ans": "B",
+   "exp": "Sodium has atomic number 11 (11 protons). Its mass number is 23. Electron configuration: 2,8,1."
+  },
+  {
+   "year": "Practice",
+   "q": "Which type of bond is in NaCl?",
+   "opts": [
+    "A. Covalent",
+    "B. Metallic",
+    "C. Hydrogen",
+    "D. Ionic"
+   ],
+   "ans": "D",
+   "exp": "NaCl forms when Na donates one electron to Cl. The electrostatic attraction between Na⁺ and Cl⁻ is an ionic bond."
+  },
+  {
+   "year": "Practice",
+   "q": "pH 7 is:",
+   "opts": [
+    "A. Neutral",
+    "B. Acidic",
+    "C. Basic",
+    "D. Strongly acidic"
+   ],
+   "ans": "A",
+   "exp": "pH 7 is neutral (pure water at 25°C). pH < 7 = acidic. pH > 7 = basic/alkaline."
+  },
+  {
+   "year": "Practice",
+   "q": "Avogadro's number is approximately:",
+   "opts": [
+    "A. 6.02 × 10²¹",
+    "B. 6.02 × 10²³",
+    "C. 6.02 × 10²⁵",
+    "D. 6.02 × 10²²"
+   ],
+   "ans": "B",
+   "exp": "Avogadro's number (Nₐ) = 6.02 × 10²³ particles per mole. Used to relate atomic mass to macroscopic quantities."
+  },
+  {
+   "year": "Practice",
+   "q": "The lightest element in the periodic table is:",
+   "opts": [
+    "A. Helium",
+    "B. Lithium",
+    "C. Hydrogen",
+    "D. Carbon"
+   ],
+   "ans": "C",
+   "exp": "Hydrogen (H, atomic number 1) is the lightest and most abundant element in the universe."
+  },
+  {
+   "year": "Practice",
+   "q": "Metal + Acid →",
+   "opts": [
+    "A. Salt + Water",
+    "B. Oxide + Water",
+    "C. Base + Salt",
+    "D. Salt + Hydrogen gas"
+   ],
+   "ans": "D",
+   "exp": "Metal + Acid → Salt + Hydrogen gas. Example: Zn + 2HCl → ZnCl₂ + H₂↑."
+  },
+  {
+   "year": "Practice",
+   "q": "The process of converting gas directly to solid is called:",
+   "opts": [
+    "A. Deposition",
+    "B. Evaporation",
+    "C. Condensation",
+    "D. Sublimation"
+   ],
+   "ans": "A",
+   "exp": "Deposition (or reverse sublimation) is the direct gas to solid transition. Example: frost forming on surfaces."
+  },
+  {
+   "year": "Practice",
+   "q": "Rusting of iron requires:",
+   "opts": [
+    "A. Both oxygen and water",
+    "B. Oxygen only",
+    "C. Water only",
+    "D. Carbon dioxide"
+   ],
+   "ans": "A",
+   "exp": "Rusting: Fe + O₂ + H₂O → Fe₂O₃·H₂O. Both oxygen AND water are needed. Remove either and rusting stops."
+  },
+  {
+   "year": "Practice",
+   "q": "The general formula for alkanes is:",
+   "opts": [
+    "A. CₙH₂ₙ",
+    "B. CₙH₂ₙ₋₂",
+    "C. CₙH₂ₙ₊₂",
+    "D. CₙHₙ"
+   ],
+   "ans": "C",
+   "exp": "Alkanes (saturated hydrocarbons) have formula CₙH₂ₙ₊₂. Methane = CH₄ (n=1), Ethane = C₂H₆ (n=2)."
+  },
+  {
+   "year": "Practice",
+   "q": "Which is a strong acid?",
+   "opts": [
+    "A. Acetic acid",
+    "B. Citric acid",
+    "C. Carbonic acid",
+    "D. Hydrochloric acid"
+   ],
+   "ans": "D",
+   "exp": "Hydrochloric acid (HCl) fully ionises in water, it is a strong acid. Acetic, citric, and carbonic acids are weak acids."
+  },
+  {
+   "year": "Practice",
+   "q": "Carbon has atomic number 6. Its outermost shell has:",
+   "opts": [
+    "A. 2 electrons",
+    "B. 4 electrons",
+    "C. 6 electrons",
+    "D. 8 electrons"
+   ],
+   "ans": "B",
+   "exp": "Carbon's electron configuration: 2,4. Shell 1 has 2, shell 2 (outermost) has 4 electrons."
+  },
+  {
+   "year": "Practice",
+   "q": "The chemical symbol for gold is:",
+   "opts": [
+    "A. Go",
+    "B. Ag",
+    "C. Gd",
+    "D. Au"
+   ],
+   "ans": "D",
+   "exp": "Gold symbol is Au, from Latin 'Aurum'. Other Latin derived symbols: Fe (iron/ferrum), Cu (copper/cuprum)."
+  },
+  {
+   "year": "Practice",
+   "q": "Neutralisation reaction: Acid + Base produces:",
+   "opts": [
+    "A. More acid",
+    "B. Salt and water",
+    "C. More base",
+    "D. An oxide"
+   ],
+   "ans": "B",
+   "exp": "Neutralisation: Acid + Base → Salt + Water. Example: HCl + NaOH → NaCl + H₂O."
+  },
+  {
+   "year": "Practice",
+   "q": "Isotopes have the same number of ___ but different number of ___.",
+   "opts": [
+    "A. Protons; neutrons",
+    "B. Neutrons; protons",
+    "C. Electrons; protons",
+    "D. Mass numbers; protons"
+   ],
+   "ans": "A",
+   "exp": "Isotopes: same atomic number (protons), different mass numbers (different neutrons). Example: C-12 and C-14."
+  },
+  {
+   "year": "Practice",
+   "q": "The process of obtaining pure solid crystals from a solution is:",
+   "opts": [
+    "A. Distillation",
+    "B. Filtration",
+    "C. Crystallisation",
+    "D. Evaporation"
+   ],
+   "ans": "C",
+   "exp": "Crystallisation: dissolve solid at high temperature, then cool slowly, pure crystals form."
+  },
+  {
+   "year": "Practice",
+   "q": "Potassium gives which colour flame in a flame test?",
+   "opts": [
+    "A. Yellow",
+    "B. Lilac/Purple",
+    "C. Red",
+    "D. Green"
+   ],
+   "ans": "B",
+   "exp": "Potassium = lilac/purple flame. Sodium = yellow. Lithium = red. Barium = green. Copper = blue green."
+  },
+  {
+   "year": "Practice",
+   "q": "A mixture of iron filings and sand can be separated by:",
+   "opts": [
+    "A. Filtration",
+    "B. Distillation",
+    "C. Using a magnet",
+    "D. Crystallisation"
+   ],
+   "ans": "C",
+   "exp": "Iron is magnetic; sand is not. A magnet separates the iron filings from the sand, physical separation."
+  },
+  {
+   "year": "Practice",
+   "q": "OIL RIG stands for: Oxidation Is ___, Reduction Is ___.",
+   "opts": [
+    "A. Gain; Loss",
+    "B. Large; Good",
+    "C. Low; Right",
+    "D. Loss; Gain"
+   ],
+   "ans": "D",
+   "exp": "OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain of electrons. A key memory aid for redox reactions."
+  },
+  {
+   "year": "Practice",
+   "q": "Which metal is liquid at room temperature?",
+   "opts": [
+    "A. Mercury",
+    "B. Sodium",
+    "C. Aluminium",
+    "D. Lead"
+   ],
+   "ans": "A",
+   "exp": "Mercury (Hg) is the only pure metal that is liquid at room temperature (melting point −38.8°C). Used in thermometers."
+  }
+ ],
+ "physics": [
+  {
+   "year": "Practice",
+   "q": "The SI unit of force is:",
+   "opts": [
+    "A. Joule",
+    "B. Watt",
+    "C. Newton",
+    "D. Pascal"
+   ],
+   "ans": "C",
+   "exp": "The Newton (N) is the SI unit of force. 1 N = 1 kg⋅m/s². Named after Sir Isaac Newton."
+  },
+  {
+   "year": "Practice",
+   "q": "Newton's First Law states that:",
+   "opts": [
+    "A. F = ma",
+    "B. Every action has an equal and opposite reaction",
+    "C. Force equals rate of change of momentum",
+    "D. A body remains at rest or in uniform motion unless acted upon by a force"
+   ],
+   "ans": "D",
+   "exp": "Newton's First Law (Law of Inertia): a body at rest stays at rest, and a body in motion continues in motion, unless acted upon by an external force."
+  },
+  {
+   "year": "Practice",
+   "q": "The speed of light in vacuum is approximately:",
+   "opts": [
+    "A. 3×10⁸ m/s",
+    "B. 3×10⁶ m/s",
+    "C. 3×10⁵ m/s",
+    "D. 3×10¹⁰ m/s"
+   ],
+   "ans": "A",
+   "exp": "The speed of light in vacuum (c) ≈ 3×10⁸ m/s = 300,000 km/s. This is the maximum speed in the universe."
+  },
+  {
+   "year": "Practice",
+   "q": "Ohm's Law: V =",
+   "opts": [
+    "A. I/R",
+    "B. IR",
+    "C. I+R",
+    "D. IR²"
+   ],
+   "ans": "B",
+   "exp": "Ohm's Law: V = IR. Voltage (V) equals current (I) multiplied by resistance (R). Named after Georg Simon Ohm."
+  },
+  {
+   "year": "Practice",
+   "q": "Which type of mirror is used in car rear view mirrors?",
+   "opts": [
+    "A. Concave",
+    "B. Convex",
+    "C. Plane",
+    "D. Parabolic"
+   ],
+   "ans": "B",
+   "exp": "Convex mirrors give a wider field of view and produce upright, diminished virtual images, ideal for rear view mirrors."
+  },
+  {
+   "year": "Practice",
+   "q": "Sound cannot travel through:",
+   "opts": [
+    "A. Vacuum",
+    "B. Water",
+    "C. Steel",
+    "D. Air"
+   ],
+   "ans": "A",
+   "exp": "Sound is a mechanical wave, it requires a medium (matter) to travel. It cannot travel through vacuum because there are no particles to vibrate."
+  },
+  {
+   "year": "Practice",
+   "q": "Kinetic energy = ",
+   "opts": [
+    "A. mgh",
+    "B. mv",
+    "C. Fd",
+    "D. ½mv²"
+   ],
+   "ans": "D",
+   "exp": "Kinetic energy KE = ½mv², where m = mass (kg) and v = velocity (m/s). Units: Joules (J)."
+  },
+  {
+   "year": "Practice",
+   "q": "The unit of electrical power is:",
+   "opts": [
+    "A. Volt",
+    "B. Ampere",
+    "C. Watt",
+    "D. Ohm"
+   ],
+   "ans": "C",
+   "exp": "The Watt (W) is the SI unit of power. P = IV = I²R = V²/R."
+  },
+  {
+   "year": "Practice",
+   "q": "A transformer steps up voltage. The secondary coil has:",
+   "opts": [
+    "A. More turns than the primary",
+    "B. Fewer turns than the primary",
+    "C. Same turns as the primary",
+    "D. No turns"
+   ],
+   "ans": "A",
+   "exp": "Vs/Vp = Ns/Np. For voltage to increase (step up), secondary coil must have more turns than the primary."
+  },
+  {
+   "year": "Practice",
+   "q": "Refraction of light occurs because of a change in:",
+   "opts": [
+    "A. Colour",
+    "B. Frequency",
+    "C. Speed",
+    "D. Amplitude"
+   ],
+   "ans": "C",
+   "exp": "Refraction occurs when light changes speed as it moves from one medium to another, causing it to bend."
+  },
+  {
+   "year": "Practice",
+   "q": "Which is a scalar quantity?",
+   "opts": [
+    "A. Velocity",
+    "B. Speed",
+    "C. Force",
+    "D. Displacement"
+   ],
+   "ans": "B",
+   "exp": "Speed is scalar (magnitude only). Velocity, force, and displacement are vectors (magnitude AND direction)."
+  },
+  {
+   "year": "Practice",
+   "q": "The half life of a radioactive substance is the time for:",
+   "opts": [
+    "A. All atoms to decay",
+    "B. 25% to decay",
+    "C. 75% to decay",
+    "D. Half the atoms to decay"
+   ],
+   "ans": "D",
+   "exp": "Half life: time for exactly half the radioactive atoms to decay. After 2 half lives, 25% remains. After 3, 12.5%."
+  },
+  {
+   "year": "Practice",
+   "q": "Weight of an object on earth (mass=4kg, g=10m/s²):",
+   "opts": [
+    "A. 4N",
+    "B. 40N",
+    "C. 400N",
+    "D. 0.4N"
+   ],
+   "ans": "B",
+   "exp": "Weight = mass × g = 4 × 10 = 40N. Weight is a force; mass is a scalar quantity."
+  },
+  {
+   "year": "Practice",
+   "q": "The phenomenon of light bending around an obstacle is:",
+   "opts": [
+    "A. Reflection",
+    "B. Refraction",
+    "C. Dispersion",
+    "D. Diffraction"
+   ],
+   "ans": "D",
+   "exp": "Diffraction is the bending of waves (including light) around obstacles or through small openings."
+  },
+  {
+   "year": "Practice",
+   "q": "The principle of conservation of energy states that energy:",
+   "opts": [
+    "A. Cannot be created or destroyed",
+    "B. Can be created",
+    "C. Can be destroyed",
+    "D. Increases over time"
+   ],
+   "ans": "A",
+   "exp": "The Law of Conservation of Energy: energy cannot be created or destroyed, only converted from one form to another."
+  },
+  {
+   "year": "Practice",
+   "q": "The SI unit of temperature is:",
+   "opts": [
+    "A. Celsius",
+    "B. Fahrenheit",
+    "C. Kelvin",
+    "D. Rankine"
+   ],
+   "ans": "C",
+   "exp": "The SI unit of temperature is the Kelvin (K). Absolute zero = 0 K = −273.15°C. K = °C + 273."
+  },
+  {
+   "year": "Practice",
+   "q": "Two resistors of 6Ω each are connected in parallel. Total resistance =",
+   "opts": [
+    "A. 12Ω",
+    "B. 6Ω",
+    "C. 1Ω",
+    "D. 3Ω"
+   ],
+   "ans": "D",
+   "exp": "Parallel: 1/R = 1/R₁ + 1/R₂ = 1/6 + 1/6 = 2/6 → R = 3Ω."
+  },
+  {
+   "year": "Practice",
+   "q": "Electromagnetic waves include all EXCEPT:",
+   "opts": [
+    "A. Sound waves",
+    "B. X-rays",
+    "C. Radio waves",
+    "D. Gamma rays"
+   ],
+   "ans": "A",
+   "exp": "Sound waves are mechanical, they need a medium. X-rays, radio waves, and gamma rays are all electromagnetic waves."
+  },
+  {
+   "year": "Practice",
+   "q": "Pressure = Force ÷",
+   "opts": [
+    "A. Mass",
+    "B. Volume",
+    "C. Area",
+    "D. Distance"
+   ],
+   "ans": "C",
+   "exp": "Pressure P = F/A. SI unit: Pascal (Pa) = N/m². A smaller area means higher pressure for the same force."
+  },
+  {
+   "year": "Practice",
+   "q": "An echo is caused by ___ of sound.",
+   "opts": [
+    "A. Refraction",
+    "B. Reflection",
+    "C. Diffraction",
+    "D. Absorption"
+   ],
+   "ans": "B",
+   "exp": "An echo is the reflection of sound off a hard surface back to the listener. Requires the surface to be at least 17m away."
+  }
+ ],
+ "economics": [
+  {
+   "year": "Practice",
+   "q": "The Law of Demand states that, all things being equal, as price rises:",
+   "opts": [
+    "A. Demand rises",
+    "B. Supply falls",
+    "C. Demand stays constant",
+    "D. Demand falls"
+   ],
+   "ans": "D",
+   "exp": "Law of Demand: inverse relationship between price and quantity demanded. Higher price → lower quantity demanded."
+  },
+  {
+   "year": "Practice",
+   "q": "GDP stands for:",
+   "opts": [
+    "A. Gross Domestic Product",
+    "B. General Development Plan",
+    "C. Gross Development Programme",
+    "D. General Domestic Product"
+   ],
+   "ans": "A",
+   "exp": "GDP (Gross Domestic Product) is the total monetary value of all goods and services produced within a country in a given period."
+  },
+  {
+   "year": "Practice",
+   "q": "Which of the following is NOT a factor of production?",
+   "opts": [
+    "A. Land",
+    "B. Labour",
+    "C. Money",
+    "D. Capital"
+   ],
+   "ans": "C",
+   "exp": "The four factors of production are: Land, Labour, Capital, and Entrepreneurship. Money is a medium of exchange, not a factor of production."
+  },
+  {
+   "year": "Practice",
+   "q": "Inflation means a sustained ___ in the general price level.",
+   "opts": [
+    "A. Fall",
+    "B. Rise",
+    "C. Stabilisation",
+    "D. Decrease"
+   ],
+   "ans": "B",
+   "exp": "Inflation is a sustained increase in the general price level, reducing the purchasing power of money."
+  },
+  {
+   "year": "Practice",
+   "q": "Opportunity cost refers to:",
+   "opts": [
+    "A. The price paid for a good",
+    "B. Total production cost",
+    "C. The next best alternative forgone",
+    "D. Profit from a sale"
+   ],
+   "ans": "C",
+   "exp": "Opportunity cost is the value of the next best alternative given up when making a choice, reflecting trade offs in every decision."
+  },
+  {
+   "year": "Practice",
+   "q": "A monopoly is a market with:",
+   "opts": [
+    "A. A single seller",
+    "B. Many sellers",
+    "C. Two sellers",
+    "D. A few large sellers"
+   ],
+   "ans": "A",
+   "exp": "A monopoly has a single seller with no close substitutes, giving the seller significant price control."
+  },
+  {
+   "year": "Practice",
+   "q": "The barter system failed mainly because of:",
+   "opts": [
+    "A. Lack of goods",
+    "B. Too many goods",
+    "C. Low prices",
+    "D. Double coincidence of wants"
+   ],
+   "ans": "D",
+   "exp": "Barter required both parties to want exactly what the other has (double coincidence of wants), very difficult to achieve."
+  },
+  {
+   "year": "Practice",
+   "q": "When supply exceeds demand, there is a market:",
+   "opts": [
+    "A. Shortage",
+    "B. Surplus",
+    "C. Equilibrium",
+    "D. Deficit"
+   ],
+   "ans": "B",
+   "exp": "Supply > Demand → surplus (excess supply). Prices typically fall to clear the surplus until equilibrium is restored."
+  },
+  {
+   "year": "Practice",
+   "q": "The Central Bank of Nigeria (CBN) controls:",
+   "opts": [
+    "A. Road construction",
+    "B. Monetary policy",
+    "C. Tax collection",
+    "D. Civil service pay"
+   ],
+   "ans": "B",
+   "exp": "The CBN controls Nigeria's monetary policy, managing money supply, interest rates, and banking system stability."
+  },
+  {
+   "year": "Practice",
+   "q": "VAT is a(n) ___ tax.",
+   "opts": [
+    "A. Direct",
+    "B. Corporate",
+    "C. Indirect",
+    "D. Income"
+   ],
+   "ans": "C",
+   "exp": "VAT (Value Added Tax) is an indirect tax levied on goods and services, collected by businesses on behalf of the government."
+  },
+  {
+   "year": "Practice",
+   "q": "Division of labour means:",
+   "opts": [
+    "A. Splitting workers by gender",
+    "B. Equal profit sharing",
+    "C. Part time employment",
+    "D. Breaking work into specialised tasks"
+   ],
+   "ans": "D",
+   "exp": "Division of labour: production broken into specialised tasks performed by different workers, increasing efficiency and output."
+  },
+  {
+   "year": "Practice",
+   "q": "Elasticity of demand for necessities is typically:",
+   "opts": [
+    "A. Inelastic",
+    "B. Highly elastic",
+    "C. Perfectly elastic",
+    "D. Unit elastic"
+   ],
+   "ans": "A",
+   "exp": "Necessities (food, medicine) have inelastic demand, quantity demanded changes little even when prices change significantly."
+  },
+  {
+   "year": "Practice",
+   "q": "A budget deficit occurs when:",
+   "opts": [
+    "A. Revenue equals expenditure",
+    "B. Revenue exceeds expenditure",
+    "C. Expenditure exceeds revenue",
+    "D. Expenditure equals zero"
+   ],
+   "ans": "C",
+   "exp": "Budget deficit: government expenditure > government revenue. The government must borrow to cover the difference."
+  },
+  {
+   "year": "Practice",
+   "q": "The primary sector involves:",
+   "opts": [
+    "A. Extraction of natural resources",
+    "B. Manufacturing",
+    "C. Services",
+    "D. Finance"
+   ],
+   "ans": "A",
+   "exp": "Primary sector: extraction and harvesting of natural resources, agriculture, mining, fishing, forestry."
+  },
+  {
+   "year": "Practice",
+   "q": "Microeconomics studies:",
+   "opts": [
+    "A. National income",
+    "B. International trade",
+    "C. The entire economy",
+    "D. Individual firms and consumers"
+   ],
+   "ans": "D",
+   "exp": "Microeconomics: individual economic units (consumers, firms, markets). Macroeconomics: economy as a whole."
+  },
+  {
+   "year": "Practice",
+   "q": "Laissez faire economic policy means:",
+   "opts": [
+    "A. Government controls all production",
+    "B. Market forces determine economic activity freely",
+    "C. Equal income distribution",
+    "D. Planned economy"
+   ],
+   "ans": "B",
+   "exp": "Laissez faire (French: 'let do') = minimum government intervention, allowing market forces to determine outcomes."
+  },
+  {
+   "year": "Practice",
+   "q": "An increase in money supply (ceteris paribus) tends to cause:",
+   "opts": [
+    "A. Inflation",
+    "B. Deflation",
+    "C. No change",
+    "D. Reduced GDP"
+   ],
+   "ans": "A",
+   "exp": "More money chasing the same goods = inflation. Quantity theory: MV = PQ, more M → higher P."
+  },
+  {
+   "year": "Practice",
+   "q": "Consumer surplus is the difference between:",
+   "opts": [
+    "A. Price paid and cost of production",
+    "B. Revenue and profit",
+    "C. Supply and demand",
+    "D. Maximum willingness to pay and actual price paid"
+   ],
+   "ans": "D",
+   "exp": "Consumer surplus: the benefit consumers gain when they pay less than the maximum they were willing to pay."
+  },
+  {
+   "year": "Practice",
+   "q": "Diminishing marginal utility means each additional unit consumed gives:",
+   "opts": [
+    "A. More satisfaction",
+    "B. Less satisfaction",
+    "C. The same satisfaction",
+    "D. No satisfaction"
+   ],
+   "ans": "B",
+   "exp": "Law of diminishing marginal utility: additional satisfaction decreases with each successive unit consumed."
+  },
+  {
+   "year": "Practice",
+   "q": "A price ceiling set BELOW the equilibrium price causes:",
+   "opts": [
+    "A. A surplus",
+    "B. No change",
+    "C. A shortage",
+    "D. Higher prices"
+   ],
+   "ans": "C",
+   "exp": "Price ceiling below equilibrium: Qd > Qs → shortage. Example: rent control leads to housing shortages."
+  }
+ ]
 };
 
 let currentSubject = 'english';
