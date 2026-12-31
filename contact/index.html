@@ -54,6 +54,8 @@
   <link rel="apple-touch-icon" href="/images/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="ExamBuddy">
   <meta name="theme-color" content="#0A2463">
+  <meta name="supabase-url" content="https://dhcxzdfvpsccmescmavd.supabase.co" />
+  <meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoY3h6ZGZ2cHNjY21lc2NtYXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4Mjg3NDUsImV4cCI6MjA4ODQwNDc0NX0.4V-z-bgfxXg_AHq7a_K4XOCjtvucTfkK9g7OWkC8LqY" />
   <script src="/js/install.js" defer></script>
   <script src="/js/no-emoji.js" defer></script>
 </head>
@@ -98,26 +100,21 @@
 
         <!-- FORM -->
         <div id="contact-form">
-          <!-- Web3Forms hidden fields -->
-          <!-- REPLACE THE access_key VALUE BELOW WITH YOUR WEB3FORMS KEY -->
-          <!-- Get your free key at: https://web3forms.com -->
-          <input type="hidden" name="access_key" id="web3forms-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
-          <input type="hidden" name="subject" value="New ExamBuddy Contact Form Submission" />
-          <input type="hidden" name="from_name" value="ExamBuddy Nigeria Contact Form" />
+
 
           <div class="form-row">
             <div class="form-group">
               <label class="form-label" for="fname">First Name *</label>
-              <input type="text" id="fname" class="form-control" placeholder="e.g. Amina" required />
+              <input type="text" id="fname" maxlength="45" class="form-control" placeholder="e.g. Amina" required />
             </div>
             <div class="form-group">
               <label class="form-label" for="lname">Last Name *</label>
-              <input type="text" id="lname" class="form-control" placeholder="e.g. Yusuf" required />
+              <input type="text" id="lname" maxlength="45" class="form-control" placeholder="e.g. Yusuf" required />
             </div>
           </div>
           <div class="form-group">
             <label class="form-label" for="email">Email Address *</label>
-            <input type="email" id="email" class="form-control" placeholder="yourname@email.com" required />
+            <input type="email" id="email" maxlength="150" class="form-control" placeholder="yourname@email.com" required />
           </div>
           <div class="form-group">
             <label class="form-label" for="subject">Subject *</label>
@@ -138,7 +135,7 @@
           </div>
           <div class="form-group">
             <label class="form-label" for="message">Message *</label>
-            <textarea id="message" class="form-textarea" placeholder="Type your message here..." required style="min-height:140px;"></textarea>
+            <textarea id="message" maxlength="3000" class="form-textarea" placeholder="Type your message here..." required style="min-height:140px;"></textarea>
           </div>
           <div class="form-group">
             <label class="form-check">
@@ -185,7 +182,7 @@
             <div style="font-size:1.4rem; flex-shrink:0;"></div>
             <div>
               <h4 style="color:#0A2463; margin-bottom:4px;">Content Submissions</h4>
-              <a href="mailto:info@exambuddy.com.ng" style="color:#1B4FD8; font-weight:700;">info@exambuddy.com.ng</a>
+              <a href="mailto:support@exambuddy.com.ng" style="color:#1B4FD8; font-weight:700;">support@exambuddy.com.ng</a>
               <p style="font-size:.82rem; margin-top:4px;">For educators who want to contribute articles</p>
             </div>
           </div>
@@ -214,20 +211,20 @@
     </div>
     <div class="accordion" style="max-width:720px; margin:0 auto;">
       <div class="accordion__item">
-        <button class="accordion__head" onclick="toggleAcc(this)">Can ExamBuddy help me check my WAEC or JAMB result?<span class="accordion__icon">+</span></button>
+        <button class="accordion__head">Can ExamBuddy help me check my WAEC or JAMB result?<span class="accordion__icon">+</span></button>
         <div class="accordion__body"><p>No. ExamBuddy is an independent information website. We cannot access any exam results. To check your WAEC result, visit <a href="https://www.waecdirect.org" target="_blank" rel="noopener" style="color:#1B4FD8;">waecdirect.org</a>. To check your JAMB result, visit <a href="https://www.jamb.org.ng" target="_blank" rel="noopener" style="color:#1B4FD8;">jamb.org.ng</a>. See our <a href="/exam-portals/" style="color:#1B4FD8;">Exam Portals page</a> for all official links.</p></div>
       </div>
       <div class="accordion__item">
-        <button class="accordion__head" onclick="toggleAcc(this)">I found incorrect information on your site. How do I report it?<span class="accordion__icon">+</span></button>
+        <button class="accordion__head">I found incorrect information on your site. How do I report it?<span class="accordion__icon">+</span></button>
         <div class="accordion__body"><p>Thank you! We take accuracy very seriously. Please use the contact form above and select "Report Incorrect Information" as the subject. Tell us which page, what the error is, and what you believe the correct information to be. We will verify and update it quickly.</p></div>
       </div>
       <div class="accordion__item">
-        <button class="accordion__head" onclick="toggleAcc(this)">Can I advertise on ExamBuddy?<span class="accordion__icon">+</span></button>
+        <button class="accordion__head">Can I advertise on ExamBuddy?<span class="accordion__icon">+</span></button>
         <div class="accordion__body"><p>Yes, ExamBuddy accepts advertising from education related businesses, legitimate exam preparation services, and student relevant products. Email <a href="mailto:info@exambuddy.com.ng" style="color:#1B4FD8;">info@exambuddy.com.ng</a> with details about your brand. We do not accept advertising from exam fraud or expo services.</p></div>
       </div>
       <div class="accordion__item">
-        <button class="accordion__head" onclick="toggleAcc(this)">How do I contribute an article to ExamBuddy?<span class="accordion__icon">+</span></button>
-        <div class="accordion__body"><p>We welcome contributions from Nigerian educators, graduates, and subject matter experts. Email <a href="mailto:info@exambuddy.com.ng" style="color:#1B4FD8;">info@exambuddy.com.ng</a> with a short pitch about yourself and the topic you'd like to write about. We'll get back to you within 48 hours.</p></div>
+        <button class="accordion__head">How do I contribute an article to ExamBuddy?<span class="accordion__icon">+</span></button>
+        <div class="accordion__body"><p>We welcome contributions from Nigerian educators, graduates, and subject matter experts. Email <a href="mailto:support@exambuddy.com.ng" style="color:#1B4FD8;">support@exambuddy.com.ng</a> with a short pitch about yourself and the topic you'd like to write about. We'll get back to you within 48 hours.</p></div>
       </div>
     </div>
   </div>
@@ -236,6 +233,7 @@
 <div id="footer-root"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/js/shared-layout.js?v=2027d"></script>
+<script src="/js/supabase-client.js"></script>
 <script src="/js/supabase.js"></script>
 <script src="/js/main.js"></script>
 <script src="/js/exam-redirect.js"></script>
@@ -249,7 +247,7 @@
     if (!isOpen) item.classList.add('open');
   }
 
-  /* ── Contact form submit via Web3Forms ── */
+  /* ── Contact form, saved to our Supabase table ── */
   async function handleContactSubmit() {
     const fname   = document.getElementById('fname').value.trim();
     const lname   = document.getElementById('lname').value.trim();
@@ -281,29 +279,14 @@
     btn.disabled = true;
 
     try {
-      const formData = {
-        access_key: document.getElementById('web3forms-key').value,
-        name      : fname + ' ' + lname,
-        email     : email,
-        subject   : '[ExamBuddy Contact] ' + subject,
-        message   : message,
-        from_name : 'ExamBuddy Nigeria Contact Form',
-      };
-
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method : 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body   : JSON.stringify(formData)
+      const { error } = await window._sb.from('contact_messages').insert({
+        name: fname + ' ' + lname, email: email, subject: subject, message: message
       });
-      const data = await res.json();
-
-      if (data.success) {
-        document.getElementById('contact-form').style.display  = 'none';
-        document.getElementById('form-success').style.display  = 'block';
-      } else {
-        throw new Error(data.message || 'Submission failed');
-      }
-    } catch(err) {
+      if (error) throw error;
+      document.getElementById('contact-form').style.display  = 'none';
+      document.getElementById('form-success').style.display  = 'block';
+    } catch (err) {
+      console.warn('Contact form failed', err);
       errBox.textContent = 'Failed to send message. Please email us directly at hello@exambuddy.com.ng';
       errBox.style.display = 'block';
       document.getElementById('btn-text').style.display    = 'inline';
