@@ -62,6 +62,7 @@
     <a href="/sat/">SAT</a>
     <a href="/cutoff-marks/">Cut off Marks 2026</a>
     <a href="/past-questions/">Practice Questions</a>
+    <a href="/mistakes/">My Mistakes</a>
     <a href="/news/">Exam News</a>
     <a href="/blog/">Blog</a>
     <a href="/exam-portals/">Portals</a>
@@ -107,6 +108,7 @@
             <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
             <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
             <li><a href="/cutoff-marks/">Cut off Marks</a></li>
+            <li><a href="/mistakes/">My Mistakes</a></li>
             <li><a href="/news/">Exam News</a></li>
             <li><a href="/blog/">Blog &amp; Articles</a></li>
             <li><a href="/jamb-past-questions/">JAMB Past Questions</a></li>
