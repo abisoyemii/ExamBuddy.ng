@@ -17,7 +17,7 @@
   function badge() {
     if (!bar) return;
     var n = read().length;
-    bar.innerHTML = '<a href="/mistakes/" style="color:#0a2463;font-weight:700;text-decoration:underline">My Mistakes (' + n + ')</a>';
+    bar.innerHTML = '<a href="/daily/" style="color:#0a2463;font-weight:700;text-decoration:underline;margin-right:20px">Daily 10</a><a href="/mistakes/" style="color:#0a2463;font-weight:700;text-decoration:underline">My Mistakes (' + n + ')</a>';
   }
   if (!exam) return;
   exam = exam.toUpperCase();
