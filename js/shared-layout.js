@@ -130,6 +130,7 @@
           </ul>
         </div>
       </div>
+      <p style="text-align:center;margin:0 0 20px"><a href="https://whatsapp.com/channel/0029Vb9qOIY4tRrt1x9kr92h" target="_blank" rel="noopener" style="display:inline-block;background:#15803d;color:#fff;padding:12px 22px;border-radius:8px;font-weight:700">Join our WhatsApp channel for daily questions</a></p>
       <div class="footer__bottom">
         <span>© 2027 ExamBuddy Nigeria · Not affiliated with WAEC, JAMB, NYSC, or NECO</span>
         <div class="footer__bottom-links">
