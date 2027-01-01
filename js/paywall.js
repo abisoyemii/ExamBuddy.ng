@@ -1,7 +1,7 @@
-// Free plan: 25 questions per subject, no timed mock exam. Paid students get everything.
+// Free plan: 20 questions per subject, no timed mock exam. Paid students get everything.
 // This runs in the browser, so it stops ordinary use, not someone who reads the page code.
 (function () {
-  var FREE = 25, paid = false, sets = [];
+  var FREE = 20, paid = false, sets = [];
   [typeof JAMB_DATA !== 'undefined' && JAMB_DATA, typeof WAEC_DATA !== 'undefined' && WAEC_DATA,
    typeof NECO_DATA !== 'undefined' && NECO_DATA, typeof NABTEB_DATA !== 'undefined' && NABTEB_DATA,
    typeof UI_DATA !== 'undefined' && UI_DATA, typeof UNILAG_DATA !== 'undefined' && UNILAG_DATA,
