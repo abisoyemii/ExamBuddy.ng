@@ -11,7 +11,11 @@
       if (!data) return;
       var full = Object.assign({}, data);
       sets.push({ data: data, full: full });
-      Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k] = data[k].slice(0, FREE); });
+      // Remember which years exist, so free users can still see the year buttons.
+    var years = {};
+    Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) years[k] = data[k].map(function (q) { return q.year; }); });
+    Object.defineProperty(data, '_years', { value: years, configurable: true });
+    Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k] = data[k].slice(0, FREE); });
     });
 
   function redraw() { if (typeof renderQuestions === 'function') renderQuestions(); }
