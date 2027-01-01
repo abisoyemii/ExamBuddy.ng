@@ -22,6 +22,12 @@ function corsFor(req: Request) {
   };
 }
 
+// Teacher codes are short letters and numbers. Anything else is ignored.
+function cleanCode(value: unknown) {
+  const code = String(value ?? "").trim().toUpperCase();
+  return /^[A-Z0-9]{3,12}$/.test(code) ? code : undefined;
+}
+
 async function paystack(path: string, body?: unknown) {
   const res = await fetch("https://api.paystack.co" + path, {
     method: body ? "POST" : "GET",
@@ -45,6 +51,11 @@ async function confirm(reference: string, expectedUser?: string, expectedSite?: 
   if (expectedUser && user !== expectedUser) return false;
   const { error } = await db.rpc(SITES[site].grant, { p_reference: tx.reference, p_user: user, p_amount: tx.amount });
   if (error) throw new Error(error.message);
+  // Record which teacher referred the student. A problem here must not block access.
+  if (site === "exambuddy" && meta.ref) {
+    const saved = await db.from("payments").update({ ref_code: meta.ref }).eq("reference", tx.reference);
+    if (saved.error) console.error("Could not save teacher code", saved.error.message);
+  }
   return true;
 }
 
@@ -87,7 +98,7 @@ Deno.serve(async (req) => {
     const { data: { user } } = await db.auth.getUser(token);
     if (!user) return reply({ error: "Please log in first" }, 401);
 
-    const { action, reference, site: asked } = JSON.parse(raw || "{}");
+    const { action, reference, site: asked, ref } = JSON.parse(raw || "{}");
     const site: Site = asked === "preploom" ? "preploom" : "exambuddy";
     if (action === "start") {
       const tx = await paystack("/transaction/initialize", {
@@ -95,7 +106,7 @@ Deno.serve(async (req) => {
         amount: SITES[site].price,
         currency: "NGN",
         callback_url: SITES[site].back,
-        metadata: { user_id: user.id, site },
+        metadata: { user_id: user.id, site, ref: cleanCode(ref) },
       });
       return reply({ url: tx.authorization_url });
     }

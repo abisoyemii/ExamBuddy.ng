@@ -1,3 +1,10 @@
+/* Remember a teacher's code from their link (?ref=CODE) until the student pays. */
+(function () {
+  try {
+    var code = (new URLSearchParams(location.search).get('ref') || '').trim().toUpperCase();
+    if (/^[A-Z0-9]{3,12}$/.test(code)) localStorage.setItem('eb_ref', code);
+  } catch (e) { /* storage can be blocked */ }
+})();
 /* ============================================================
    ExamBuddy Nigeria, shared-layout.js
    Injects topbar, navbar, newsletter & footer into every page

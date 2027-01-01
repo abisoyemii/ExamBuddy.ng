@@ -26,6 +26,8 @@
     <p><strong>&#8358;2,000</strong> for 3 months. One payment, no automatic renewal.</p>
     <p>All practice questions and timed mock exams.</p>
     <p id="pay-status" aria-live="polite">Checking your account...</p>
+    <p id="ref-row"><label for="ref-code">Teacher code (if you have one)</label><br>
+      <input id="ref-code" type="text" maxlength="12" autocapitalize="characters" autocomplete="off" style="padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;text-align:center;text-transform:uppercase"></p>
     <button class="btn btn--primary" id="pay-btn" type="button" disabled>Pay &#8358;2,000</button>
     <a class="btn btn--primary" id="practise-btn" href="/past-questions/" hidden>Start practising</a>
     <p><small>ExamBuddy by Careernova Technologies Ltd. Payments are handled by Paystack.</small></p>
@@ -35,13 +37,16 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/js/supabase-client.js"></script>
 <script src="/js/supabase.js"></script>
-<script src="/js/shared-layout.js?v=2027g"></script>
+<script src="/js/shared-layout.js?v=2027h"></script>
 <script src="/js/main.js"></script>
 <script>
 (function () {
   var started = false;
   var btn = document.getElementById('pay-btn');
   function say(text) { document.getElementById('pay-status').textContent = text; }
+
+  var refBox = document.getElementById('ref-code');
+  try { refBox.value = localStorage.getItem('eb_ref') || ''; } catch (e) { /* storage can be blocked */ }
 
   async function call(body) {
     var res = await window._sb.functions.invoke('paystack', { body: body });
@@ -55,6 +60,7 @@
     if (until && until > new Date()) {
       say('You have full access until ' + until.toLocaleDateString('en-NG', { dateStyle: 'long' }) + '.');
       btn.hidden = true;
+      document.getElementById('ref-row').hidden = true;
       document.getElementById('practise-btn').hidden = false;
     } else {
       say('You are on the free plan.');
@@ -83,7 +89,7 @@
     btn.disabled = true;
     say('Opening Paystack...');
     try {
-      location.href = (await call({ action: 'start' })).url;
+      location.href = (await call({ action: 'start', ref: refBox.value })).url;
     } catch (e) {
       say('Payment could not start. Please try again.');
       btn.disabled = false;
