@@ -62,6 +62,7 @@
     <a href="/sat/">SAT</a>
     <a href="/cutoff-marks/">Cut off Marks 2026</a>
     <a href="/past-questions/">Practice Questions</a>
+    <a href="/theory/">Theory Practice</a>
     <a href="/daily/">Daily 10</a>
     <a href="/pq-ielts/">IELTS Practice</a>
     <a href="/mistakes/">My Mistakes</a>
@@ -108,6 +109,7 @@
             <li><a href="/study-resources/">Study Resources</a></li>
             <li><a href="/past-questions/">Practice Questions</a></li>
             <li><a href="/pq-waec/">WAEC Practice Questions</a></li>
+            <li><a href="/theory/">WAEC Theory Practice</a></li>
             <li><a href="/pq-jamb/">JAMB Practice Questions</a></li>
             <li><a href="/cutoff-marks/">Cut off Marks</a></li>
             <li><a href="/daily/">Daily 10</a></li>
