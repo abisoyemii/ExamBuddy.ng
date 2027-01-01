@@ -1,19 +1,26 @@
-// ExamBuddy payments. In Supabase, turn OFF "Verify JWT" for this function:
+// ExamBuddy and PrepLoom payments (one function, because Paystack has one webhook). In Supabase, turn OFF "Verify JWT" for this function:
 // Paystack's webhook has no login token. Student requests are checked below.
 import { createClient } from "npm:@supabase/supabase-js@2";
 
-const PRICE_KOBO = 200000; // N2,000. The server decides the price, never the browser.
-const RETURN_URL = "https://www.exambuddy.com.ng/upgrade/";
+// The server decides the price, never the browser.
+const SITES = {
+  exambuddy: { price: 200000, back: "https://www.exambuddy.com.ng/upgrade/", grant: "grant_access" }, // N2,000
+  preploom: { price: 750000, back: "https://preploom.com.ng/upgrade.html", grant: "grant_preploom_access" }, // N7,500
+};
+type Site = keyof typeof SITES;
+const ORIGINS = ["https://www.exambuddy.com.ng", "https://preploom.com.ng", "https://www.preploom.com.ng"];
 const SECRET = Deno.env.get("PAYSTACK_SECRET_KEY") ?? "";
 const WEBHOOK_SECRET = Deno.env.get("PAYSTACK_WEBHOOK_SECRET") ?? "";
 const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 
-const cors = {
-  "Access-Control-Allow-Origin": "https://www.exambuddy.com.ng",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-};
-const reply = (body: unknown, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+function corsFor(req: Request) {
+  const origin = req.headers.get("Origin") ?? "";
+  return {
+    "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
+    "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+    "Vary": "Origin",
+  };
+}
 
 async function paystack(path: string, body?: unknown) {
   const res = await fetch("https://api.paystack.co" + path, {
@@ -27,13 +34,16 @@ async function paystack(path: string, body?: unknown) {
 }
 
 // Asks Paystack directly, then grants access only for a full NGN payment.
-async function confirm(reference: string, expectedUser?: string) {
+async function confirm(reference: string, expectedUser?: string, expectedSite?: Site) {
   const tx = await paystack("/transaction/verify/" + encodeURIComponent(reference));
   const meta = typeof tx.metadata === "string" ? JSON.parse(tx.metadata || "{}") : tx.metadata ?? {};
   const user = meta.user_id;
-  if (tx.status !== "success" || tx.currency !== "NGN" || tx.amount < PRICE_KOBO || !user) return false;
+  // Payments started before PrepLoom was added have no site, so they are ExamBuddy's.
+  const site: Site = meta.site === "preploom" ? "preploom" : "exambuddy";
+  if (expectedSite && site !== expectedSite) return false;
+  if (tx.status !== "success" || tx.currency !== "NGN" || tx.amount < SITES[site].price || !user) return false;
   if (expectedUser && user !== expectedUser) return false;
-  const { error } = await db.rpc("grant_access", { p_reference: tx.reference, p_user: user, p_amount: tx.amount });
+  const { error } = await db.rpc(SITES[site].grant, { p_reference: tx.reference, p_user: user, p_amount: tx.amount });
   if (error) throw new Error(error.message);
   return true;
 }
@@ -58,6 +68,9 @@ async function fromPaystack(req: Request, raw: string) {
 }
 
 Deno.serve(async (req) => {
+  const cors = corsFor(req);
+  const reply = (body: unknown, status = 200) =>
+    new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   if (req.method !== "POST") return reply({ error: "Use POST" }, 405);
   try {
@@ -74,18 +87,19 @@ Deno.serve(async (req) => {
     const { data: { user } } = await db.auth.getUser(token);
     if (!user) return reply({ error: "Please log in first" }, 401);
 
-    const { action, reference } = JSON.parse(raw || "{}");
+    const { action, reference, site: asked } = JSON.parse(raw || "{}");
+    const site: Site = asked === "preploom" ? "preploom" : "exambuddy";
     if (action === "start") {
       const tx = await paystack("/transaction/initialize", {
         email: user.email,
-        amount: PRICE_KOBO,
+        amount: SITES[site].price,
         currency: "NGN",
-        callback_url: RETURN_URL,
-        metadata: { user_id: user.id },
+        callback_url: SITES[site].back,
+        metadata: { user_id: user.id, site },
       });
       return reply({ url: tx.authorization_url });
     }
-    if (action === "verify" && reference) return reply({ paid: await confirm(reference, user.id) });
+    if (action === "verify" && reference) return reply({ paid: await confirm(reference, user.id, site) });
     return reply({ error: "Unknown request" }, 400);
   } catch (e) {
     console.error(e);
